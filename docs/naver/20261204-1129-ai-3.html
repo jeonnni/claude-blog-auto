@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>엑셀 데이터 AI로 차트 만들 때 축 왜곡 막는 3단계 프롬프트 — 네이버 원고</title>
+<style>
+  * { box-sizing: border-box; }
+  body {
+    margin: 0; padding: 24px 16px 80px;
+    font-family: -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo",
+                 "Malgun Gothic", sans-serif;
+    background: #F6F7F9; color: #1F2937; line-height: 1.75;
+  }
+  .wrap { max-width: 720px; margin: 0 auto; }
+  .head {
+    background: #03C75A; color: #fff; padding: 20px 22px;
+    border-radius: 14px; margin-bottom: 20px;
+  }
+  .head h1 { margin: 0 0 6px; font-size: 20px; line-height: 1.45; }
+  .head .date { font-size: 13px; opacity: .9; }
+  .card {
+    background: #fff; border-radius: 14px; padding: 18px 20px;
+    margin-bottom: 16px; border: 1px solid #E5E7EB;
+  }
+  .card h2 {
+    margin: 0 0 12px; font-size: 15px; color: #6B7280;
+    font-weight: 700; letter-spacing: .3px;
+  }
+  ul { margin: 0; padding: 0; list-style: none; }
+  ul li {
+    display: flex; align-items: center; gap: 10px;
+    padding: 9px 0; border-bottom: 1px solid #F3F4F6;
+  }
+  ul li:last-child { border-bottom: 0; }
+  ul li .t { flex: 1; font-size: 15px; }
+  .copy {
+    border: 0; background: #EEF2FF; color: #4F46E5;
+    padding: 7px 13px; border-radius: 8px; font-size: 13px;
+    cursor: pointer; white-space: nowrap; font-weight: 600;
+  }
+  .copy:hover { background: #E0E7FF; }
+  .copy.done { background: #DCFCE7; color: #16A34A; }
+  .tags { color: #2563EB; font-size: 14px; word-break: keep-all; }
+  .block {
+    background: #fff; border: 1px solid #E5E7EB;
+    border-radius: 14px; padding: 16px 18px; margin-bottom: 12px;
+  }
+  .block.text .body { font-size: 15.5px; margin-bottom: 12px; }
+  .block.img { text-align: center; background: #FAFBFC; }
+  .block.img img {
+    width: 100%; height: auto; border-radius: 10px; display: block;
+  }
+  .imgno {
+    font-size: 12px; color: #9CA3AF; margin-bottom: 8px;
+    font-weight: 700; letter-spacing: .5px;
+  }
+  .fname {
+    font-size: 12px; color: #9CA3AF; margin-top: 8px;
+    font-family: ui-monospace, Menlo, monospace;
+  }
+  .dl {
+    display: inline-block; margin-top: 10px; padding: 8px 16px;
+    background: #F3F4F6; color: #374151; border-radius: 8px;
+    text-decoration: none; font-size: 13px; font-weight: 600;
+  }
+  .source {
+    font-size: 13px; color: #9CA3AF; margin-top: 22px;
+    padding-top: 14px; border-top: 1px solid #E5E7EB;
+  }
+  .source a { color: #6B7280; }
+  .allbar {
+    position: fixed; left: 0; right: 0; bottom: 0;
+    background: #fff; border-top: 1px solid #E5E7EB;
+    padding: 12px 16px; text-align: center;
+  }
+  .allbar button {
+    width: 100%; max-width: 720px; padding: 14px;
+    background: #03C75A; color: #fff; border: 0;
+    border-radius: 10px; font-size: 15px; font-weight: 700; cursor: pointer;
+  }
+  .allbar button.done { background: #16A34A; }
+  .guide {
+    background: #FFFBEB; border: 1px solid #FDE68A;
+    border-radius: 12px; padding: 14px 18px; margin-bottom: 16px;
+    font-size: 14px; color: #92400E;
+  }
+  .guide b { display: block; margin-bottom: 6px; }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <div class="head">
+    <h1>엑셀 데이터 AI로 차트 만들 때 축 왜곡 막는 3단계 프롬프트</h1>
+    <div class="date">2026년 12월 04일 11:29 생성</div>
+  </div>
+
+  <div class="guide">
+    <b>이렇게 쓰면 됩니다</b>
+    네이버 블로그 글쓰기를 연 뒤, 아래 본문을 순서대로 복사해 붙여넣고
+    사진 자리에는 저장한 이미지를 올리면 됩니다.
+  </div>
+
+  <div class="card">
+    <h2>제목 후보</h2>
+    <ul><li><span class="t">엑셀 데이터 AI로 차트 만들 때 축 왜곡 막는 3단계 프롬프트</span><button class="copy" data-copy="엑셀 데이터 AI로 차트 만들 때 축 왜곡 막는 3단계 프롬프트">복사</button></li><li><span class="t">챗GPT 클로드 데이터 시각화 노하우 3가지</span><button class="copy" data-copy="챗GPT 클로드 데이터 시각화 노하우 3가지">복사</button></li><li><span class="t">보고서용 AI 그래프 수치 왜곡 없이 한눈에 그리는 법</span><button class="copy" data-copy="보고서용 AI 그래프 수치 왜곡 없이 한눈에 그리는 법">복사</button></li></ul>
+  </div>
+
+  <div class="card">
+    <h2>태그</h2>
+    <div class="tags">#AI데이터시각화 #챗GPT엑셀차트 #클로드그래프만들기 #AI차트프롬프트 #데이터시각화노하우 #엑셀AI활용 #보고서차트</div>
+    <div style="margin-top:12px">
+      <button class="copy" data-copy="#AI데이터시각화 #챗GPT엑셀차트 #클로드그래프만들기 #AI차트프롬프트 #데이터시각화노하우 #엑셀AI활용 #보고서차트">태그 전체 복사</button>
+    </div>
+  </div>
+
+  <div class="card">
+    <h2>본문</h2>
+  </div>
+
+  <div class="block img"><div class="imgno">사진 1</div><img src="../images/20261204-1129-ai-3-thumbnail-sq.png" alt="대표 이미지"><div class="fname">20261204-1129-ai-3-thumbnail-sq.png</div><a class="dl" href="../images/20261204-1129-ai-3-thumbnail-sq.png" download>사진 저장</a></div>
+<div class="block text"><div class="body">요즘 AI로 엑셀 데이터 넣고 차트 그리는 사람 많다.<br>챗GPT나 클로드에 데이터 던져주면 알아서 그래프 그려주니까 편하긴 한데.<br><br>막상 보고서에 넣으려고 보면 묘하게 이상할 때가 있더라.<br>Y축이 0부터 시작 안 해서 착시가 생기거나.<br>원형 차트에 항목이 10개씩 들어가는 기괴한 그래프가 나온다.<br><br>AI가 데이터를 제대로 몰라서가 아니다.<br>차트 그리는 지침을 안 줘서 그렇다.</div><button class="copy" data-copy="요즘 AI로 엑셀 데이터 넣고 차트 그리는 사람 많다.
+챗GPT나 클로드에 데이터 던져주면 알아서 그래프 그려주니까 편하긴 한데.
+
+막상 보고서에 넣으려고 보면 묘하게 이상할 때가 있더라.
+Y축이 0부터 시작 안 해서 착시가 생기거나.
+원형 차트에 항목이 10개씩 들어가는 기괴한 그래프가 나온다.
+
+AI가 데이터를 제대로 몰라서가 아니다.
+차트 그리는 지침을 안 줘서 그렇다.">이 부분 복사</button></div>
+<div class="block img"><div class="imgno">사진 2</div><img src="../images/20261204-1129-ai-3-compare.png" alt="비교표"><div class="fname">20261204-1129-ai-3-compare.png</div><a class="dl" href="../images/20261204-1129-ai-3-compare.png" download>사진 저장</a></div>
+<div class="block text"><div class="body">그냥 "이 데이터로 그래프 그려줘" 하면 AI는 지 마음대로 해석한다.<br>수치 차이가 작으면 축을 억지로 늘려서 왜곡을 만들고.<br>꺾은선 차트로 그려야 할 변동 추이를 막대 차트로 만들어 버리기도 하더라.<br><br>보고서용으로 써먹으려면 기준을 딱 정해줘야 된다.</div><button class="copy" data-copy="그냥 "이 데이터로 그래프 그려줘" 하면 AI는 지 마음대로 해석한다.
+수치 차이가 작으면 축을 억지로 늘려서 왜곡을 만들고.
+꺾은선 차트로 그려야 할 변동 추이를 막대 차트로 만들어 버리기도 하더라.
+
+보고서용으로 써먹으려면 기준을 딱 정해줘야 된다.">이 부분 복사</button></div>
+<div class="block img"><div class="imgno">사진 3</div><img src="../images/20261204-1129-ai-3-diagram.png" alt="동작 구조 다이어그램"><div class="fname">20261204-1129-ai-3-diagram.png</div><a class="dl" href="../images/20261204-1129-ai-3-diagram.png" download>사진 저장</a></div>
+<div class="block text"><div class="body">핵심은 3가지다.<br>데이터 구조 전달, 차트 종류 고정, 그리고 축 고정이다.<br>이 흐름만 잡아주면 AI가 왜곡 없는 깔끔한 차트를 뽑아낸다.<br><br>내가 실제로 쓰고 있는 3단계 프롬프트 작성법이다.</div><button class="copy" data-copy="핵심은 3가지다.
+데이터 구조 전달, 차트 종류 고정, 그리고 축 고정이다.
+이 흐름만 잡아주면 AI가 왜곡 없는 깔끔한 차트를 뽑아낸다.
+
+내가 실제로 쓰고 있는 3단계 프롬프트 작성법이다.">이 부분 복사</button></div>
+<div class="block img"><div class="imgno">사진 4</div><img src="../images/20261204-1129-ai-3-steps.png" alt="단계별 가이드"><div class="fname">20261204-1129-ai-3-steps.png</div><a class="dl" href="../images/20261204-1129-ai-3-steps.png" download>사진 저장</a></div>
+<div class="block text"><div class="body">1단계는 데이터 특성과 범주 명시다.<br>"이 데이터는 월별 매출 추이다"처럼 데이터의 목적을 정확히 알려준다.<br><br>2단계는 차트 종류와 축 기준 고정이다.<br>"Y축은 반드시 0부터 시작하고, 시간 흐름은 꺾은선 차트로 그려"라고 명시한다.<br>이걸 빠뜨리면 수치 왜곡이 무조건 생긴다.<br><br>3단계는 가독성 옵션 추가다.<br>"상위 5개 항목만 강조하고 색상은 3가지 이하로 제한해"라고 지정한다.<br>보고서에 바로 넣을 수 있는 깔끔한 스타일이 완성된다.<br><br>실제 프롬프트 예시를 보자.<br><br>"아래 엑셀 데이터를 바탕으로 시각화해줘.<br>1. 시간 흐름에 따른 변화이므로 꺾은선 차트 사용<br>2. Y축 최소값은 0으로 고정하여 착시 방지<br>3. 가장 높은 수치 지점에는 데이터 레이블 표시"<br><br>이렇게 넣으면 헛소리 안 하고 원하는 모양 그대로 나온다.</div><button class="copy" data-copy="1단계는 데이터 특성과 범주 명시다.
+"이 데이터는 월별 매출 추이다"처럼 데이터의 목적을 정확히 알려준다.
+
+2단계는 차트 종류와 축 기준 고정이다.
+"Y축은 반드시 0부터 시작하고, 시간 흐름은 꺾은선 차트로 그려"라고 명시한다.
+이걸 빠뜨리면 수치 왜곡이 무조건 생긴다.
+
+3단계는 가독성 옵션 추가다.
+"상위 5개 항목만 강조하고 색상은 3가지 이하로 제한해"라고 지정한다.
+보고서에 바로 넣을 수 있는 깔끔한 스타일이 완성된다.
+
+실제 프롬프트 예시를 보자.
+
+"아래 엑셀 데이터를 바탕으로 시각화해줘.
+1. 시간 흐름에 따른 변화이므로 꺾은선 차트 사용
+2. Y축 최소값은 0으로 고정하여 착시 방지
+3. 가장 높은 수치 지점에는 데이터 레이블 표시"
+
+이렇게 넣으면 헛소리 안 하고 원하는 모양 그대로 나온다.">이 부분 복사</button></div>
+<div class="block img"><div class="imgno">사진 5</div><img src="../images/20261204-1129-ai-3-summary.png" alt="핵심 요약"><div class="fname">20261204-1129-ai-3-summary.png</div><a class="dl" href="../images/20261204-1129-ai-3-summary.png" download>사진 저장</a></div>
+<div class="block text"><div class="body">AI 데이터 시각화는 질문의 구체성이 전부다.<br>축 왜곡만 잡아줘도 보고서 퀄리티가 완전히 달라지더라.<br><br>오늘 당장 엑셀 데이터 넣고 3단계 프롬프트 적용해 보자.<br>칼퇴 시간이 확실히 줄어든다.</div><button class="copy" data-copy="AI 데이터 시각화는 질문의 구체성이 전부다.
+축 왜곡만 잡아줘도 보고서 퀄리티가 완전히 달라지더라.
+
+오늘 당장 엑셀 데이터 넣고 3단계 프롬프트 적용해 보자.
+칼퇴 시간이 확실히 줄어든다.">이 부분 복사</button></div>
+
+  <div class="source">참고 기사: <a href="https://news.google.com/rss/articles/CBMibEFVX3lxTE95UGM1WlVfODU5VHA2SmZQX0I5YWs1c1A5ekFLY2l3bUJWbXotN0dBZ2E1dGZmWV9NU1NLcHV3YTdlSkZwWnpKelI3NHlyU25JT3NzeHE5YzBFNFE5Z3k0czZncDNaekHLVHZXMQ?oc=5" target="_blank" rel="noopener">Tableau MCP와 Claude: AI가 차트를 그려도 신뢰할 수 있는 답이 필요한 이유 - Salesforce</a></div>
+</div>
+
+<div class="allbar">
+  <button id="all" data-copy="( 사진 여기 — thumbnail )
+요즘 AI로 엑셀 데이터 넣고 차트 그리는 사람 많다.
+챗GPT나 클로드에 데이터 던져주면 알아서 그래프 그려주니까 편하긴 한데.
+
+막상 보고서에 넣으려고 보면 묘하게 이상할 때가 있더라.
+Y축이 0부터 시작 안 해서 착시가 생기거나.
+원형 차트에 항목이 10개씩 들어가는 기괴한 그래프가 나온다.
+
+AI가 데이터를 제대로 몰라서가 아니다.
+차트 그리는 지침을 안 줘서 그렇다.
+
+( 사진 여기 — compare )
+그냥 "이 데이터로 그래프 그려줘" 하면 AI는 지 마음대로 해석한다.
+수치 차이가 작으면 축을 억지로 늘려서 왜곡을 만들고.
+꺾은선 차트로 그려야 할 변동 추이를 막대 차트로 만들어 버리기도 하더라.
+
+보고서용으로 써먹으려면 기준을 딱 정해줘야 된다.
+
+( 사진 여기 — diagram )
+핵심은 3가지다.
+데이터 구조 전달, 차트 종류 고정, 그리고 축 고정이다.
+이 흐름만 잡아주면 AI가 왜곡 없는 깔끔한 차트를 뽑아낸다.
+
+내가 실제로 쓰고 있는 3단계 프롬프트 작성법이다.
+
+( 사진 여기 — steps )
+1단계는 데이터 특성과 범주 명시다.
+"이 데이터는 월별 매출 추이다"처럼 데이터의 목적을 정확히 알려준다.
+
+2단계는 차트 종류와 축 기준 고정이다.
+"Y축은 반드시 0부터 시작하고, 시간 흐름은 꺾은선 차트로 그려"라고 명시한다.
+이걸 빠뜨리면 수치 왜곡이 무조건 생긴다.
+
+3단계는 가독성 옵션 추가다.
+"상위 5개 항목만 강조하고 색상은 3가지 이하로 제한해"라고 지정한다.
+보고서에 바로 넣을 수 있는 깔끔한 스타일이 완성된다.
+
+실제 프롬프트 예시를 보자.
+
+"아래 엑셀 데이터를 바탕으로 시각화해줘.
+1. 시간 흐름에 따른 변화이므로 꺾은선 차트 사용
+2. Y축 최소값은 0으로 고정하여 착시 방지
+3. 가장 높은 수치 지점에는 데이터 레이블 표시"
+
+이렇게 넣으면 헛소리 안 하고 원하는 모양 그대로 나온다.
+
+( 사진 여기 — summary )
+AI 데이터 시각화는 질문의 구체성이 전부다.
+축 왜곡만 잡아줘도 보고서 퀄리티가 완전히 달라지더라.
+
+오늘 당장 엑셀 데이터 넣고 3단계 프롬프트 적용해 보자.
+칼퇴 시간이 확실히 줄어든다.">본문 전체 복사</button>
+</div>
+
+<script>
+document.addEventListener('click', function (e) {
+  var btn = e.target.closest('[data-copy]');
+  if (!btn) return;
+  var text = btn.getAttribute('data-copy');
+  var original = btn.textContent;
+
+  function done() {
+    btn.textContent = '복사됨';
+    btn.classList.add('done');
+    setTimeout(function () {
+      btn.textContent = original;
+      btn.classList.remove('done');
+    }, 1400);
+  }
+
+  if (navigator.clipboard && window.isSecureContext) {
+    navigator.clipboard.writeText(text).then(done);
+  } else {
+    var ta = document.createElement('textarea');
+    ta.value = text;
+    ta.style.position = 'fixed';
+    ta.style.opacity = '0';
+    document.body.appendChild(ta);
+    ta.select();
+    try { document.execCommand('copy'); done(); } catch (err) {}
+    document.body.removeChild(ta);
+  }
+});
+</script>
+</body>
+</html>
