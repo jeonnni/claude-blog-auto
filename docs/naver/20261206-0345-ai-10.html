@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>사내 AI 공모전, 내 직무 맞춤 기획안 10분 만에 뚝뚝 뽑아내는 프롬프트 작성법 — 네이버 원고</title>
+<style>
+  * { box-sizing: border-box; }
+  body {
+    margin: 0; padding: 24px 16px 80px;
+    font-family: -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo",
+                 "Malgun Gothic", sans-serif;
+    background: #F6F7F9; color: #1F2937; line-height: 1.75;
+  }
+  .wrap { max-width: 720px; margin: 0 auto; }
+  .head {
+    background: #03C75A; color: #fff; padding: 20px 22px;
+    border-radius: 14px; margin-bottom: 20px;
+  }
+  .head h1 { margin: 0 0 6px; font-size: 20px; line-height: 1.45; }
+  .head .date { font-size: 13px; opacity: .9; }
+  .card {
+    background: #fff; border-radius: 14px; padding: 18px 20px;
+    margin-bottom: 16px; border: 1px solid #E5E7EB;
+  }
+  .card h2 {
+    margin: 0 0 12px; font-size: 15px; color: #6B7280;
+    font-weight: 700; letter-spacing: .3px;
+  }
+  ul { margin: 0; padding: 0; list-style: none; }
+  ul li {
+    display: flex; align-items: center; gap: 10px;
+    padding: 9px 0; border-bottom: 1px solid #F3F4F6;
+  }
+  ul li:last-child { border-bottom: 0; }
+  ul li .t { flex: 1; font-size: 15px; }
+  .copy {
+    border: 0; background: #EEF2FF; color: #4F46E5;
+    padding: 7px 13px; border-radius: 8px; font-size: 13px;
+    cursor: pointer; white-space: nowrap; font-weight: 600;
+  }
+  .copy:hover { background: #E0E7FF; }
+  .copy.done { background: #DCFCE7; color: #16A34A; }
+  .tags { color: #2563EB; font-size: 14px; word-break: keep-all; }
+  .block {
+    background: #fff; border: 1px solid #E5E7EB;
+    border-radius: 14px; padding: 16px 18px; margin-bottom: 12px;
+  }
+  .block.text .body { font-size: 15.5px; margin-bottom: 12px; }
+  .block.img { text-align: center; background: #FAFBFC; }
+  .block.img img {
+    width: 100%; height: auto; border-radius: 10px; display: block;
+  }
+  .imgno {
+    font-size: 12px; color: #9CA3AF; margin-bottom: 8px;
+    font-weight: 700; letter-spacing: .5px;
+  }
+  .fname {
+    font-size: 12px; color: #9CA3AF; margin-top: 8px;
+    font-family: ui-monospace, Menlo, monospace;
+  }
+  .dl {
+    display: inline-block; margin-top: 10px; padding: 8px 16px;
+    background: #F3F4F6; color: #374151; border-radius: 8px;
+    text-decoration: none; font-size: 13px; font-weight: 600;
+  }
+  .source {
+    font-size: 13px; color: #9CA3AF; margin-top: 22px;
+    padding-top: 14px; border-top: 1px solid #E5E7EB;
+  }
+  .source a { color: #6B7280; }
+  .allbar {
+    position: fixed; left: 0; right: 0; bottom: 0;
+    background: #fff; border-top: 1px solid #E5E7EB;
+    padding: 12px 16px; text-align: center;
+  }
+  .allbar button {
+    width: 100%; max-width: 720px; padding: 14px;
+    background: #03C75A; color: #fff; border: 0;
+    border-radius: 10px; font-size: 15px; font-weight: 700; cursor: pointer;
+  }
+  .allbar button.done { background: #16A34A; }
+  .guide {
+    background: #FFFBEB; border: 1px solid #FDE68A;
+    border-radius: 12px; padding: 14px 18px; margin-bottom: 16px;
+    font-size: 14px; color: #92400E;
+  }
+  .guide b { display: block; margin-bottom: 6px; }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <div class="head">
+    <h1>사내 AI 공모전, 내 직무 맞춤 기획안 10분 만에 뚝뚝 뽑아내는 프롬프트 작성법</h1>
+    <div class="date">2026년 12월 06일 03:45 생성</div>
+  </div>
+
+  <div class="guide">
+    <b>이렇게 쓰면 됩니다</b>
+    네이버 블로그 글쓰기를 연 뒤, 아래 본문을 순서대로 복사해 붙여넣고
+    사진 자리에는 저장한 이미지를 올리면 됩니다.
+  </div>
+
+  <div class="card">
+    <h2>제목 후보</h2>
+    <ul><li><span class="t">사내 AI 공모전, 내 직무 맞춤 기획안 10분 만에 뚝뚝 뽑아내는 프롬프트 작성법</span><button class="copy" data-copy="사내 AI 공모전, 내 직무 맞춤 기획안 10분 만에 뚝뚝 뽑아내는 프롬프트 작성법">복사</button></li><li><span class="t">사내 혁신 제안서 막막할 때? 반복 업무로 AI 기획서 10분 완성하기</span><button class="copy" data-copy="사내 혁신 제안서 막막할 때? 반복 업무로 AI 기획서 10분 완성하기">복사</button></li><li><span class="t">AI 업무 활용 공모전 10분 컷, 프롬프트 템플릿 하나로 기획서 끝내기</span><button class="copy" data-copy="AI 업무 활용 공모전 10분 컷, 프롬프트 템플릿 하나로 기획서 끝내기">복사</button></li></ul>
+  </div>
+
+  <div class="card">
+    <h2>태그</h2>
+    <div class="tags">#AI업무활용 #사내공모전 #업무개선제안서 #AI기획서작성 #업무자동화아이디어 #프롬프트작성법 #사내혁신</div>
+    <div style="margin-top:12px">
+      <button class="copy" data-copy="#AI업무활용 #사내공모전 #업무개선제안서 #AI기획서작성 #업무자동화아이디어 #프롬프트작성법 #사내혁신">태그 전체 복사</button>
+    </div>
+  </div>
+
+  <div class="card">
+    <h2>본문</h2>
+  </div>
+
+  <div class="block img"><div class="imgno">사진 1</div><img src="../images/20261206-0345-ai-10-thumbnail-sq.png" alt="대표 이미지"><div class="fname">20261206-0345-ai-10-thumbnail-sq.png</div><a class="dl" href="../images/20261206-0345-ai-10-thumbnail-sq.png" download>사진 저장</a></div>
+<div class="block text"><div class="body">사내 AI 공모전 공지가 뜨면 다들 비슷하게 반응한다.<br>"뭘 제출해야 하지?" 하고 창을 닫아버린다.<br><br>거창한 AI 모델이나 시스템을 기획하려는 사람이 많은데.<br>사실 평가하는 쪽에서 보는 건 뻔하다.<br>실제로 내 업무 시간을 줄여주느냐다.<br><br>10분 만에 깔끔한 기획서 뼈대 뽑는 법이 있더라.<br>핵심은 내 반복 업무부터 뜯어보는 거다.</div><button class="copy" data-copy="사내 AI 공모전 공지가 뜨면 다들 비슷하게 반응한다.
+"뭘 제출해야 하지?" 하고 창을 닫아버린다.
+
+거창한 AI 모델이나 시스템을 기획하려는 사람이 많은데.
+사실 평가하는 쪽에서 보는 건 뻔하다.
+실제로 내 업무 시간을 줄여주느냐다.
+
+10분 만에 깔끔한 기획서 뼈대 뽑는 법이 있더라.
+핵심은 내 반복 업무부터 뜯어보는 거다.">이 부분 복사</button></div>
+<div class="block img"><div class="imgno">사진 2</div><img src="../images/20261206-0345-ai-10-diagram.png" alt="동작 구조 다이어그램"><div class="fname">20261206-0345-ai-10-diagram.png</div><a class="dl" href="../images/20261206-0345-ai-10-diagram.png" download>사진 저장</a></div>
+<div class="block text"><div class="body">방법은 의외로 간단하다.<br>AI한테 단순하게 "아이디어 내줘" 하지 말고 단계별로 시키는 거다.<br><br>첫째, 내가 매주 반복하는 단순 노가다 업무 3개 꼽기.<br>둘째, 그 업무 데이터가 어떤 형태인지 알려주기.<br>셋째, 실행 시나리오랑 기획서 양식대로 출력하라고 지시하기.<br><br>이 순서대로만 프롬프트 던지면 뼈대가 바로 나온다.</div><button class="copy" data-copy="방법은 의외로 간단하다.
+AI한테 단순하게 "아이디어 내줘" 하지 말고 단계별로 시키는 거다.
+
+첫째, 내가 매주 반복하는 단순 노가다 업무 3개 꼽기.
+둘째, 그 업무 데이터가 어떤 형태인지 알려주기.
+셋째, 실행 시나리오랑 기획서 양식대로 출력하라고 지시하기.
+
+이 순서대로만 프롬프트 던지면 뼈대가 바로 나온다.">이 부분 복사</button></div>
+<div class="block img"><div class="imgno">사진 3</div><img src="../images/20261206-0345-ai-10-compare.png" alt="비교표"><div class="fname">20261206-0345-ai-10-compare.png</div><a class="dl" href="../images/20261206-0345-ai-10-compare.png" download>사진 저장</a></div>
+<div class="block text"><div class="body">보통 제안서 쓰다 막히는 이유가 있더라.<br>"마케팅 업무에 AI 활용법 알려줘"처럼 너무 넓게 물어봐서 그렇다.<br><br>이렇게 치면 어디서 본 듯한 뻔한 답변만 나온다.<br>내 직무, 내 하루 루틴, 자주 쓰는 파일 형태까지 지정해야 제대로 된 기획서가 나온다.<br><br>질문 구조 하나만 제대로 바꾸면 출력물 퀄리티가 완전히 달라지네.</div><button class="copy" data-copy="보통 제안서 쓰다 막히는 이유가 있더라.
+"마케팅 업무에 AI 활용법 알려줘"처럼 너무 넓게 물어봐서 그렇다.
+
+이렇게 치면 어디서 본 듯한 뻔한 답변만 나온다.
+내 직무, 내 하루 루틴, 자주 쓰는 파일 형태까지 지정해야 제대로 된 기획서가 나온다.
+
+질문 구조 하나만 제대로 바꾸면 출력물 퀄리티가 완전히 달라지네.">이 부분 복사</button></div>
+<div class="block img"><div class="imgno">사진 4</div><img src="../images/20261206-0345-ai-10-steps.png" alt="단계별 가이드"><div class="fname">20261206-0345-ai-10-steps.png</div><a class="dl" href="../images/20261206-0345-ai-10-steps.png" download>사진 저장</a></div>
+<div class="block text"><div class="body">실제로 복사해서 써먹기 좋은 프롬프트 템플릿이다.<br>내용만 본인 업무로 바꿔 넣으면 된다.<br><br>[프롬프트 예시]<br>"너는 사내 생산성 혁신 컨설턴트야.<br>내 직무: [재무/회계]<br>반복 업무: [매월 수기로 영수증 내역 엑셀 정리 및 분개 작업]<br>목표: AI 자동화 업무 개선 제안서 작성<br><br>아래 항목을 포함해서 사내 제출용 1페이지 기획안으로 작성해줘.<br>1. 현재 업무의 페인포인트<br>2. AI 도입 실행 시나리오 (입력 데이터 -&gt; 처리 방식 -&gt; 결과물)<br>3. 기대효과 (소요 시간 절감률, 오작동 리스크 감소)"<br><br>이렇게 던져보면 기획서 서론부터 기대효과 수치까지 깔끔하게 정리해준다.</div><button class="copy" data-copy="실제로 복사해서 써먹기 좋은 프롬프트 템플릿이다.
+내용만 본인 업무로 바꿔 넣으면 된다.
+
+[프롬프트 예시]
+"너는 사내 생산성 혁신 컨설턴트야.
+내 직무: [재무/회계]
+반복 업무: [매월 수기로 영수증 내역 엑셀 정리 및 분개 작업]
+목표: AI 자동화 업무 개선 제안서 작성
+
+아래 항목을 포함해서 사내 제출용 1페이지 기획안으로 작성해줘.
+1. 현재 업무의 페인포인트
+2. AI 도입 실행 시나리오 (입력 데이터 -&gt; 처리 방식 -&gt; 결과물)
+3. 기대효과 (소요 시간 절감률, 오작동 리스크 감소)"
+
+이렇게 던져보면 기획서 서론부터 기대효과 수치까지 깔끔하게 정리해준다.">이 부분 복사</button></div>
+<div class="block img"><div class="imgno">사진 5</div><img src="../images/20261206-0345-ai-10-summary.png" alt="핵심 요약"><div class="fname">20261206-0345-ai-10-summary.png</div><a class="dl" href="../images/20261206-0345-ai-10-summary.png" download>사진 저장</a></div>
+<div class="block text"><div class="body">사내 공모전이나 혁신 제안서 챙기는 거, 생각보다 어렵지 않다.<br>오늘 바로 메모장 켜서 내 반복 업무부터 적어보자.<br><br>프롬프트 몇 줄로 10분 만에 근사한 기획서 하나 뚝딱 완성해보길 바란다.</div><button class="copy" data-copy="사내 공모전이나 혁신 제안서 챙기는 거, 생각보다 어렵지 않다.
+오늘 바로 메모장 켜서 내 반복 업무부터 적어보자.
+
+프롬프트 몇 줄로 10분 만에 근사한 기획서 하나 뚝딱 완성해보길 바란다.">이 부분 복사</button></div>
+
+  <div class="source">참고 기사: <a href="https://news.google.com/rss/articles/CBMiZkFVX3lxTFBAzNV5Z3RDMklHUTE3SGpsMlRrX0FTMTJDSWZZUGEtQzNrTEJHSVFSaU5sTklRVWlpZFRCa0FLendqaEFmdUpzeXAzX1gzaVBDX1lyVVAtSElLWWdlVVZEZ3Badw?oc=5" target="_blank" rel="noopener">강남구도시관리공단, AI 업무활용 공모전 개최…우수사례 10건 발굴 - 강남포스트</a></div>
+</div>
+
+<div class="allbar">
+  <button id="all" data-copy="( 사진 여기 — thumbnail )
+사내 AI 공모전 공지가 뜨면 다들 비슷하게 반응한다.
+"뭘 제출해야 하지?" 하고 창을 닫아버린다.
+
+거창한 AI 모델이나 시스템을 기획하려는 사람이 많은데.
+사실 평가하는 쪽에서 보는 건 뻔하다.
+실제로 내 업무 시간을 줄여주느냐다.
+
+10분 만에 깔끔한 기획서 뼈대 뽑는 법이 있더라.
+핵심은 내 반복 업무부터 뜯어보는 거다.
+
+( 사진 여기 — diagram )
+방법은 의외로 간단하다.
+AI한테 단순하게 "아이디어 내줘" 하지 말고 단계별로 시키는 거다.
+
+첫째, 내가 매주 반복하는 단순 노가다 업무 3개 꼽기.
+둘째, 그 업무 데이터가 어떤 형태인지 알려주기.
+셋째, 실행 시나리오랑 기획서 양식대로 출력하라고 지시하기.
+
+이 순서대로만 프롬프트 던지면 뼈대가 바로 나온다.
+
+( 사진 여기 — compare )
+보통 제안서 쓰다 막히는 이유가 있더라.
+"마케팅 업무에 AI 활용법 알려줘"처럼 너무 넓게 물어봐서 그렇다.
+
+이렇게 치면 어디서 본 듯한 뻔한 답변만 나온다.
+내 직무, 내 하루 루틴, 자주 쓰는 파일 형태까지 지정해야 제대로 된 기획서가 나온다.
+
+질문 구조 하나만 제대로 바꾸면 출력물 퀄리티가 완전히 달라지네.
+
+( 사진 여기 — steps )
+실제로 복사해서 써먹기 좋은 프롬프트 템플릿이다.
+내용만 본인 업무로 바꿔 넣으면 된다.
+
+[프롬프트 예시]
+"너는 사내 생산성 혁신 컨설턴트야.
+내 직무: [재무/회계]
+반복 업무: [매월 수기로 영수증 내역 엑셀 정리 및 분개 작업]
+목표: AI 자동화 업무 개선 제안서 작성
+
+아래 항목을 포함해서 사내 제출용 1페이지 기획안으로 작성해줘.
+1. 현재 업무의 페인포인트
+2. AI 도입 실행 시나리오 (입력 데이터 -&gt; 처리 방식 -&gt; 결과물)
+3. 기대효과 (소요 시간 절감률, 오작동 리스크 감소)"
+
+이렇게 던져보면 기획서 서론부터 기대효과 수치까지 깔끔하게 정리해준다.
+
+( 사진 여기 — summary )
+사내 공모전이나 혁신 제안서 챙기는 거, 생각보다 어렵지 않다.
+오늘 바로 메모장 켜서 내 반복 업무부터 적어보자.
+
+프롬프트 몇 줄로 10분 만에 근사한 기획서 하나 뚝딱 완성해보길 바란다.">본문 전체 복사</button>
+</div>
+
+<script>
+document.addEventListener('click', function (e) {
+  var btn = e.target.closest('[data-copy]');
+  if (!btn) return;
+  var text = btn.getAttribute('data-copy');
+  var original = btn.textContent;
+
+  function done() {
+    btn.textContent = '복사됨';
+    btn.classList.add('done');
+    setTimeout(function () {
+      btn.textContent = original;
+      btn.classList.remove('done');
+    }, 1400);
+  }
+
+  if (navigator.clipboard && window.isSecureContext) {
+    navigator.clipboard.writeText(text).then(done);
+  } else {
+    var ta = document.createElement('textarea');
+    ta.value = text;
+    ta.style.position = 'fixed';
+    ta.style.opacity = '0';
+    document.body.appendChild(ta);
+    ta.select();
+    try { document.execCommand('copy'); done(); } catch (err) {}
+    document.body.removeChild(ta);
+  }
+});
+</script>
+</body>
+</html>
