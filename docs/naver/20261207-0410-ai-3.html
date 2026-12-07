@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AI로 보도자료 초안 3분 만에 뚝딱 만드는 프롬프트 — 네이버 원고</title>
+<style>
+  * { box-sizing: border-box; }
+  body {
+    margin: 0; padding: 24px 16px 80px;
+    font-family: -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo",
+                 "Malgun Gothic", sans-serif;
+    background: #F6F7F9; color: #1F2937; line-height: 1.75;
+  }
+  .wrap { max-width: 720px; margin: 0 auto; }
+  .head {
+    background: #03C75A; color: #fff; padding: 20px 22px;
+    border-radius: 14px; margin-bottom: 20px;
+  }
+  .head h1 { margin: 0 0 6px; font-size: 20px; line-height: 1.45; }
+  .head .date { font-size: 13px; opacity: .9; }
+  .card {
+    background: #fff; border-radius: 14px; padding: 18px 20px;
+    margin-bottom: 16px; border: 1px solid #E5E7EB;
+  }
+  .card h2 {
+    margin: 0 0 12px; font-size: 15px; color: #6B7280;
+    font-weight: 700; letter-spacing: .3px;
+  }
+  ul { margin: 0; padding: 0; list-style: none; }
+  ul li {
+    display: flex; align-items: center; gap: 10px;
+    padding: 9px 0; border-bottom: 1px solid #F3F4F6;
+  }
+  ul li:last-child { border-bottom: 0; }
+  ul li .t { flex: 1; font-size: 15px; }
+  .copy {
+    border: 0; background: #EEF2FF; color: #4F46E5;
+    padding: 7px 13px; border-radius: 8px; font-size: 13px;
+    cursor: pointer; white-space: nowrap; font-weight: 600;
+  }
+  .copy:hover { background: #E0E7FF; }
+  .copy.done { background: #DCFCE7; color: #16A34A; }
+  .tags { color: #2563EB; font-size: 14px; word-break: keep-all; }
+  .block {
+    background: #fff; border: 1px solid #E5E7EB;
+    border-radius: 14px; padding: 16px 18px; margin-bottom: 12px;
+  }
+  .block.text .body { font-size: 15.5px; margin-bottom: 12px; }
+  .block.img { text-align: center; background: #FAFBFC; }
+  .block.img img {
+    width: 100%; height: auto; border-radius: 10px; display: block;
+  }
+  .imgno {
+    font-size: 12px; color: #9CA3AF; margin-bottom: 8px;
+    font-weight: 700; letter-spacing: .5px;
+  }
+  .fname {
+    font-size: 12px; color: #9CA3AF; margin-top: 8px;
+    font-family: ui-monospace, Menlo, monospace;
+  }
+  .dl {
+    display: inline-block; margin-top: 10px; padding: 8px 16px;
+    background: #F3F4F6; color: #374151; border-radius: 8px;
+    text-decoration: none; font-size: 13px; font-weight: 600;
+  }
+  .source {
+    font-size: 13px; color: #9CA3AF; margin-top: 22px;
+    padding-top: 14px; border-top: 1px solid #E5E7EB;
+  }
+  .source a { color: #6B7280; }
+  .allbar {
+    position: fixed; left: 0; right: 0; bottom: 0;
+    background: #fff; border-top: 1px solid #E5E7EB;
+    padding: 12px 16px; text-align: center;
+  }
+  .allbar button {
+    width: 100%; max-width: 720px; padding: 14px;
+    background: #03C75A; color: #fff; border: 0;
+    border-radius: 10px; font-size: 15px; font-weight: 700; cursor: pointer;
+  }
+  .allbar button.done { background: #16A34A; }
+  .guide {
+    background: #FFFBEB; border: 1px solid #FDE68A;
+    border-radius: 12px; padding: 14px 18px; margin-bottom: 16px;
+    font-size: 14px; color: #92400E;
+  }
+  .guide b { display: block; margin-bottom: 6px; }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <div class="head">
+    <h1>AI로 보도자료 초안 3분 만에 뚝딱 만드는 프롬프트</h1>
+    <div class="date">2026년 12월 07일 04:10 생성</div>
+  </div>
+
+  <div class="guide">
+    <b>이렇게 쓰면 됩니다</b>
+    네이버 블로그 글쓰기를 연 뒤, 아래 본문을 순서대로 복사해 붙여넣고
+    사진 자리에는 저장한 이미지를 올리면 됩니다.
+  </div>
+
+  <div class="card">
+    <h2>제목 후보</h2>
+    <ul><li><span class="t">AI로 보도자료 초안 3분 만에 뚝딱 만드는 프롬프트</span><button class="copy" data-copy="AI로 보도자료 초안 3분 만에 뚝딱 만드는 프롬프트">복사</button></li><li><span class="t">기자가 좋아하는 보도자료, 챗GPT 프롬프트 작성법</span><button class="copy" data-copy="기자가 좋아하는 보도자료, 챗GPT 프롬프트 작성법">복사</button></li><li><span class="t">신제품 행사 홍보용 AI 보도자료 작성 꿀팁</span><button class="copy" data-copy="신제품 행사 홍보용 AI 보도자료 작성 꿀팁">복사</button></li></ul>
+  </div>
+
+  <div class="card">
+    <h2>태그</h2>
+    <div class="tags">#AI보도자료작성 #챗GPT보도자료 #보도자료프롬프트 #언론홍보글쓰기 #AI업무활용 #마케터꿀팁 #생산성향상</div>
+    <div style="margin-top:12px">
+      <button class="copy" data-copy="#AI보도자료작성 #챗GPT보도자료 #보도자료프롬프트 #언론홍보글쓰기 #AI업무활용 #마케터꿀팁 #생산성향상">태그 전체 복사</button>
+    </div>
+  </div>
+
+  <div class="card">
+    <h2>본문</h2>
+  </div>
+
+  <div class="block img"><div class="imgno">사진 1</div><img src="../images/20261207-0410-ai-3-thumbnail-sq.png" alt="대표 이미지"><div class="fname">20261207-0410-ai-3-thumbnail-sq.png</div><a class="dl" href="../images/20261207-0410-ai-3-thumbnail-sq.png" download>사진 저장</a></div>
+<div class="block text"><div class="body">신제품 나왔을 때 보도자료 쓰는 게 제일 귀찮다.<br>기사 톤앤매너 맞추는 것도 일이고.<br>헤드라인 고민하다 하루 다 가더라.<br><br>챗GPT에 그냥 "보도자료 써줘" 하면?<br>이상한 블로그 홍보글처럼 나온다.<br>기자들은 이런 글 절대 안 본다.</div><button class="copy" data-copy="신제품 나왔을 때 보도자료 쓰는 게 제일 귀찮다.
+기사 톤앤매너 맞추는 것도 일이고.
+헤드라인 고민하다 하루 다 가더라.
+
+챗GPT에 그냥 "보도자료 써줘" 하면?
+이상한 블로그 홍보글처럼 나온다.
+기자들은 이런 글 절대 안 본다.">이 부분 복사</button></div>
+<div class="block img"><div class="imgno">사진 2</div><img src="../images/20261207-0410-ai-3-compare.png" alt="비교표"><div class="fname">20261207-0410-ai-3-compare.png</div><a class="dl" href="../images/20261207-0410-ai-3-compare.png" download>사진 저장</a></div>
+<div class="block text"><div class="body">핵심은 프롬프트 구조다.<br>AI는 양식을 정해주지 않으면 소설을 쓴다.<br>기사 양식만 딱 잡아주면 3분 만에 초안 나온다.<br><br>요즘은 마케터들도 다 AI로 보도자료 뼈대 잡더라.<br>세부 사실만 직접 입력하고 글감은 AI한테 맡기는 거다.</div><button class="copy" data-copy="핵심은 프롬프트 구조다.
+AI는 양식을 정해주지 않으면 소설을 쓴다.
+기사 양식만 딱 잡아주면 3분 만에 초안 나온다.
+
+요즘은 마케터들도 다 AI로 보도자료 뼈대 잡더라.
+세부 사실만 직접 입력하고 글감은 AI한테 맡기는 거다.">이 부분 복사</button></div>
+<div class="block img"><div class="imgno">사진 3</div><img src="../images/20261207-0410-ai-3-diagram.png" alt="동작 구조 다이어그램"><div class="fname">20261207-0410-ai-3-diagram.png</div><a class="dl" href="../images/20261207-0410-ai-3-diagram.png" download>사진 저장</a></div>
+<div class="block text"><div class="body">기자가 좋아하는 보도자료 구조는 정해져 있다.<br>메인 헤드라인, 부제목, 리드문, 본문, 기업 정보 순이다.<br>육하원칙이 깔끔하게 들어가야 기사화 확률이 올라간다.<br><br>이걸 프롬프트에 그대로 넣어주면 끝난다.</div><button class="copy" data-copy="기자가 좋아하는 보도자료 구조는 정해져 있다.
+메인 헤드라인, 부제목, 리드문, 본문, 기업 정보 순이다.
+육하원칙이 깔끔하게 들어가야 기사화 확률이 올라간다.
+
+이걸 프롬프트에 그대로 넣어주면 끝난다.">이 부분 복사</button></div>
+<div class="block img"><div class="imgno">사진 4</div><img src="../images/20261207-0410-ai-3-steps.png" alt="단계별 가이드"><div class="fname">20261207-0410-ai-3-steps.png</div><a class="dl" href="../images/20261207-0410-ai-3-steps.png" download>사진 저장</a></div>
+<div class="block text"><div class="body">따라 해볼 수 있게 프롬프트 틀을 들고 왔다.<br>아래 양식을 복사해서 내용만 바꿔 넣어보자.<br><br>---<br>[역할] 너는 10년 차 베테랑 경제부 기자다.<br>[작성 규칙]<br>1. 역삼각형 구조(가장 중요한 내용을 리드문에 배치)로 작성할 것<br>2. 객관적인 보도체(~다 로 끝남) 사용<br>3. 과장된 수식어 제거<br><br>[핵심 정보]<br>- 제품명/행사명:<br>- 대상 고객:<br>- 출시/개최 목적:<br>- 핵심 특징 3가지:<br>---<br><br>이렇게 넣으면 기자들이 쓰는 어조 그대로 나온다.<br>수식어 빼라는 조건을 넣어야 광고 티가 안 난다.</div><button class="copy" data-copy="따라 해볼 수 있게 프롬프트 틀을 들고 왔다.
+아래 양식을 복사해서 내용만 바꿔 넣어보자.
+
+---
+[역할] 너는 10년 차 베테랑 경제부 기자다.
+[작성 규칙]
+1. 역삼각형 구조(가장 중요한 내용을 리드문에 배치)로 작성할 것
+2. 객관적인 보도체(~다 로 끝남) 사용
+3. 과장된 수식어 제거
+
+[핵심 정보]
+- 제품명/행사명:
+- 대상 고객:
+- 출시/개최 목적:
+- 핵심 특징 3가지:
+---
+
+이렇게 넣으면 기자들이 쓰는 어조 그대로 나온다.
+수식어 빼라는 조건을 넣어야 광고 티가 안 난다.">이 부분 복사</button></div>
+<div class="block img"><div class="imgno">사진 5</div><img src="../images/20261207-0410-ai-3-summary.png" alt="핵심 요약"><div class="fname">20261207-0410-ai-3-summary.png</div><a class="dl" href="../images/20261207-0410-ai-3-summary.png" download>사진 저장</a></div>
+<div class="block text"><div class="body">초안 나오는 데 3분도 안 걸린다.<br>나온 글에서 어색한 단어만 몇 개 수정하면 완성이다.<br>오늘 신제품 홍보나 행사 준비 중이라면 바로 써보자.<br>업무 시간이 진짜 절반으로 줄어든다.</div><button class="copy" data-copy="초안 나오는 데 3분도 안 걸린다.
+나온 글에서 어색한 단어만 몇 개 수정하면 완성이다.
+오늘 신제품 홍보나 행사 준비 중이라면 바로 써보자.
+업무 시간이 진짜 절반으로 줄어든다.">이 부분 복사</button></div>
+
+  <div class="source">참고 기사: <a href="https://news.google.com/rss/articles/CBMiYEFVX3lxTE96RHJKU2ZpTVV0Sm91cGVVdnBuNVZXTWlnY0NMSzZLX2tlbkktVFpDMHZBUXJlZDVyZXl0ODFWVGgzblpiVDlUY3gxMzRyUndNZXU3dnhkVmIzbU5yNTc1btIBYEFVX3lxTE96RHJKU2ZpTVV0Sm91cGVVdnBuNVZXTWlnY0NMSzZLX2tlbkktVFpDMHZBUXJlZDVyZXl0ODFWVGgzblpiVDlUY3gxMzRyUndNZXU3dnhkVmIzbU5yNTc1bg?oc=5" target="_blank" rel="noopener">철원군, 전 직원 대상 'AI 활용 보도자료 작성법' 교육 - 연합뉴스</a></div>
+</div>
+
+<div class="allbar">
+  <button id="all" data-copy="( 사진 여기 — thumbnail )
+
+신제품 나왔을 때 보도자료 쓰는 게 제일 귀찮다.
+기사 톤앤매너 맞추는 것도 일이고.
+헤드라인 고민하다 하루 다 가더라.
+
+챗GPT에 그냥 "보도자료 써줘" 하면?
+이상한 블로그 홍보글처럼 나온다.
+기자들은 이런 글 절대 안 본다.
+
+( 사진 여기 — compare )
+
+핵심은 프롬프트 구조다.
+AI는 양식을 정해주지 않으면 소설을 쓴다.
+기사 양식만 딱 잡아주면 3분 만에 초안 나온다.
+
+요즘은 마케터들도 다 AI로 보도자료 뼈대 잡더라.
+세부 사실만 직접 입력하고 글감은 AI한테 맡기는 거다.
+
+( 사진 여기 — diagram )
+
+기자가 좋아하는 보도자료 구조는 정해져 있다.
+메인 헤드라인, 부제목, 리드문, 본문, 기업 정보 순이다.
+육하원칙이 깔끔하게 들어가야 기사화 확률이 올라간다.
+
+이걸 프롬프트에 그대로 넣어주면 끝난다.
+
+( 사진 여기 — steps )
+
+따라 해볼 수 있게 프롬프트 틀을 들고 왔다.
+아래 양식을 복사해서 내용만 바꿔 넣어보자.
+
+---
+[역할] 너는 10년 차 베테랑 경제부 기자다.
+[작성 규칙]
+1. 역삼각형 구조(가장 중요한 내용을 리드문에 배치)로 작성할 것
+2. 객관적인 보도체(~다 로 끝남) 사용
+3. 과장된 수식어 제거
+
+[핵심 정보]
+- 제품명/행사명:
+- 대상 고객:
+- 출시/개최 목적:
+- 핵심 특징 3가지:
+---
+
+이렇게 넣으면 기자들이 쓰는 어조 그대로 나온다.
+수식어 빼라는 조건을 넣어야 광고 티가 안 난다.
+
+( 사진 여기 — summary )
+
+초안 나오는 데 3분도 안 걸린다.
+나온 글에서 어색한 단어만 몇 개 수정하면 완성이다.
+오늘 신제품 홍보나 행사 준비 중이라면 바로 써보자.
+업무 시간이 진짜 절반으로 줄어든다.">본문 전체 복사</button>
+</div>
+
+<script>
+document.addEventListener('click', function (e) {
+  var btn = e.target.closest('[data-copy]');
+  if (!btn) return;
+  var text = btn.getAttribute('data-copy');
+  var original = btn.textContent;
+
+  function done() {
+    btn.textContent = '복사됨';
+    btn.classList.add('done');
+    setTimeout(function () {
+      btn.textContent = original;
+      btn.classList.remove('done');
+    }, 1400);
+  }
+
+  if (navigator.clipboard && window.isSecureContext) {
+    navigator.clipboard.writeText(text).then(done);
+  } else {
+    var ta = document.createElement('textarea');
+    ta.value = text;
+    ta.style.position = 'fixed';
+    ta.style.opacity = '0';
+    document.body.appendChild(ta);
+    ta.select();
+    try { document.execCommand('copy'); done(); } catch (err) {}
+    document.body.removeChild(ta);
+  }
+});
+</script>
+</body>
+</html>
