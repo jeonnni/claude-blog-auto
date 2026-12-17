@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AI로 기획할 때 뻔한 답변만 나온다면? 통념 깨는 3단계 프롬프트 — 네이버 원고</title>
+<style>
+  * { box-sizing: border-box; }
+  body {
+    margin: 0; padding: 24px 16px 80px;
+    font-family: -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo",
+                 "Malgun Gothic", sans-serif;
+    background: #F6F7F9; color: #1F2937; line-height: 1.75;
+  }
+  .wrap { max-width: 720px; margin: 0 auto; }
+  .head {
+    background: #03C75A; color: #fff; padding: 20px 22px;
+    border-radius: 14px; margin-bottom: 20px;
+  }
+  .head h1 { margin: 0 0 6px; font-size: 20px; line-height: 1.45; }
+  .head .date { font-size: 13px; opacity: .9; }
+  .card {
+    background: #fff; border-radius: 14px; padding: 18px 20px;
+    margin-bottom: 16px; border: 1px solid #E5E7EB;
+  }
+  .card h2 {
+    margin: 0 0 12px; font-size: 15px; color: #6B7280;
+    font-weight: 700; letter-spacing: .3px;
+  }
+  ul { margin: 0; padding: 0; list-style: none; }
+  ul li {
+    display: flex; align-items: center; gap: 10px;
+    padding: 9px 0; border-bottom: 1px solid #F3F4F6;
+  }
+  ul li:last-child { border-bottom: 0; }
+  ul li .t { flex: 1; font-size: 15px; }
+  .copy {
+    border: 0; background: #EEF2FF; color: #4F46E5;
+    padding: 7px 13px; border-radius: 8px; font-size: 13px;
+    cursor: pointer; white-space: nowrap; font-weight: 600;
+  }
+  .copy:hover { background: #E0E7FF; }
+  .copy.done { background: #DCFCE7; color: #16A34A; }
+  .tags { color: #2563EB; font-size: 14px; word-break: keep-all; }
+  .block {
+    background: #fff; border: 1px solid #E5E7EB;
+    border-radius: 14px; padding: 16px 18px; margin-bottom: 12px;
+  }
+  .block.text .body { font-size: 15.5px; margin-bottom: 12px; }
+  .block.img { text-align: center; background: #FAFBFC; }
+  .block.img img {
+    width: 100%; height: auto; border-radius: 10px; display: block;
+  }
+  .imgno {
+    font-size: 12px; color: #9CA3AF; margin-bottom: 8px;
+    font-weight: 700; letter-spacing: .5px;
+  }
+  .fname {
+    font-size: 12px; color: #9CA3AF; margin-top: 8px;
+    font-family: ui-monospace, Menlo, monospace;
+  }
+  .dl {
+    display: inline-block; margin-top: 10px; padding: 8px 16px;
+    background: #F3F4F6; color: #374151; border-radius: 8px;
+    text-decoration: none; font-size: 13px; font-weight: 600;
+  }
+  .source {
+    font-size: 13px; color: #9CA3AF; margin-top: 22px;
+    padding-top: 14px; border-top: 1px solid #E5E7EB;
+  }
+  .source a { color: #6B7280; }
+  .allbar {
+    position: fixed; left: 0; right: 0; bottom: 0;
+    background: #fff; border-top: 1px solid #E5E7EB;
+    padding: 12px 16px; text-align: center;
+  }
+  .allbar button {
+    width: 100%; max-width: 720px; padding: 14px;
+    background: #03C75A; color: #fff; border: 0;
+    border-radius: 10px; font-size: 15px; font-weight: 700; cursor: pointer;
+  }
+  .allbar button.done { background: #16A34A; }
+  .guide {
+    background: #FFFBEB; border: 1px solid #FDE68A;
+    border-radius: 12px; padding: 14px 18px; margin-bottom: 16px;
+    font-size: 14px; color: #92400E;
+  }
+  .guide b { display: block; margin-bottom: 6px; }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <div class="head">
+    <h1>AI로 기획할 때 뻔한 답변만 나온다면? 통념 깨는 3단계 프롬프트</h1>
+    <div class="date">2026년 12월 17일 17:11 생성</div>
+  </div>
+
+  <div class="guide">
+    <b>이렇게 쓰면 됩니다</b>
+    네이버 블로그 글쓰기를 연 뒤, 아래 본문을 순서대로 복사해 붙여넣고
+    사진 자리에는 저장한 이미지를 올리면 됩니다.
+  </div>
+
+  <div class="card">
+    <h2>제목 후보</h2>
+    <ul><li><span class="t">AI로 기획할 때 뻔한 답변만 나온다면? 통념 깨는 3단계 프롬프트</span><button class="copy" data-copy="AI로 기획할 때 뻔한 답변만 나온다면? 통념 깨는 3단계 프롬프트">복사</button></li><li><span class="t">챗GPT로 뻔한 아이디어 탈출하는 3단계 기획 프롬프트 작성법</span><button class="copy" data-copy="챗GPT로 뻔한 아이디어 탈출하는 3단계 기획 프롬프트 작성법">복사</button></li><li><span class="t">남들과 똑같은 기획안은 그만, 독창적 인사이트 끌어내는 AI 프롬프트</span><button class="copy" data-copy="남들과 똑같은 기획안은 그만, 독창적 인사이트 끌어내는 AI 프롬프트">복사</button></li></ul>
+  </div>
+
+  <div class="card">
+    <h2>태그</h2>
+    <div class="tags">#AI아이디어기획 #챗GPT프롬프트 #클로드활용법 #기획서AI작성 #프롬프트노하우 #기획아이디어 #AI프롬프트</div>
+    <div style="margin-top:12px">
+      <button class="copy" data-copy="#AI아이디어기획 #챗GPT프롬프트 #클로드활용법 #기획서AI작성 #프롬프트노하우 #기획아이디어 #AI프롬프트">태그 전체 복사</button>
+    </div>
+  </div>
+
+  <div class="card">
+    <h2>본문</h2>
+  </div>
+
+  <div class="block img"><div class="imgno">사진 1</div><img src="../images/20261217-1711-ai-3-thumbnail-sq.png" alt="대표 이미지"><div class="fname">20261217-1711-ai-3-thumbnail-sq.png</div><a class="dl" href="../images/20261217-1711-ai-3-thumbnail-sq.png" download>사진 저장</a></div>
+<div class="block text"><div class="body">AI한테 신규 사업 아이디어나 기획안 뽑아달라고 해본 적 있을 거다.<br><br>근데 결과물 보면 다 어디서 본 것 같다.<br>'트렌디한 앱 출시', '친환경 마케팅', '구독 모델 도입'...<br><br>정말 뻔하디 뻔한 답변만 나온다.<br><br>AI는 기본적으로 학습 데이터의 '평균값'을 내주는 녀석이라 그렇다.<br>그냥 "신선한 아이디어 줘"라고 하면 제일 무난하고 뻔한 걸 가져오더라.</div><button class="copy" data-copy="AI한테 신규 사업 아이디어나 기획안 뽑아달라고 해본 적 있을 거다.
+
+근데 결과물 보면 다 어디서 본 것 같다.
+'트렌디한 앱 출시', '친환경 마케팅', '구독 모델 도입'...
+
+정말 뻔하디 뻔한 답변만 나온다.
+
+AI는 기본적으로 학습 데이터의 '평균값'을 내주는 녀석이라 그렇다.
+그냥 "신선한 아이디어 줘"라고 하면 제일 무난하고 뻔한 걸 가져오더라.">이 부분 복사</button></div>
+<div class="block img"><div class="imgno">사진 2</div><img src="../images/20261217-1711-ai-3-diagram.png" alt="동작 구조 다이어그램"><div class="fname">20261217-1711-ai-3-diagram.png</div><a class="dl" href="../images/20261217-1711-ai-3-diagram.png" download>사진 저장</a></div>
+<div class="block text"><div class="body">남들과 똑같은 기획으로는 시장에서 차별화되기 힘들다.<br>AI한테서 뻔한 통념을 깨는 독창적인 아이디어를 뽑아내려면 프롬프트 구조부터 바꿔야 한다.<br><br>내가 자주 쓰는 3단계 프롬프트 구조가 있다.<br>이대로만 던지면 AI가 눈치 보지 않고 날카로운 기획안을 내놓는다.</div><button class="copy" data-copy="남들과 똑같은 기획으로는 시장에서 차별화되기 힘들다.
+AI한테서 뻔한 통념을 깨는 독창적인 아이디어를 뽑아내려면 프롬프트 구조부터 바꿔야 한다.
+
+내가 자주 쓰는 3단계 프롬프트 구조가 있다.
+이대로만 던지면 AI가 눈치 보지 않고 날카로운 기획안을 내놓는다.">이 부분 복사</button></div>
+<div class="block img"><div class="imgno">사진 3</div><img src="../images/20261217-1711-ai-3-compare.png" alt="비교표"><div class="fname">20261217-1711-ai-3-compare.png</div><a class="dl" href="../images/20261217-1711-ai-3-compare.png" download>사진 저장</a></div>
+<div class="block text"><div class="body">기존 방식과 3단계 프롬프트 방식을 비교해 보면 확실히 차이가 난다.<br><br>그냥 물어보면 누구나 생각하는 평균적인 답만 나온다.<br>반면 통념을 명시하고 그걸 뒤집으라고 명령하면 전혀 다른 각도의 인사이트가 튀어나오더라.<br><br>그럼 실제 프롬프트 작성 3단계를 살펴보자.</div><button class="copy" data-copy="기존 방식과 3단계 프롬프트 방식을 비교해 보면 확실히 차이가 난다.
+
+그냥 물어보면 누구나 생각하는 평균적인 답만 나온다.
+반면 통념을 명시하고 그걸 뒤집으라고 명령하면 전혀 다른 각도의 인사이트가 튀어나오더라.
+
+그럼 실제 프롬프트 작성 3단계를 살펴보자.">이 부분 복사</button></div>
+<div class="block img"><div class="imgno">사진 4</div><img src="../images/20261217-1711-ai-3-steps.png" alt="단계별 가이드"><div class="fname">20261217-1711-ai-3-steps.png</div><a class="dl" href="../images/20261217-1711-ai-3-steps.png" download>사진 저장</a></div>
+<div class="block text"><div class="body">1단계: 업계의 '당연한 통념' 명시하기<br>먼저 AI에게 "이 분야에서 사람들이 당연하게 생각하는 관행이나 통념 5가지를 적어줘"라고 시킨다.<br>예를 들어 "카페 창업에서 당연하게 여겨지는 통념 5가지를 써줘"라고 입력하는 거다.<br><br>2단계: 그 통념을 정반대로 뒤집기<br>그다음 "방금 적은 5가지 통념을 정반대로 뒤집은 아이디어를 제안해 줘"라고 명령한다.<br>"앉아서 마시는 공간을 없앤다면?", "커피 맛이 아니라 딴 걸 파는 거라면?"처럼 반전 조건을 주는 거다.<br><br>3단계: 현실적인 실행안으로 재구성하기<br>마지막으로 "그중 가장 파격적이지만 현실적으로 실행 가능한 3가지를 골라 사업 기획서 형태로 다듬어줘"라고 던진다.<br><br>이렇게 질문 흐름을 짜면 AI가 단순 평균값이 아니라, 비어있는 시장을 노리는 독창적인 아이디어를 만들어낸다.</div><button class="copy" data-copy="1단계: 업계의 '당연한 통념' 명시하기
+먼저 AI에게 "이 분야에서 사람들이 당연하게 생각하는 관행이나 통념 5가지를 적어줘"라고 시킨다.
+예를 들어 "카페 창업에서 당연하게 여겨지는 통념 5가지를 써줘"라고 입력하는 거다.
+
+2단계: 그 통념을 정반대로 뒤집기
+그다음 "방금 적은 5가지 통념을 정반대로 뒤집은 아이디어를 제안해 줘"라고 명령한다.
+"앉아서 마시는 공간을 없앤다면?", "커피 맛이 아니라 딴 걸 파는 거라면?"처럼 반전 조건을 주는 거다.
+
+3단계: 현실적인 실행안으로 재구성하기
+마지막으로 "그중 가장 파격적이지만 현실적으로 실행 가능한 3가지를 골라 사업 기획서 형태로 다듬어줘"라고 던진다.
+
+이렇게 질문 흐름을 짜면 AI가 단순 평균값이 아니라, 비어있는 시장을 노리는 독창적인 아이디어를 만들어낸다.">이 부분 복사</button></div>
+<div class="block img"><div class="imgno">사진 5</div><img src="../images/20261217-1711-ai-3-summary.png" alt="핵심 요약"><div class="fname">20261217-1711-ai-3-summary.png</div><a class="dl" href="../images/20261217-1711-ai-3-summary.png" download>사진 저장</a></div>
+<div class="block text"><div class="body">정리하자면 핵심은 간단하다.<br>AI에게 질문할 때 평균을 물어보지 말고, '통념 파괴'를 조건으로 걸어야 한다.<br><br>오늘 바로 프롬프트를 켜고 테스트해 보자.<br>뻔했던 기획안이 완전히 달라지는 걸 바로 경험할 수 있을 거다.</div><button class="copy" data-copy="정리하자면 핵심은 간단하다.
+AI에게 질문할 때 평균을 물어보지 말고, '통념 파괴'를 조건으로 걸어야 한다.
+
+오늘 바로 프롬프트를 켜고 테스트해 보자.
+뻔했던 기획안이 완전히 달라지는 걸 바로 경험할 수 있을 거다.">이 부분 복사</button></div>
+
+  <div class="source">참고 기사: <a href="https://news.google.com/rss/articles/CBMiW0FVX3lxTE4tX2J5V3lfZGs3bmduSWxxaVpvakFDNUdPclpJMDk5T3Z2U0s1MVZKMzV0Y2FSd2x0N29haV9vLVFabFhwNUhVbGpndUZKMnl0ODduYzd1QjNSOUnSAWBBVV95cUxNdm1obEpiVURkOEJ4NUNSOTFUMU9La2lJTi1Sa0NUa3h4alQ2Vk4tR1RkNnFMRVJ1TmpSdUdPa0dJVmdjNTlPcVNZUF9kN3RDbHN2MHZjSmd3YjdYNkNVcDU?oc=5" target="_blank" rel="noopener">대학서 AI 활용해 시험 봤더니…논쟁적 사고도 평균으로 수렴 - 연합뉴스</a></div>
+</div>
+
+<div class="allbar">
+  <button id="all" data-copy="( 사진 여기 — thumbnail )
+
+AI한테 신규 사업 아이디어나 기획안 뽑아달라고 해본 적 있을 거다.
+
+근데 결과물 보면 다 어디서 본 것 같다.
+'트렌디한 앱 출시', '친환경 마케팅', '구독 모델 도입'...
+
+정말 뻔하디 뻔한 답변만 나온다.
+
+AI는 기본적으로 학습 데이터의 '평균값'을 내주는 녀석이라 그렇다.
+그냥 "신선한 아이디어 줘"라고 하면 제일 무난하고 뻔한 걸 가져오더라.
+
+( 사진 여기 — diagram )
+
+남들과 똑같은 기획으로는 시장에서 차별화되기 힘들다.
+AI한테서 뻔한 통념을 깨는 독창적인 아이디어를 뽑아내려면 프롬프트 구조부터 바꿔야 한다.
+
+내가 자주 쓰는 3단계 프롬프트 구조가 있다.
+이대로만 던지면 AI가 눈치 보지 않고 날카로운 기획안을 내놓는다.
+
+( 사진 여기 — compare )
+
+기존 방식과 3단계 프롬프트 방식을 비교해 보면 확실히 차이가 난다.
+
+그냥 물어보면 누구나 생각하는 평균적인 답만 나온다.
+반면 통념을 명시하고 그걸 뒤집으라고 명령하면 전혀 다른 각도의 인사이트가 튀어나오더라.
+
+그럼 실제 프롬프트 작성 3단계를 살펴보자.
+
+( 사진 여기 — steps )
+
+1단계: 업계의 '당연한 통념' 명시하기
+먼저 AI에게 "이 분야에서 사람들이 당연하게 생각하는 관행이나 통념 5가지를 적어줘"라고 시킨다.
+예를 들어 "카페 창업에서 당연하게 여겨지는 통념 5가지를 써줘"라고 입력하는 거다.
+
+2단계: 그 통념을 정반대로 뒤집기
+그다음 "방금 적은 5가지 통념을 정반대로 뒤집은 아이디어를 제안해 줘"라고 명령한다.
+"앉아서 마시는 공간을 없앤다면?", "커피 맛이 아니라 딴 걸 파는 거라면?"처럼 반전 조건을 주는 거다.
+
+3단계: 현실적인 실행안으로 재구성하기
+마지막으로 "그중 가장 파격적이지만 현실적으로 실행 가능한 3가지를 골라 사업 기획서 형태로 다듬어줘"라고 던진다.
+
+이렇게 질문 흐름을 짜면 AI가 단순 평균값이 아니라, 비어있는 시장을 노리는 독창적인 아이디어를 만들어낸다.
+
+( 사진 여기 — summary )
+
+정리하자면 핵심은 간단하다.
+AI에게 질문할 때 평균을 물어보지 말고, '통념 파괴'를 조건으로 걸어야 한다.
+
+오늘 바로 프롬프트를 켜고 테스트해 보자.
+뻔했던 기획안이 완전히 달라지는 걸 바로 경험할 수 있을 거다.">본문 전체 복사</button>
+</div>
+
+<script>
+document.addEventListener('click', function (e) {
+  var btn = e.target.closest('[data-copy]');
+  if (!btn) return;
+  var text = btn.getAttribute('data-copy');
+  var original = btn.textContent;
+
+  function done() {
+    btn.textContent = '복사됨';
+    btn.classList.add('done');
+    setTimeout(function () {
+      btn.textContent = original;
+      btn.classList.remove('done');
+    }, 1400);
+  }
+
+  if (navigator.clipboard && window.isSecureContext) {
+    navigator.clipboard.writeText(text).then(done);
+  } else {
+    var ta = document.createElement('textarea');
+    ta.value = text;
+    ta.style.position = 'fixed';
+    ta.style.opacity = '0';
+    document.body.appendChild(ta);
+    ta.select();
+    try { document.execCommand('copy'); done(); } catch (err) {}
+    document.body.removeChild(ta);
+  }
+});
+</script>
+</body>
+</html>
