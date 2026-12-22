@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>외주 견적서 작성할 때 AI로 3분 만에 공수 산출하는 법 — 네이버 원고</title>
+<style>
+  * { box-sizing: border-box; }
+  body {
+    margin: 0; padding: 24px 16px 80px;
+    font-family: -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo",
+                 "Malgun Gothic", sans-serif;
+    background: #F6F7F9; color: #1F2937; line-height: 1.75;
+  }
+  .wrap { max-width: 720px; margin: 0 auto; }
+  .head {
+    background: #03C75A; color: #fff; padding: 20px 22px;
+    border-radius: 14px; margin-bottom: 20px;
+  }
+  .head h1 { margin: 0 0 6px; font-size: 20px; line-height: 1.45; }
+  .head .date { font-size: 13px; opacity: .9; }
+  .card {
+    background: #fff; border-radius: 14px; padding: 18px 20px;
+    margin-bottom: 16px; border: 1px solid #E5E7EB;
+  }
+  .card h2 {
+    margin: 0 0 12px; font-size: 15px; color: #6B7280;
+    font-weight: 700; letter-spacing: .3px;
+  }
+  ul { margin: 0; padding: 0; list-style: none; }
+  ul li {
+    display: flex; align-items: center; gap: 10px;
+    padding: 9px 0; border-bottom: 1px solid #F3F4F6;
+  }
+  ul li:last-child { border-bottom: 0; }
+  ul li .t { flex: 1; font-size: 15px; }
+  .copy {
+    border: 0; background: #EEF2FF; color: #4F46E5;
+    padding: 7px 13px; border-radius: 8px; font-size: 13px;
+    cursor: pointer; white-space: nowrap; font-weight: 600;
+  }
+  .copy:hover { background: #E0E7FF; }
+  .copy.done { background: #DCFCE7; color: #16A34A; }
+  .tags { color: #2563EB; font-size: 14px; word-break: keep-all; }
+  .block {
+    background: #fff; border: 1px solid #E5E7EB;
+    border-radius: 14px; padding: 16px 18px; margin-bottom: 12px;
+  }
+  .block.text .body { font-size: 15.5px; margin-bottom: 12px; }
+  .block.img { text-align: center; background: #FAFBFC; }
+  .block.img img {
+    width: 100%; height: auto; border-radius: 10px; display: block;
+  }
+  .imgno {
+    font-size: 12px; color: #9CA3AF; margin-bottom: 8px;
+    font-weight: 700; letter-spacing: .5px;
+  }
+  .fname {
+    font-size: 12px; color: #9CA3AF; margin-top: 8px;
+    font-family: ui-monospace, Menlo, monospace;
+  }
+  .dl {
+    display: inline-block; margin-top: 10px; padding: 8px 16px;
+    background: #F3F4F6; color: #374151; border-radius: 8px;
+    text-decoration: none; font-size: 13px; font-weight: 600;
+  }
+  .source {
+    font-size: 13px; color: #9CA3AF; margin-top: 22px;
+    padding-top: 14px; border-top: 1px solid #E5E7EB;
+  }
+  .source a { color: #6B7280; }
+  .allbar {
+    position: fixed; left: 0; right: 0; bottom: 0;
+    background: #fff; border-top: 1px solid #E5E7EB;
+    padding: 12px 16px; text-align: center;
+  }
+  .allbar button {
+    width: 100%; max-width: 720px; padding: 14px;
+    background: #03C75A; color: #fff; border: 0;
+    border-radius: 10px; font-size: 15px; font-weight: 700; cursor: pointer;
+  }
+  .allbar button.done { background: #16A34A; }
+  .guide {
+    background: #FFFBEB; border: 1px solid #FDE68A;
+    border-radius: 12px; padding: 14px 18px; margin-bottom: 16px;
+    font-size: 14px; color: #92400E;
+  }
+  .guide b { display: block; margin-bottom: 6px; }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <div class="head">
+    <h1>외주 견적서 작성할 때 AI로 3분 만에 공수 산출하는 법</h1>
+    <div class="date">2026년 12월 22일 03:45 생성</div>
+  </div>
+
+  <div class="guide">
+    <b>이렇게 쓰면 됩니다</b>
+    네이버 블로그 글쓰기를 연 뒤, 아래 본문을 순서대로 복사해 붙여넣고
+    사진 자리에는 저장한 이미지를 올리면 됩니다.
+  </div>
+
+  <div class="card">
+    <h2>제목 후보</h2>
+    <ul><li><span class="t">외주 견적서 작성할 때 AI로 3분 만에 공수 산출하는 법</span><button class="copy" data-copy="외주 견적서 작성할 때 AI로 3분 만에 공수 산출하는 법">복사</button></li><li><span class="t">프로젝트 견적 짐작으로 내지 마세요: AI 인건비 산출 프롬프트</span><button class="copy" data-copy="프로젝트 견적 짐작으로 내지 마세요: AI 인건비 산출 프롬프트">복사</button></li><li><span class="t">외주 작업 공수 산정 AI 프롬프트 하나로 끝내는 팁</span><button class="copy" data-copy="외주 작업 공수 산정 AI 프롬프트 하나로 끝내는 팁">복사</button></li></ul>
+  </div>
+
+  <div class="card">
+    <h2>태그</h2>
+    <div class="tags">#AI프로젝트공수 #외주견적서AI #인건비산출프롬프트 #공수산정프롬프트 #AI업무자동화 #프리랜서견적서 #외주공수산정</div>
+    <div style="margin-top:12px">
+      <button class="copy" data-copy="#AI프로젝트공수 #외주견적서AI #인건비산출프롬프트 #공수산정프롬프트 #AI업무자동화 #프리랜서견적서 #외주공수산정">태그 전체 복사</button>
+    </div>
+  </div>
+
+  <div class="card">
+    <h2>본문</h2>
+  </div>
+
+  <div class="block img"><div class="imgno">사진 1</div><img src="../images/20261222-0344-ai-3-thumbnail-sq.png" alt="대표 이미지"><div class="fname">20261222-0344-ai-3-thumbnail-sq.png</div><a class="dl" href="../images/20261222-0344-ai-3-thumbnail-sq.png" download>사진 저장</a></div>
+<div class="block text"><div class="body">외주 작업이나 프로젝트 견적 짤 때 머리 아픈 적 다들 있을 거다.<br><br>"이거 만드는 데 시간 얼마나 걸려요?"<br>이 질문 받는 순간부터 머릿속이 엉키기 시작한다.<br><br>대충 짐작해서 견적 냈다가 밤샘 작업으로 이어지기도 하고.<br>반대로 너무 과하게 불러서 계약 놓친 경험도 있을 거다.<br><br>요즘은 이 견적 산출을 AI로 3분 만에 끝낸다.</div><button class="copy" data-copy="외주 작업이나 프로젝트 견적 짤 때 머리 아픈 적 다들 있을 거다.
+
+"이거 만드는 데 시간 얼마나 걸려요?"
+이 질문 받는 순간부터 머릿속이 엉키기 시작한다.
+
+대충 짐작해서 견적 냈다가 밤샘 작업으로 이어지기도 하고.
+반대로 너무 과하게 불러서 계약 놓친 경험도 있을 거다.
+
+요즘은 이 견적 산출을 AI로 3분 만에 끝낸다.">이 부분 복사</button></div>
+<div class="block img"><div class="imgno">사진 2</div><img src="../images/20261222-0344-ai-3-diagram.png" alt="동작 구조 다이어그램"><div class="fname">20261222-0344-ai-3-diagram.png</div><a class="dl" href="../images/20261222-0344-ai-3-diagram.png" download>사진 저장</a></div>
+<div class="block text"><div class="body">핵심은 그냥 "견적 짜줘"라고 물어보면 안 된다는 거다.<br><br>프로젝트 전체를 세부 과업 단위로 분해해서 시간을 계산해 달라고 해야 한다.<br><br>과업을 잘게 쪼개야 정확한 공수와 인건비가 나온다.</div><button class="copy" data-copy="핵심은 그냥 "견적 짜줘"라고 물어보면 안 된다는 거다.
+
+프로젝트 전체를 세부 과업 단위로 분해해서 시간을 계산해 달라고 해야 한다.
+
+과업을 잘게 쪼개야 정확한 공수와 인건비가 나온다.">이 부분 복사</button></div>
+<div class="block img"><div class="imgno">사진 3</div><img src="../images/20261222-0344-ai-3-compare.png" alt="비교표"><div class="fname">20261222-0344-ai-3-compare.png</div><a class="dl" href="../images/20261222-0344-ai-3-compare.png" download>사진 저장</a></div>
+<div class="block text"><div class="body">주먹구구식으로 며칠 걸리겠지 짐작하던 때랑 차이가 크다.<br><br>기획, 디자인, 작업, 수정 단계까지 과업별 예상 시간이 딱 정리되어 나온다.<br><br>클라이언트에게 견적 산출 근거를 설명할 때도 훨씬 당당해진다.<br><br>내가 자주 쓰는 산출 프롬프트를 공개한다.<br>그대로 복사해서 쓰면 된다.<br><br>"너는 10년 차 IT 프로젝트 매니저야.<br>아래 프로젝트의 세부 과업을 쪼개고, 각 과업별 예상 작업 시간(M/H)과 인건비를 산출해 줘.<br>- 프로젝트 내용: [쇼핑몰 웹사이트 제작]<br>- 시간당 단가: [35,000원]<br>- 포함 범위: 기획, 디자인, 작업, QA, 최종 수정<br>표 형태로 작성하고, 리스크 대비 여유 공수 15%를 마지막에 추가해 줘."</div><button class="copy" data-copy="주먹구구식으로 며칠 걸리겠지 짐작하던 때랑 차이가 크다.
+
+기획, 디자인, 작업, 수정 단계까지 과업별 예상 시간이 딱 정리되어 나온다.
+
+클라이언트에게 견적 산출 근거를 설명할 때도 훨씬 당당해진다.
+
+내가 자주 쓰는 산출 프롬프트를 공개한다.
+그대로 복사해서 쓰면 된다.
+
+"너는 10년 차 IT 프로젝트 매니저야.
+아래 프로젝트의 세부 과업을 쪼개고, 각 과업별 예상 작업 시간(M/H)과 인건비를 산출해 줘.
+- 프로젝트 내용: [쇼핑몰 웹사이트 제작]
+- 시간당 단가: [35,000원]
+- 포함 범위: 기획, 디자인, 작업, QA, 최종 수정
+표 형태로 작성하고, 리스크 대비 여유 공수 15%를 마지막에 추가해 줘."">이 부분 복사</button></div>
+<div class="block img"><div class="imgno">사진 4</div><img src="../images/20261222-0344-ai-3-steps.png" alt="단계별 가이드"><div class="fname">20261222-0344-ai-3-steps.png</div><a class="dl" href="../images/20261222-0344-ai-3-steps.png" download>사진 저장</a></div>
+<div class="block text"><div class="body">이렇게 던져주면 AI가 세부 항목별로 작업시간을 쪼개서 가져온다.<br><br>생각지도 못했던 사전 조사나 테스트 시간까지 알아서 챙겨주더라.<br><br>나온 표를 보고 본인 실제 작업 속도에 맞춰 숫자만 살짝 다듬으면 된다.<br><br>그대로 엑셀에 옮겨 담으면 깔끔한 견적서가 완성된다.</div><button class="copy" data-copy="이렇게 던져주면 AI가 세부 항목별로 작업시간을 쪼개서 가져온다.
+
+생각지도 못했던 사전 조사나 테스트 시간까지 알아서 챙겨주더라.
+
+나온 표를 보고 본인 실제 작업 속도에 맞춰 숫자만 살짝 다듬으면 된다.
+
+그대로 엑셀에 옮겨 담으면 깔끔한 견적서가 완성된다.">이 부분 복사</button></div>
+<div class="block img"><div class="imgno">사진 5</div><img src="../images/20261222-0344-ai-3-summary.png" alt="핵심 요약"><div class="fname">20261222-0344-ai-3-summary.png</div><a class="dl" href="../images/20261222-0344-ai-3-summary.png" download>사진 저장</a></div>
+<div class="block text"><div class="body">견적서 작성할 때 더 이상 감으로 짐작하지 마라.<br><br>AI로 세부 과업 분해부터 인건비 산출까지 한 번에 끝낼 수 있다.<br><br>오늘 당장 외주 견적 짤 일 있다면 이 프롬프트 복사해서 써보길 바란다.</div><button class="copy" data-copy="견적서 작성할 때 더 이상 감으로 짐작하지 마라.
+
+AI로 세부 과업 분해부터 인건비 산출까지 한 번에 끝낼 수 있다.
+
+오늘 당장 외주 견적 짤 일 있다면 이 프롬프트 복사해서 써보길 바란다.">이 부분 복사</button></div>
+
+  <div class="source">참고 기사: <a href="https://news.google.com/rss/articles/CBMiTkFVX3lxTFBXcFpfamQ5LXNYbzgwN2lpR2hubVlZNW1NbmxqWnVVaHhBLVRmM1ZZWjl4cklTc1B2Zy1yR1U1d0gtS2VwLXVyeFp4c3dVQQ?oc=5" target="_blank" rel="noopener">애드테크, 생성형 AI 활용한 생산 공수·인건비 집계 자동화 기반 마련 - 전자신문</a></div>
+</div>
+
+<div class="allbar">
+  <button id="all" data-copy="( 사진 여기 — thumbnail )
+
+외주 작업이나 프로젝트 견적 짤 때 머리 아픈 적 다들 있을 거다.
+
+"이거 만드는 데 시간 얼마나 걸려요?"
+이 질문 받는 순간부터 머릿속이 엉키기 시작한다.
+
+대충 짐작해서 견적 냈다가 밤샘 작업으로 이어지기도 하고.
+반대로 너무 과하게 불러서 계약 놓친 경험도 있을 거다.
+
+요즘은 이 견적 산출을 AI로 3분 만에 끝낸다.
+
+( 사진 여기 — diagram )
+
+핵심은 그냥 "견적 짜줘"라고 물어보면 안 된다는 거다.
+
+프로젝트 전체를 세부 과업 단위로 분해해서 시간을 계산해 달라고 해야 한다.
+
+과업을 잘게 쪼개야 정확한 공수와 인건비가 나온다.
+
+( 사진 여기 — compare )
+
+주먹구구식으로 며칠 걸리겠지 짐작하던 때랑 차이가 크다.
+
+기획, 디자인, 작업, 수정 단계까지 과업별 예상 시간이 딱 정리되어 나온다.
+
+클라이언트에게 견적 산출 근거를 설명할 때도 훨씬 당당해진다.
+
+내가 자주 쓰는 산출 프롬프트를 공개한다.
+그대로 복사해서 쓰면 된다.
+
+"너는 10년 차 IT 프로젝트 매니저야.
+아래 프로젝트의 세부 과업을 쪼개고, 각 과업별 예상 작업 시간(M/H)과 인건비를 산출해 줘.
+- 프로젝트 내용: [쇼핑몰 웹사이트 제작]
+- 시간당 단가: [35,000원]
+- 포함 범위: 기획, 디자인, 작업, QA, 최종 수정
+표 형태로 작성하고, 리스크 대비 여유 공수 15%를 마지막에 추가해 줘."
+
+( 사진 여기 — steps )
+
+이렇게 던져주면 AI가 세부 항목별로 작업시간을 쪼개서 가져온다.
+
+생각지도 못했던 사전 조사나 테스트 시간까지 알아서 챙겨주더라.
+
+나온 표를 보고 본인 실제 작업 속도에 맞춰 숫자만 살짝 다듬으면 된다.
+
+그대로 엑셀에 옮겨 담으면 깔끔한 견적서가 완성된다.
+
+( 사진 여기 — summary )
+
+견적서 작성할 때 더 이상 감으로 짐작하지 마라.
+
+AI로 세부 과업 분해부터 인건비 산출까지 한 번에 끝낼 수 있다.
+
+오늘 당장 외주 견적 짤 일 있다면 이 프롬프트 복사해서 써보길 바란다.">본문 전체 복사</button>
+</div>
+
+<script>
+document.addEventListener('click', function (e) {
+  var btn = e.target.closest('[data-copy]');
+  if (!btn) return;
+  var text = btn.getAttribute('data-copy');
+  var original = btn.textContent;
+
+  function done() {
+    btn.textContent = '복사됨';
+    btn.classList.add('done');
+    setTimeout(function () {
+      btn.textContent = original;
+      btn.classList.remove('done');
+    }, 1400);
+  }
+
+  if (navigator.clipboard && window.isSecureContext) {
+    navigator.clipboard.writeText(text).then(done);
+  } else {
+    var ta = document.createElement('textarea');
+    ta.value = text;
+    ta.style.position = 'fixed';
+    ta.style.opacity = '0';
+    document.body.appendChild(ta);
+    ta.select();
+    try { document.execCommand('copy'); done(); } catch (err) {}
+    document.body.removeChild(ta);
+  }
+});
+</script>
+</body>
+</html>
