@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>3D 툴 없이 AI 프롬프트로 1분 만에 입체 아이콘 만드는 법 — 네이버 원고</title>
+<style>
+  * { box-sizing: border-box; }
+  body {
+    margin: 0; padding: 24px 16px 80px;
+    font-family: -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo",
+                 "Malgun Gothic", sans-serif;
+    background: #F6F7F9; color: #1F2937; line-height: 1.75;
+  }
+  .wrap { max-width: 720px; margin: 0 auto; }
+  .head {
+    background: #03C75A; color: #fff; padding: 20px 22px;
+    border-radius: 14px; margin-bottom: 20px;
+  }
+  .head h1 { margin: 0 0 6px; font-size: 20px; line-height: 1.45; }
+  .head .date { font-size: 13px; opacity: .9; }
+  .card {
+    background: #fff; border-radius: 14px; padding: 18px 20px;
+    margin-bottom: 16px; border: 1px solid #E5E7EB;
+  }
+  .card h2 {
+    margin: 0 0 12px; font-size: 15px; color: #6B7280;
+    font-weight: 700; letter-spacing: .3px;
+  }
+  ul { margin: 0; padding: 0; list-style: none; }
+  ul li {
+    display: flex; align-items: center; gap: 10px;
+    padding: 9px 0; border-bottom: 1px solid #F3F4F6;
+  }
+  ul li:last-child { border-bottom: 0; }
+  ul li .t { flex: 1; font-size: 15px; }
+  .copy {
+    border: 0; background: #EEF2FF; color: #4F46E5;
+    padding: 7px 13px; border-radius: 8px; font-size: 13px;
+    cursor: pointer; white-space: nowrap; font-weight: 600;
+  }
+  .copy:hover { background: #E0E7FF; }
+  .copy.done { background: #DCFCE7; color: #16A34A; }
+  .tags { color: #2563EB; font-size: 14px; word-break: keep-all; }
+  .block {
+    background: #fff; border: 1px solid #E5E7EB;
+    border-radius: 14px; padding: 16px 18px; margin-bottom: 12px;
+  }
+  .block.text .body { font-size: 15.5px; margin-bottom: 12px; }
+  .block.img { text-align: center; background: #FAFBFC; }
+  .block.img img {
+    width: 100%; height: auto; border-radius: 10px; display: block;
+  }
+  .imgno {
+    font-size: 12px; color: #9CA3AF; margin-bottom: 8px;
+    font-weight: 700; letter-spacing: .5px;
+  }
+  .fname {
+    font-size: 12px; color: #9CA3AF; margin-top: 8px;
+    font-family: ui-monospace, Menlo, monospace;
+  }
+  .dl {
+    display: inline-block; margin-top: 10px; padding: 8px 16px;
+    background: #F3F4F6; color: #374151; border-radius: 8px;
+    text-decoration: none; font-size: 13px; font-weight: 600;
+  }
+  .source {
+    font-size: 13px; color: #9CA3AF; margin-top: 22px;
+    padding-top: 14px; border-top: 1px solid #E5E7EB;
+  }
+  .source a { color: #6B7280; }
+  .allbar {
+    position: fixed; left: 0; right: 0; bottom: 0;
+    background: #fff; border-top: 1px solid #E5E7EB;
+    padding: 12px 16px; text-align: center;
+  }
+  .allbar button {
+    width: 100%; max-width: 720px; padding: 14px;
+    background: #03C75A; color: #fff; border: 0;
+    border-radius: 10px; font-size: 15px; font-weight: 700; cursor: pointer;
+  }
+  .allbar button.done { background: #16A34A; }
+  .guide {
+    background: #FFFBEB; border: 1px solid #FDE68A;
+    border-radius: 12px; padding: 14px 18px; margin-bottom: 16px;
+    font-size: 14px; color: #92400E;
+  }
+  .guide b { display: block; margin-bottom: 6px; }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <div class="head">
+    <h1>3D 툴 없이 AI 프롬프트로 1분 만에 입체 아이콘 만드는 법</h1>
+    <div class="date">2026년 12월 25일 02:57 생성</div>
+  </div>
+
+  <div class="guide">
+    <b>이렇게 쓰면 됩니다</b>
+    네이버 블로그 글쓰기를 연 뒤, 아래 본문을 순서대로 복사해 붙여넣고
+    사진 자리에는 저장한 이미지를 올리면 됩니다.
+  </div>
+
+  <div class="card">
+    <h2>제목 후보</h2>
+    <ul><li><span class="t">3D 툴 없이 AI 프롬프트로 1분 만에 입체 아이콘 만드는 법</span><button class="copy" data-copy="3D 툴 없이 AI 프롬프트로 1분 만에 입체 아이콘 만드는 법">복사</button></li><li><span class="t">발표 자료 퀄리티 확 올려주는 AI 3D 그래픽 프롬프트 활용 팁</span><button class="copy" data-copy="발표 자료 퀄리티 확 올려주는 AI 3D 그래픽 프롬프트 활용 팁">복사</button></li><li><span class="t">복잡한 3D 디자인은 이제 그만, AI로 3D 아이콘 뚝딱 생성하기</span><button class="copy" data-copy="복잡한 3D 디자인은 이제 그만, AI로 3D 아이콘 뚝딱 생성하기">복사</button></li></ul>
+  </div>
+
+  <div class="card">
+    <h2>태그</h2>
+    <div class="tags">#AI3D디자인 #3D아이콘생성 #클로드3D #AI그래픽프롬프트 #3D이미지제작 #발표자료디자인 #AI디자인팁</div>
+    <div style="margin-top:12px">
+      <button class="copy" data-copy="#AI3D디자인 #3D아이콘생성 #클로드3D #AI그래픽프롬프트 #3D이미지제작 #발표자료디자인 #AI디자인팁">태그 전체 복사</button>
+    </div>
+  </div>
+
+  <div class="card">
+    <h2>본문</h2>
+  </div>
+
+  <div class="block img"><div class="imgno">사진 1</div><img src="../images/20261225-0257-3d-ai-1-thumbnail-sq.png" alt="대표 이미지"><div class="fname">20261225-0257-3d-ai-1-thumbnail-sq.png</div><a class="dl" href="../images/20261225-0257-3d-ai-1-thumbnail-sq.png" download>사진 저장</a></div>
+<div class="block text"><div class="body">PPT 발표 자료나 웹페이지 만들 때 입체 3D 아이콘 넣고 싶은 순간이 있다.<br><br>평면 디자인보다 훨씬 생동감 있고 시선을 끌기 때문이다.<br><br>근데 블렌더 같은 전문 3D 프로그램을 배우자니 진입장벽이 너무 높더라.<br><br>툴 공부하다가 발표 날짜 다 지나갈 판이다.<br><br>요즘은 AI 프롬프트 몇 줄만 입력하면 고품질 3D 그래픽이 뚝딱 나온다.</div><button class="copy" data-copy="PPT 발표 자료나 웹페이지 만들 때 입체 3D 아이콘 넣고 싶은 순간이 있다.
+
+평면 디자인보다 훨씬 생동감 있고 시선을 끌기 때문이다.
+
+근데 블렌더 같은 전문 3D 프로그램을 배우자니 진입장벽이 너무 높더라.
+
+툴 공부하다가 발표 날짜 다 지나갈 판이다.
+
+요즘은 AI 프롬프트 몇 줄만 입력하면 고품질 3D 그래픽이 뚝딱 나온다.">이 부분 복사</button></div>
+<div class="block img"><div class="imgno">사진 2</div><img src="../images/20261225-0257-3d-ai-1-diagram.png" alt="동작 구조 다이어그램"><div class="fname">20261225-0257-3d-ai-1-diagram.png</div><a class="dl" href="../images/20261225-0257-3d-ai-1-diagram.png" download>사진 저장</a></div>
+<div class="block text"><div class="body">핵심은 프롬프트 키워드 조합에 있다.<br><br>그냥 "구름 모양 아이콘 그려줘"라고 하면 평범한 2D 그림만 나온다.<br><br>원하는 3D 느낌을 프롬프트로 정확히 찔러 넣어줘야 한다.<br><br>1. 재질감 (clay, glass, glossy plastic)<br>2. 조명 (soft lighting, studio light)<br>3. 시점 (isometric view, 3D render)<br>4. 배경 (isolated on white background)<br><br>이 4가지만 믹스해도 퀄리티가 완전히 달라지네.</div><button class="copy" data-copy="핵심은 프롬프트 키워드 조합에 있다.
+
+그냥 "구름 모양 아이콘 그려줘"라고 하면 평범한 2D 그림만 나온다.
+
+원하는 3D 느낌을 프롬프트로 정확히 찔러 넣어줘야 한다.
+
+1. 재질감 (clay, glass, glossy plastic)
+2. 조명 (soft lighting, studio light)
+3. 시점 (isometric view, 3D render)
+4. 배경 (isolated on white background)
+
+이 4가지만 믹스해도 퀄리티가 완전히 달라지네.">이 부분 복사</button></div>
+<div class="block img"><div class="imgno">사진 3</div><img src="../images/20261225-0257-3d-ai-1-compare.png" alt="비교표"><div class="fname">20261225-0257-3d-ai-1-compare.png</div><a class="dl" href="../images/20261225-0257-3d-ai-1-compare.png" download>사진 저장</a></div>
+<div class="block text"><div class="body">실제로 평범한 2D 아이콘과 AI로 생성한 3D 그래픽을 배치해보면 차이가 크다.<br><br>2D는 깔끔하지만 다소 심심한 느낌이 들고.<br><br>3D 요소는 시선을 확 잡아끌어서 핵심 포인트 강조할 때 딱이다.<br><br>디자인 툴을 못 다뤄도 프롬프트만 잘 쓰면 전문 디자이너 작업물 부럽지 않다.</div><button class="copy" data-copy="실제로 평범한 2D 아이콘과 AI로 생성한 3D 그래픽을 배치해보면 차이가 크다.
+
+2D는 깔끔하지만 다소 심심한 느낌이 들고.
+
+3D 요소는 시선을 확 잡아끌어서 핵심 포인트 강조할 때 딱이다.
+
+디자인 툴을 못 다뤄도 프롬프트만 잘 쓰면 전문 디자이너 작업물 부럽지 않다.">이 부분 복사</button></div>
+<div class="block img"><div class="imgno">사진 4</div><img src="../images/20261225-0257-3d-ai-1-steps.png" alt="단계별 가이드"><div class="fname">20261225-0257-3d-ai-1-steps.png</div><a class="dl" href="../images/20261225-0257-3d-ai-1-steps.png" download>사진 저장</a></div>
+<div class="block text"><div class="body">나만의 입체 아이콘 만드는 3단계 과정이다.<br><br>첫째, AI 그래픽 프롬프트 창에 재질과 시점 키워드를 함께 입력한다.<br>예시: "Isometric 3D icon of a rocket, clay style, soft studio lighting, white background"<br><br>둘째, 생성된 이미지의 배경을 누끼 제거 사이트에서 없애준다.<br>무료 배경 제거 서비스 쓰면 3초면 깔끔하게 정리된다.<br><br>셋째, 완성된 PNG 이미지를 PPT나 웹 디자인에 얹으면 끝이다.<br><br>전체 작업에 1분도 안 걸리더라.</div><button class="copy" data-copy="나만의 입체 아이콘 만드는 3단계 과정이다.
+
+첫째, AI 그래픽 프롬프트 창에 재질과 시점 키워드를 함께 입력한다.
+예시: "Isometric 3D icon of a rocket, clay style, soft studio lighting, white background"
+
+둘째, 생성된 이미지의 배경을 누끼 제거 사이트에서 없애준다.
+무료 배경 제거 서비스 쓰면 3초면 깔끔하게 정리된다.
+
+셋째, 완성된 PNG 이미지를 PPT나 웹 디자인에 얹으면 끝이다.
+
+전체 작업에 1분도 안 걸리더라.">이 부분 복사</button></div>
+<div class="block img"><div class="imgno">사진 5</div><img src="../images/20261225-0257-3d-ai-1-summary.png" alt="핵심 요약"><div class="fname">20261225-0257-3d-ai-1-summary.png</div><a class="dl" href="../images/20261225-0257-3d-ai-1-summary.png" download>사진 저장</a></div>
+<div class="block text"><div class="body">복잡한 3D 프로그램 익히느라 스트레스받을 필요 전혀 없다.<br><br>자주 쓰는 3D 프롬프트 공식만 메모장에 적어두고 가져다 쓰면 된다.<br><br>발표 자료나 웹 디자인 퀄리티 한 단계 높이고 싶다면 오늘 당장 써보자.<br><br>생각보다 훨씬 쉬워서 깜짝 놀랄 거다.</div><button class="copy" data-copy="복잡한 3D 프로그램 익히느라 스트레스받을 필요 전혀 없다.
+
+자주 쓰는 3D 프롬프트 공식만 메모장에 적어두고 가져다 쓰면 된다.
+
+발표 자료나 웹 디자인 퀄리티 한 단계 높이고 싶다면 오늘 당장 써보자.
+
+생각보다 훨씬 쉬워서 깜짝 놀랄 거다.">이 부분 복사</button></div>
+
+  <div class="source">참고 기사: <a href="https://news.google.com/rss/articles/CBMidkFVX3lxTE95bEpHTWNkMVBsSUExODZFUGhENlh4VjAwTVB2S29jX3Rfc3oycXprVTdhR2Jua3dUZFp4Rlc0ajlCWGJwbm84LUZjTk5wbi1FQlQ0TmJvYnV1WnhiMS1YWDVDWG9KM0ZsemJrYWRCLVFyak5tc0E?oc=5" target="_blank" rel="noopener">Claude 3D 빌드 베타: 프롬프트에서 출력 가능한 장난감까지 - OrcaRouter</a></div>
+</div>
+
+<div class="allbar">
+  <button id="all" data-copy="( 사진 여기 — thumbnail )
+
+PPT 발표 자료나 웹페이지 만들 때 입체 3D 아이콘 넣고 싶은 순간이 있다.
+
+평면 디자인보다 훨씬 생동감 있고 시선을 끌기 때문이다.
+
+근데 블렌더 같은 전문 3D 프로그램을 배우자니 진입장벽이 너무 높더라.
+
+툴 공부하다가 발표 날짜 다 지나갈 판이다.
+
+요즘은 AI 프롬프트 몇 줄만 입력하면 고품질 3D 그래픽이 뚝딱 나온다.
+
+( 사진 여기 — diagram )
+
+핵심은 프롬프트 키워드 조합에 있다.
+
+그냥 "구름 모양 아이콘 그려줘"라고 하면 평범한 2D 그림만 나온다.
+
+원하는 3D 느낌을 프롬프트로 정확히 찔러 넣어줘야 한다.
+
+1. 재질감 (clay, glass, glossy plastic)
+2. 조명 (soft lighting, studio light)
+3. 시점 (isometric view, 3D render)
+4. 배경 (isolated on white background)
+
+이 4가지만 믹스해도 퀄리티가 완전히 달라지네.
+
+( 사진 여기 — compare )
+
+실제로 평범한 2D 아이콘과 AI로 생성한 3D 그래픽을 배치해보면 차이가 크다.
+
+2D는 깔끔하지만 다소 심심한 느낌이 들고.
+
+3D 요소는 시선을 확 잡아끌어서 핵심 포인트 강조할 때 딱이다.
+
+디자인 툴을 못 다뤄도 프롬프트만 잘 쓰면 전문 디자이너 작업물 부럽지 않다.
+
+( 사진 여기 — steps )
+
+나만의 입체 아이콘 만드는 3단계 과정이다.
+
+첫째, AI 그래픽 프롬프트 창에 재질과 시점 키워드를 함께 입력한다.
+예시: "Isometric 3D icon of a rocket, clay style, soft studio lighting, white background"
+
+둘째, 생성된 이미지의 배경을 누끼 제거 사이트에서 없애준다.
+무료 배경 제거 서비스 쓰면 3초면 깔끔하게 정리된다.
+
+셋째, 완성된 PNG 이미지를 PPT나 웹 디자인에 얹으면 끝이다.
+
+전체 작업에 1분도 안 걸리더라.
+
+( 사진 여기 — summary )
+
+복잡한 3D 프로그램 익히느라 스트레스받을 필요 전혀 없다.
+
+자주 쓰는 3D 프롬프트 공식만 메모장에 적어두고 가져다 쓰면 된다.
+
+발표 자료나 웹 디자인 퀄리티 한 단계 높이고 싶다면 오늘 당장 써보자.
+
+생각보다 훨씬 쉬워서 깜짝 놀랄 거다.">본문 전체 복사</button>
+</div>
+
+<script>
+document.addEventListener('click', function (e) {
+  var btn = e.target.closest('[data-copy]');
+  if (!btn) return;
+  var text = btn.getAttribute('data-copy');
+  var original = btn.textContent;
+
+  function done() {
+    btn.textContent = '복사됨';
+    btn.classList.add('done');
+    setTimeout(function () {
+      btn.textContent = original;
+      btn.classList.remove('done');
+    }, 1400);
+  }
+
+  if (navigator.clipboard && window.isSecureContext) {
+    navigator.clipboard.writeText(text).then(done);
+  } else {
+    var ta = document.createElement('textarea');
+    ta.value = text;
+    ta.style.position = 'fixed';
+    ta.style.opacity = '0';
+    document.body.appendChild(ta);
+    ta.select();
+    try { document.execCommand('copy'); done(); } catch (err) {}
+    document.body.removeChild(ta);
+  }
+});
+</script>
+</body>
+</html>
