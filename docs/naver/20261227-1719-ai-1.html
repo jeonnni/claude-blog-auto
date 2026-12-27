@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>스마트폰 AI 위젯 연동! 출퇴근길 음성 메모 1분 만에 업무 할 일 리스트 만들기 — 네이버 원고</title>
+<style>
+  * { box-sizing: border-box; }
+  body {
+    margin: 0; padding: 24px 16px 80px;
+    font-family: -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo",
+                 "Malgun Gothic", sans-serif;
+    background: #F6F7F9; color: #1F2937; line-height: 1.75;
+  }
+  .wrap { max-width: 720px; margin: 0 auto; }
+  .head {
+    background: #03C75A; color: #fff; padding: 20px 22px;
+    border-radius: 14px; margin-bottom: 20px;
+  }
+  .head h1 { margin: 0 0 6px; font-size: 20px; line-height: 1.45; }
+  .head .date { font-size: 13px; opacity: .9; }
+  .card {
+    background: #fff; border-radius: 14px; padding: 18px 20px;
+    margin-bottom: 16px; border: 1px solid #E5E7EB;
+  }
+  .card h2 {
+    margin: 0 0 12px; font-size: 15px; color: #6B7280;
+    font-weight: 700; letter-spacing: .3px;
+  }
+  ul { margin: 0; padding: 0; list-style: none; }
+  ul li {
+    display: flex; align-items: center; gap: 10px;
+    padding: 9px 0; border-bottom: 1px solid #F3F4F6;
+  }
+  ul li:last-child { border-bottom: 0; }
+  ul li .t { flex: 1; font-size: 15px; }
+  .copy {
+    border: 0; background: #EEF2FF; color: #4F46E5;
+    padding: 7px 13px; border-radius: 8px; font-size: 13px;
+    cursor: pointer; white-space: nowrap; font-weight: 600;
+  }
+  .copy:hover { background: #E0E7FF; }
+  .copy.done { background: #DCFCE7; color: #16A34A; }
+  .tags { color: #2563EB; font-size: 14px; word-break: keep-all; }
+  .block {
+    background: #fff; border: 1px solid #E5E7EB;
+    border-radius: 14px; padding: 16px 18px; margin-bottom: 12px;
+  }
+  .block.text .body { font-size: 15.5px; margin-bottom: 12px; }
+  .block.img { text-align: center; background: #FAFBFC; }
+  .block.img img {
+    width: 100%; height: auto; border-radius: 10px; display: block;
+  }
+  .imgno {
+    font-size: 12px; color: #9CA3AF; margin-bottom: 8px;
+    font-weight: 700; letter-spacing: .5px;
+  }
+  .fname {
+    font-size: 12px; color: #9CA3AF; margin-top: 8px;
+    font-family: ui-monospace, Menlo, monospace;
+  }
+  .dl {
+    display: inline-block; margin-top: 10px; padding: 8px 16px;
+    background: #F3F4F6; color: #374151; border-radius: 8px;
+    text-decoration: none; font-size: 13px; font-weight: 600;
+  }
+  .source {
+    font-size: 13px; color: #9CA3AF; margin-top: 22px;
+    padding-top: 14px; border-top: 1px solid #E5E7EB;
+  }
+  .source a { color: #6B7280; }
+  .allbar {
+    position: fixed; left: 0; right: 0; bottom: 0;
+    background: #fff; border-top: 1px solid #E5E7EB;
+    padding: 12px 16px; text-align: center;
+  }
+  .allbar button {
+    width: 100%; max-width: 720px; padding: 14px;
+    background: #03C75A; color: #fff; border: 0;
+    border-radius: 10px; font-size: 15px; font-weight: 700; cursor: pointer;
+  }
+  .allbar button.done { background: #16A34A; }
+  .guide {
+    background: #FFFBEB; border: 1px solid #FDE68A;
+    border-radius: 12px; padding: 14px 18px; margin-bottom: 16px;
+    font-size: 14px; color: #92400E;
+  }
+  .guide b { display: block; margin-bottom: 6px; }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <div class="head">
+    <h1>스마트폰 AI 위젯 연동! 출퇴근길 음성 메모 1분 만에 업무 할 일 리스트 만들기</h1>
+    <div class="date">2026년 12월 27일 17:19 생성</div>
+  </div>
+
+  <div class="guide">
+    <b>이렇게 쓰면 됩니다</b>
+    네이버 블로그 글쓰기를 연 뒤, 아래 본문을 순서대로 복사해 붙여넣고
+    사진 자리에는 저장한 이미지를 올리면 됩니다.
+  </div>
+
+  <div class="card">
+    <h2>제목 후보</h2>
+    <ul><li><span class="t">출퇴근길 음성 메모를 1분 만에 업무 할 일 리스트로 만드는 법</span><button class="copy" data-copy="출퇴근길 음성 메모를 1분 만에 업무 할 일 리스트로 만드는 법">복사</button></li><li><span class="t">스마트폰 AI 위젯 연동! 말 한마디로 오늘 업무 목록 완성하기</span><button class="copy" data-copy="스마트폰 AI 위젯 연동! 말 한마디로 오늘 업무 목록 완성하기">복사</button></li><li><span class="t">이동 중에 아이디어 안 놓치는 모바일 AI 음성 단축키 3단계 활용법</span><button class="copy" data-copy="이동 중에 아이디어 안 놓치는 모바일 AI 음성 단축키 3단계 활용법">복사</button></li></ul>
+  </div>
+
+  <div class="card">
+    <h2>태그</h2>
+    <div class="tags">#스마트폰AI활용 #모바일AI위젯 #챗GPT음성메모 #클로드위젯 #업무할일관리 #생산성팁 #출퇴근활용</div>
+    <div style="margin-top:12px">
+      <button class="copy" data-copy="#스마트폰AI활용 #모바일AI위젯 #챗GPT음성메모 #클로드위젯 #업무할일관리 #생산성팁 #출퇴근활용">태그 전체 복사</button>
+    </div>
+  </div>
+
+  <div class="card">
+    <h2>본문</h2>
+  </div>
+
+  <div class="block img"><div class="imgno">사진 1</div><img src="../images/20261227-1719-ai-1-thumbnail-sq.png" alt="대표 이미지"><div class="fname">20261227-1719-ai-1-thumbnail-sq.png</div><a class="dl" href="../images/20261227-1719-ai-1-thumbnail-sq.png" download>사진 저장</a></div>
+<div class="block text"><div class="body">출근길 지옥철이나 걸어갈 때 갑자기 아이디어 떠오르면 대난감이다.<br><br>폰 꺼내서 텍스트로 치자니 손가락 아프고 길 넘어질 뻔한 적도 많다.<br><br>그렇다고 가만히 있으면 회사 도착했을 때 싹 잊어버린다.<br><br>요즘은 잠금화면 위젯이랑 AI 단축키로 이걸 1분 만에 해결하고 있다.<br><br>말 한마디 툭 뱉으면 깔끔한 업무 할 일 리스트로 알아서 변환되더라.</div><button class="copy" data-copy="출근길 지옥철이나 걸어갈 때 갑자기 아이디어 떠오르면 대난감이다.
+
+폰 꺼내서 텍스트로 치자니 손가락 아프고 길 넘어질 뻔한 적도 많다.
+
+그렇다고 가만히 있으면 회사 도착했을 때 싹 잊어버린다.
+
+요즘은 잠금화면 위젯이랑 AI 단축키로 이걸 1분 만에 해결하고 있다.
+
+말 한마디 툭 뱉으면 깔끔한 업무 할 일 리스트로 알아서 변환되더라.">이 부분 복사</button></div>
+<div class="block img"><div class="imgno">사진 2</div><img src="../images/20261227-1719-ai-1-diagram.png" alt="동작 구조 다이어그램"><div class="fname">20261227-1719-ai-1-diagram.png</div><a class="dl" href="../images/20261227-1719-ai-1-diagram.png" download>사진 저장</a></div>
+<div class="block text"><div class="body">전체 흐름은 의외로 간단하다.<br><br>잠금화면에 챗GPT나 클로드 위젯을 띄워둔다.<br><br>버튼 한 번 누르고 횡설수설 말하면 AI가 알아서 받아 적는다.<br><br>그리고 미리 짜둔 프롬프트로 우선순위까지 정돈하는 방식이다.</div><button class="copy" data-copy="전체 흐름은 의외로 간단하다.
+
+잠금화면에 챗GPT나 클로드 위젯을 띄워둔다.
+
+버튼 한 번 누르고 횡설수설 말하면 AI가 알아서 받아 적는다.
+
+그리고 미리 짜둔 프롬프트로 우선순위까지 정돈하는 방식이다.">이 부분 복사</button></div>
+<div class="block img"><div class="imgno">사진 3</div><img src="../images/20261227-1719-ai-1-compare.png" alt="비교표"><div class="fname">20261227-1719-ai-1-compare.png</div><a class="dl" href="../images/20261227-1719-ai-1-compare.png" download>사진 저장</a></div>
+<div class="block text"><div class="body">예전엔 텍스트 메모 앱 켜고 일일이 타자 치느라 바빴다.<br><br>오타도 심하고 정리가 안 되니까 사무실 가서 다시 봐야 했다.<br><br>근데 음성 AI 위젯을 쓰면 걷면서도 아이디어를 안 놓친다.<br><br>직무별로 해야 할 일까지 분류해 주니까 사무실 도착해서 바로 일 시작할 수 있다.</div><button class="copy" data-copy="예전엔 텍스트 메모 앱 켜고 일일이 타자 치느라 바빴다.
+
+오타도 심하고 정리가 안 되니까 사무실 가서 다시 봐야 했다.
+
+근데 음성 AI 위젯을 쓰면 걷면서도 아이디어를 안 놓친다.
+
+직무별로 해야 할 일까지 분류해 주니까 사무실 도착해서 바로 일 시작할 수 있다.">이 부분 복사</button></div>
+<div class="block img"><div class="imgno">사진 4</div><img src="../images/20261227-1719-ai-1-steps.png" alt="단계별 가이드"><div class="fname">20261227-1719-ai-1-steps.png</div><a class="dl" href="../images/20261227-1719-ai-1-steps.png" download>사진 저장</a></div>
+<div class="block text"><div class="body">세팅하는 방법은 딱 3단계다.<br><br>1단계: 잠금화면에 모바일 AI 위젯 등록하기.<br>폰 잠금 해제도 안 하고 바로 음성 입력이 켜지게 세팅하는 거다.<br><br>2단계: 이동하면서 생각나는 대로 중얼거리기.<br>"오늘 A업체에 이메일 보내야 하고 B프로젝트 기획안 개요 짜야 되는데 중간에 팀장님 보고도 있지 참."<br>이렇게 그냥 두서없이 말해도 상관없다.<br><br>3단계: AI 전용 프롬프트 실행하기.<br>음성 입력 후 아래 프롬프트 하나만 넣어주면 된다.<br><br>💡 프롬프트 예시<br>"방금 말한 두서없는 음성을 바탕으로 오늘 일일 업무 리스트를 만들어줘.<br>1. 긴급 업무 (오늘 오전 완료)<br>2. 일반 업무 (오늘 오후 완료)<br>3. 커뮤니케이션 (메일 및 연락)<br>위 3가지 항목으로 나누고, 바로 실행할 수 있는 단어로 정리해줘."<br><br>이렇게 던지면 AI가 찰떡같이 우선순위를 잡아준다.</div><button class="copy" data-copy="세팅하는 방법은 딱 3단계다.
+
+1단계: 잠금화면에 모바일 AI 위젯 등록하기.
+폰 잠금 해제도 안 하고 바로 음성 입력이 켜지게 세팅하는 거다.
+
+2단계: 이동하면서 생각나는 대로 중얼거리기.
+"오늘 A업체에 이메일 보내야 하고 B프로젝트 기획안 개요 짜야 되는데 중간에 팀장님 보고도 있지 참."
+이렇게 그냥 두서없이 말해도 상관없다.
+
+3단계: AI 전용 프롬프트 실행하기.
+음성 입력 후 아래 프롬프트 하나만 넣어주면 된다.
+
+💡 프롬프트 예시
+"방금 말한 두서없는 음성을 바탕으로 오늘 일일 업무 리스트를 만들어줘.
+1. 긴급 업무 (오늘 오전 완료)
+2. 일반 업무 (오늘 오후 완료)
+3. 커뮤니케이션 (메일 및 연락)
+위 3가지 항목으로 나누고, 바로 실행할 수 있는 단어로 정리해줘."
+
+이렇게 던지면 AI가 찰떡같이 우선순위를 잡아준다.">이 부분 복사</button></div>
+<div class="block img"><div class="imgno">사진 5</div><img src="../images/20261227-1719-ai-1-summary.png" alt="핵심 요약"><div class="fname">20261227-1719-ai-1-summary.png</div><a class="dl" href="../images/20261227-1719-ai-1-summary.png" download>사진 저장</a></div>
+<div class="block text"><div class="body">스마트폰 AI 활용 어렵게 생각할 필요 없다.<br><br>위젯 하나 띄워두고 출퇴근길에 말로 툭 던지는 게 핵심이다.<br><br>오늘 퇴근길부터 바로 잠금화면 위젯 세팅하고 써보자.<br><br>생각보다 아침 업무 준비 시간이 엄청 줄어들 거다.</div><button class="copy" data-copy="스마트폰 AI 활용 어렵게 생각할 필요 없다.
+
+위젯 하나 띄워두고 출퇴근길에 말로 툭 던지는 게 핵심이다.
+
+오늘 퇴근길부터 바로 잠금화면 위젯 세팅하고 써보자.
+
+생각보다 아침 업무 준비 시간이 엄청 줄어들 거다.">이 부분 복사</button></div>
+
+  <div class="source">참고 기사: <a href="https://news.google.com/rss/articles/CBMiSkFVX3lxTE9PTFduVS16NTF6eGZVUHM4TlV3RFZHMkxtRmY2djd4R0lRMi1QNG9RRTM2aUpGQUhYdEVzakxIdVR0UE1EZEIzNWlB?oc=5" target="_blank" rel="noopener">클로드 위젯 잠금화면 진출…AI 호출은 하루 30회 - 코인리더스</a></div>
+</div>
+
+<div class="allbar">
+  <button id="all" data-copy="( 사진 여기 — thumbnail )
+
+출근길 지옥철이나 걸어갈 때 갑자기 아이디어 떠오르면 대난감이다.
+
+폰 꺼내서 텍스트로 치자니 손가락 아프고 길 넘어질 뻔한 적도 많다.
+
+그렇다고 가만히 있으면 회사 도착했을 때 싹 잊어버린다.
+
+요즘은 잠금화면 위젯이랑 AI 단축키로 이걸 1분 만에 해결하고 있다.
+
+말 한마디 툭 뱉으면 깔끔한 업무 할 일 리스트로 알아서 변환되더라.
+
+( 사진 여기 — diagram )
+
+전체 흐름은 의외로 간단하다.
+
+잠금화면에 챗GPT나 클로드 위젯을 띄워둔다.
+
+버튼 한 번 누르고 횡설수설 말하면 AI가 알아서 받아 적는다.
+
+그리고 미리 짜둔 프롬프트로 우선순위까지 정돈하는 방식이다.
+
+( 사진 여기 — compare )
+
+예전엔 텍스트 메모 앱 켜고 일일이 타자 치느라 바빴다.
+
+오타도 심하고 정리가 안 되니까 사무실 가서 다시 봐야 했다.
+
+근데 음성 AI 위젯을 쓰면 걷면서도 아이디어를 안 놓친다.
+
+직무별로 해야 할 일까지 분류해 주니까 사무실 도착해서 바로 일 시작할 수 있다.
+
+( 사진 여기 — steps )
+
+세팅하는 방법은 딱 3단계다.
+
+1단계: 잠금화면에 모바일 AI 위젯 등록하기.
+폰 잠금 해제도 안 하고 바로 음성 입력이 켜지게 세팅하는 거다.
+
+2단계: 이동하면서 생각나는 대로 중얼거리기.
+"오늘 A업체에 이메일 보내야 하고 B프로젝트 기획안 개요 짜야 되는데 중간에 팀장님 보고도 있지 참."
+이렇게 그냥 두서없이 말해도 상관없다.
+
+3단계: AI 전용 프롬프트 실행하기.
+음성 입력 후 아래 프롬프트 하나만 넣어주면 된다.
+
+💡 프롬프트 예시
+"방금 말한 두서없는 음성을 바탕으로 오늘 일일 업무 리스트를 만들어줘.
+1. 긴급 업무 (오늘 오전 완료)
+2. 일반 업무 (오늘 오후 완료)
+3. 커뮤니케이션 (메일 및 연락)
+위 3가지 항목으로 나누고, 바로 실행할 수 있는 단어로 정리해줘."
+
+이렇게 던지면 AI가 찰떡같이 우선순위를 잡아준다.
+
+( 사진 여기 — summary )
+
+스마트폰 AI 활용 어렵게 생각할 필요 없다.
+
+위젯 하나 띄워두고 출퇴근길에 말로 툭 던지는 게 핵심이다.
+
+오늘 퇴근길부터 바로 잠금화면 위젯 세팅하고 써보자.
+
+생각보다 아침 업무 준비 시간이 엄청 줄어들 거다.">본문 전체 복사</button>
+</div>
+
+<script>
+document.addEventListener('click', function (e) {
+  var btn = e.target.closest('[data-copy]');
+  if (!btn) return;
+  var text = btn.getAttribute('data-copy');
+  var original = btn.textContent;
+
+  function done() {
+    btn.textContent = '복사됨';
+    btn.classList.add('done');
+    setTimeout(function () {
+      btn.textContent = original;
+      btn.classList.remove('done');
+    }, 1400);
+  }
+
+  if (navigator.clipboard && window.isSecureContext) {
+    navigator.clipboard.writeText(text).then(done);
+  } else {
+    var ta = document.createElement('textarea');
+    ta.value = text;
+    ta.style.position = 'fixed';
+    ta.style.opacity = '0';
+    document.body.appendChild(ta);
+    ta.select();
+    try { document.execCommand('copy'); done(); } catch (err) {}
+    document.body.removeChild(ta);
+  }
+});
+</script>
+</body>
+</html>
