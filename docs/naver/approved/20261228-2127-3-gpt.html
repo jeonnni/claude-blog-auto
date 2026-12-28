@@ -1,0 +1,291 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>제각각 견적서 3분 만에 자동 비교하는 챗GPT 프롬프트 활용법 — 네이버 원고</title>
+<style>
+  * { box-sizing: border-box; }
+  body {
+    margin: 0; padding: 24px 16px 80px;
+    font-family: -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo",
+                 "Malgun Gothic", sans-serif;
+    background: #F6F7F9; color: #1F2937; line-height: 1.75;
+  }
+  .wrap { max-width: 720px; margin: 0 auto; }
+  .head {
+    background: #03C75A; color: #fff; padding: 20px 22px;
+    border-radius: 14px; margin-bottom: 20px;
+  }
+  .head h1 { margin: 0 0 6px; font-size: 20px; line-height: 1.45; }
+  .head .date { font-size: 13px; opacity: .9; }
+  .card {
+    background: #fff; border-radius: 14px; padding: 18px 20px;
+    margin-bottom: 16px; border: 1px solid #E5E7EB;
+  }
+  .card h2 {
+    margin: 0 0 12px; font-size: 15px; color: #6B7280;
+    font-weight: 700; letter-spacing: .3px;
+  }
+  ul { margin: 0; padding: 0; list-style: none; }
+  ul li {
+    display: flex; align-items: center; gap: 10px;
+    padding: 9px 0; border-bottom: 1px solid #F3F4F6;
+  }
+  ul li:last-child { border-bottom: 0; }
+  ul li .t { flex: 1; font-size: 15px; }
+  .copy {
+    border: 0; background: #EEF2FF; color: #4F46E5;
+    padding: 7px 13px; border-radius: 8px; font-size: 13px;
+    cursor: pointer; white-space: nowrap; font-weight: 600;
+  }
+  .copy:hover { background: #E0E7FF; }
+  .copy.done { background: #DCFCE7; color: #16A34A; }
+  .tags { color: #2563EB; font-size: 14px; word-break: keep-all; }
+  .block {
+    background: #fff; border: 1px solid #E5E7EB;
+    border-radius: 14px; padding: 16px 18px; margin-bottom: 12px;
+  }
+  .block.text .body { font-size: 15.5px; margin-bottom: 12px; }
+  .block.img { text-align: center; background: #FAFBFC; }
+  .block.img img {
+    width: 100%; height: auto; border-radius: 10px; display: block;
+  }
+  .imgno {
+    font-size: 12px; color: #9CA3AF; margin-bottom: 8px;
+    font-weight: 700; letter-spacing: .5px;
+  }
+  .fname {
+    font-size: 12px; color: #9CA3AF; margin-top: 8px;
+    font-family: ui-monospace, Menlo, monospace;
+  }
+  .dl {
+    display: inline-block; margin-top: 10px; padding: 8px 16px;
+    background: #F3F4F6; color: #374151; border-radius: 8px;
+    text-decoration: none; font-size: 13px; font-weight: 600;
+  }
+  .source {
+    font-size: 13px; color: #9CA3AF; margin-top: 22px;
+    padding-top: 14px; border-top: 1px solid #E5E7EB;
+  }
+  .source a { color: #6B7280; }
+  .allbar {
+    position: fixed; left: 0; right: 0; bottom: 0;
+    background: #fff; border-top: 1px solid #E5E7EB;
+    padding: 12px 16px; text-align: center;
+  }
+  .allbar button {
+    width: 100%; max-width: 720px; padding: 14px;
+    background: #03C75A; color: #fff; border: 0;
+    border-radius: 10px; font-size: 15px; font-weight: 700; cursor: pointer;
+  }
+  .allbar button.done { background: #16A34A; }
+  .guide {
+    background: #FFFBEB; border: 1px solid #FDE68A;
+    border-radius: 12px; padding: 14px 18px; margin-bottom: 16px;
+    font-size: 14px; color: #92400E;
+  }
+  .guide b { display: block; margin-bottom: 6px; }
+  .verdict {
+    border-radius: 12px; padding: 14px 18px; margin-bottom: 16px;
+    font-size: 14px; border: 1px solid;
+  }
+  .verdict.review { background: #FFF7ED; border-color: #FDBA74; color: #9A3412; }
+  .verdict.rejected { background: #FEF2F2; border-color: #FCA5A5; color: #991B1B; }
+  .verdict ol { margin: 6px 0 0; padding-left: 20px; }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <div class="head">
+    <h1>제각각 견적서 3분 만에 자동 비교하는 챗GPT 프롬프트 활용법</h1>
+    <div class="date">2026년 12월 28일 21:27 생성</div>
+  </div>
+
+  
+  <div class="guide">
+    <b>이렇게 쓰면 됩니다</b>
+    네이버 블로그 글쓰기를 연 뒤, 아래 본문을 순서대로 복사해 붙여넣고
+    사진 자리에는 저장한 이미지를 올리면 됩니다.
+  </div>
+
+  <div class="card">
+    <h2>제목 후보</h2>
+    <ul><li><span class="t">제각각 견적서 3분 만에 자동 비교하는 챗GPT 프롬프트 활용법</span><button class="copy" data-copy="제각각 견적서 3분 만에 자동 비교하는 챗GPT 프롬프트 활용법">복사</button></li><li><span class="t">엑셀 견적서 자동 정리! AI로 거래처 단가 비교 쉽게 하는 법</span><button class="copy" data-copy="엑셀 견적서 자동 정리! AI로 거래처 단가 비교 쉽게 하는 법">복사</button></li><li><span class="t">구매 업무 AI 활용팁: 양식 다른 수십 개 견적서 일목요연하게 비교하기</span><button class="copy" data-copy="구매 업무 AI 활용팁: 양식 다른 수십 개 견적서 일목요연하게 비교하기">복사</button></li></ul>
+  </div>
+
+  <div class="card">
+    <h2>태그</h2>
+    <div class="tags">#견적서비교AI #챗GPT견적서분석 #구매업무AI활용 #엑셀견적서자동정리 #AI프롬프트작성법 #업무자동화 #칼퇴꿀팁</div>
+    <div style="margin-top:12px">
+      <button class="copy" data-copy="#견적서비교AI #챗GPT견적서분석 #구매업무AI활용 #엑셀견적서자동정리 #AI프롬프트작성법 #업무자동화 #칼퇴꿀팁">태그 전체 복사</button>
+    </div>
+  </div>
+
+  <div class="card">
+    <h2>본문</h2>
+  </div>
+
+  <div class="block img"><div class="imgno">사진 1</div><img src="../../images/20261228-2127-3-gpt-thumbnail-sq.png" alt="대표 이미지"><div class="fname">20261228-2127-3-gpt-thumbnail-sq.png</div><a class="dl" href="../../images/20261228-2127-3-gpt-thumbnail-sq.png" download>사진 저장</a></div>
+<div class="block text"><div class="body">거래처에서 받아보는 견적서, 서식이 다 제각각이다.<br>어떤 곳은 엑셀, 어떤 곳은 PDF, 심지어 이미지로 보내는 데도 있다.<br><br>단가 비교 하나 하려는데 수량 위치도 다르고 항목명도 제각각이라 짜증 났던 적 있을 거다.<br><br>나도 매번 엑셀에 일일이 옮겨 적느라 야근을 달고 살았다.<br><br>근데 AI 쓰니까 3분 만에 한 표로 딱 정리되더라.</div><button class="copy" data-copy="거래처에서 받아보는 견적서, 서식이 다 제각각이다.
+어떤 곳은 엑셀, 어떤 곳은 PDF, 심지어 이미지로 보내는 데도 있다.
+
+단가 비교 하나 하려는데 수량 위치도 다르고 항목명도 제각각이라 짜증 났던 적 있을 거다.
+
+나도 매번 엑셀에 일일이 옮겨 적느라 야근을 달고 살았다.
+
+근데 AI 쓰니까 3분 만에 한 표로 딱 정리되더라.">이 부분 복사</button></div>
+<div class="block img"><div class="imgno">사진 2</div><img src="../../images/20261228-2127-3-gpt-diagram.png" alt="동작 구조 다이어그램"><div class="fname">20261228-2127-3-gpt-diagram.png</div><a class="dl" href="../../images/20261228-2127-3-gpt-diagram.png" download>사진 저장</a></div>
+<div class="block text"><div class="body">방법은 생각보다 간단하다.<br>견적서 파일이나 텍스트를 그대로 AI한테 던져주면 된다.<br><br>핵심은 AI 프롬프트 작성법에 있다.<br>내가 원하는 추출 항목을 정확하게 찍어줘야 누락 없이 깔끔하게 나온다.<br><br>아래 프롬프트 양식을 그대로 복사해서 써보자.<br><br>[지시사항]<br>첨부한 거래처들의 견적서를 분석해서 표준 비교 표를 만들어줘.<br><br>[추출 항목]<br>1. 품목명 및 사양<br>2. 수량<br>3. 개당 단가(VAT 별도)<br>4. 총액<br>5. 납기일 및 배송 조건<br><br>[출력 형식]<br>- 마크다운 표 형태로 출력할 것.<br>- 가장 저렴한 곳과 납기 빠른 곳을 하단에 요약할 것.<br>- 누락된 항목이 있다면 &#x27;누락&#x27;으로 표시할 것.</div><button class="copy" data-copy="방법은 생각보다 간단하다.
+견적서 파일이나 텍스트를 그대로 AI한테 던져주면 된다.
+
+핵심은 AI 프롬프트 작성법에 있다.
+내가 원하는 추출 항목을 정확하게 찍어줘야 누락 없이 깔끔하게 나온다.
+
+아래 프롬프트 양식을 그대로 복사해서 써보자.
+
+[지시사항]
+첨부한 거래처들의 견적서를 분석해서 표준 비교 표를 만들어줘.
+
+[추출 항목]
+1. 품목명 및 사양
+2. 수량
+3. 개당 단가(VAT 별도)
+4. 총액
+5. 납기일 및 배송 조건
+
+[출력 형식]
+- 마크다운 표 형태로 출력할 것.
+- 가장 저렴한 곳과 납기 빠른 곳을 하단에 요약할 것.
+- 누락된 항목이 있다면 &#x27;누락&#x27;으로 표시할 것.">이 부분 복사</button></div>
+<div class="block img"><div class="imgno">사진 3</div><img src="../../images/20261228-2127-3-gpt-compare.png" alt="비교표"><div class="fname">20261228-2127-3-gpt-compare.png</div><a class="dl" href="../../images/20261228-2127-3-gpt-compare.png" download>사진 저장</a></div>
+<div class="block text"><div class="body">이렇게 질문 던지면 알아서 항목별로 딱 정리해 준다.<br><br>견적서 비교 AI 활용할 때 진짜 좋은 점이 있다.<br>단가만 보는 게 아니라 배송비나 부가세 누락 같은 숨은 조건까지 잡아내더라.<br><br>예전에는 합계 금액만 보고 계약했다가 나중에 추가 금 발생하는 경우도 있었는데.<br>이제는 누락 항목을 한눈에 보니까 손해 볼 일이 없다.<br><br>엑셀 견적서 자동 정리가 필요할 때는 한 줄만 더 치면 된다.<br>&quot;표 내용을 CSV 형식으로 바꿔줘&quot;라고 하면 끝난다.<br>그대로 복사해서 엑셀에 붙여넣으면 깔끔하게 들어간다.</div><button class="copy" data-copy="이렇게 질문 던지면 알아서 항목별로 딱 정리해 준다.
+
+견적서 비교 AI 활용할 때 진짜 좋은 점이 있다.
+단가만 보는 게 아니라 배송비나 부가세 누락 같은 숨은 조건까지 잡아내더라.
+
+예전에는 합계 금액만 보고 계약했다가 나중에 추가 금 발생하는 경우도 있었는데.
+이제는 누락 항목을 한눈에 보니까 손해 볼 일이 없다.
+
+엑셀 견적서 자동 정리가 필요할 때는 한 줄만 더 치면 된다.
+&quot;표 내용을 CSV 형식으로 바꿔줘&quot;라고 하면 끝난다.
+그대로 복사해서 엑셀에 붙여넣으면 깔끔하게 들어간다.">이 부분 복사</button></div>
+<div class="block img"><div class="imgno">사진 4</div><img src="../../images/20261228-2127-3-gpt-steps.png" alt="단계별 가이드"><div class="fname">20261228-2127-3-gpt-steps.png</div><a class="dl" href="../../images/20261228-2127-3-gpt-steps.png" download>사진 저장</a></div>
+<div class="block text"><div class="body">구매 업무 AI 활용할 때 딱 3단계만 기억하자.<br><br>첫째, 양식 다른 견적서들을 한꺼번에 업로드한다.<br>둘째, 표준 비교 항목이 들어간 프롬프트를 입력한다.<br>셋째, 결과표를 엑셀로 가져와 최적 조건을 선택한다.<br><br>챗GPT 견적서 분석 제대로 익혀두면 수십 개 문서도 무서울 게 없다.</div><button class="copy" data-copy="구매 업무 AI 활용할 때 딱 3단계만 기억하자.
+
+첫째, 양식 다른 견적서들을 한꺼번에 업로드한다.
+둘째, 표준 비교 항목이 들어간 프롬프트를 입력한다.
+셋째, 결과표를 엑셀로 가져와 최적 조건을 선택한다.
+
+챗GPT 견적서 분석 제대로 익혀두면 수십 개 문서도 무서울 게 없다.">이 부분 복사</button></div>
+<div class="block img"><div class="imgno">사진 5</div><img src="../../images/20261228-2127-3-gpt-summary.png" alt="핵심 요약"><div class="fname">20261228-2127-3-gpt-summary.png</div><a class="dl" href="../../images/20261228-2127-3-gpt-summary.png" download>사진 저장</a></div>
+<div class="block text"><div class="body">매번 서식 맞추느라 눈 아프게 칼퇴 놓치지 말자.<br><br>오늘 알려준 프롬프트 하나로 업무 시간 대폭 줄일 수 있다.<br>지금 들어온 견적서로 바로 테스트해 보길 권한다.</div><button class="copy" data-copy="매번 서식 맞추느라 눈 아프게 칼퇴 놓치지 말자.
+
+오늘 알려준 프롬프트 하나로 업무 시간 대폭 줄일 수 있다.
+지금 들어온 견적서로 바로 테스트해 보길 권한다.">이 부분 복사</button></div>
+
+  <div class="source">참고 기사: <a href="https://news.google.com/rss/articles/CBMibEFVX3lxTFA5eEpWcGZFb3RFVFhzZl9wSWdqRlI4dHhRVlpTc19zbm02cjVia3ZJekg3TGJMalRFY2d3NWMtVnh0d1lvbEhMVUsyRl9BVmJGZnJIS0hCbk8yell5NEtYWFc1S0dyTnhVV0VOTtIBcEFVX3lxTE1aQ1E0V28xZTlGR1NwWUVkaWhYdmtaeFpTYThJb21tc2FOWXNGcFZWM0NWNDNWSkR4NUVjNnNteWItaFR2Q0NTWWJiaDZaUkthQXlWUlV6emtuMlJIdTdGYk54S2V2QmtXcG9FWnd5S1Q?oc=5" target="_blank" rel="noopener">S-OIL, AI 활용 구매 업무 혁신…공급망 관리 효율 높인다</a></div>
+</div>
+
+<div class="allbar">
+  <button id="all" data-copy="( 사진 여기 — thumbnail )
+
+거래처에서 받아보는 견적서, 서식이 다 제각각이다.
+어떤 곳은 엑셀, 어떤 곳은 PDF, 심지어 이미지로 보내는 데도 있다.
+
+단가 비교 하나 하려는데 수량 위치도 다르고 항목명도 제각각이라 짜증 났던 적 있을 거다.
+
+나도 매번 엑셀에 일일이 옮겨 적느라 야근을 달고 살았다.
+
+근데 AI 쓰니까 3분 만에 한 표로 딱 정리되더라.
+
+( 사진 여기 — diagram )
+
+방법은 생각보다 간단하다.
+견적서 파일이나 텍스트를 그대로 AI한테 던져주면 된다.
+
+핵심은 AI 프롬프트 작성법에 있다.
+내가 원하는 추출 항목을 정확하게 찍어줘야 누락 없이 깔끔하게 나온다.
+
+아래 프롬프트 양식을 그대로 복사해서 써보자.
+
+[지시사항]
+첨부한 거래처들의 견적서를 분석해서 표준 비교 표를 만들어줘.
+
+[추출 항목]
+1. 품목명 및 사양
+2. 수량
+3. 개당 단가(VAT 별도)
+4. 총액
+5. 납기일 및 배송 조건
+
+[출력 형식]
+- 마크다운 표 형태로 출력할 것.
+- 가장 저렴한 곳과 납기 빠른 곳을 하단에 요약할 것.
+- 누락된 항목이 있다면 &#x27;누락&#x27;으로 표시할 것.
+
+( 사진 여기 — compare )
+
+이렇게 질문 던지면 알아서 항목별로 딱 정리해 준다.
+
+견적서 비교 AI 활용할 때 진짜 좋은 점이 있다.
+단가만 보는 게 아니라 배송비나 부가세 누락 같은 숨은 조건까지 잡아내더라.
+
+예전에는 합계 금액만 보고 계약했다가 나중에 추가 금 발생하는 경우도 있었는데.
+이제는 누락 항목을 한눈에 보니까 손해 볼 일이 없다.
+
+엑셀 견적서 자동 정리가 필요할 때는 한 줄만 더 치면 된다.
+&quot;표 내용을 CSV 형식으로 바꿔줘&quot;라고 하면 끝난다.
+그대로 복사해서 엑셀에 붙여넣으면 깔끔하게 들어간다.
+
+( 사진 여기 — steps )
+
+구매 업무 AI 활용할 때 딱 3단계만 기억하자.
+
+첫째, 양식 다른 견적서들을 한꺼번에 업로드한다.
+둘째, 표준 비교 항목이 들어간 프롬프트를 입력한다.
+셋째, 결과표를 엑셀로 가져와 최적 조건을 선택한다.
+
+챗GPT 견적서 분석 제대로 익혀두면 수십 개 문서도 무서울 게 없다.
+
+( 사진 여기 — summary )
+
+매번 서식 맞추느라 눈 아프게 칼퇴 놓치지 말자.
+
+오늘 알려준 프롬프트 하나로 업무 시간 대폭 줄일 수 있다.
+지금 들어온 견적서로 바로 테스트해 보길 권한다.">본문 전체 복사</button>
+</div>
+
+<script>
+document.addEventListener('click', function (e) {
+  var btn = e.target.closest('[data-copy]');
+  if (!btn) return;
+  var text = btn.getAttribute('data-copy');
+  var original = btn.textContent;
+
+  function done() {
+    btn.textContent = '복사됨';
+    btn.classList.add('done');
+    setTimeout(function () {
+      btn.textContent = original;
+      btn.classList.remove('done');
+    }, 1400);
+  }
+
+  if (navigator.clipboard && window.isSecureContext) {
+    navigator.clipboard.writeText(text).then(done);
+  } else {
+    var ta = document.createElement('textarea');
+    ta.value = text;
+    ta.style.position = 'fixed';
+    ta.style.opacity = '0';
+    document.body.appendChild(ta);
+    ta.select();
+    try { document.execCommand('copy'); done(); } catch (err) {}
+    document.body.removeChild(ta);
+  }
+});
+</script>
+</body>
+</html>
