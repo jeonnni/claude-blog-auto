@@ -9,10 +9,13 @@ Blogger처럼 자동 발행은 하지 않는다.
     python main_naver.py
 
 결과:
-    docs/naver/YYYYMMDD-HHMM-슬러그.html  ← 복붙용 페이지
-    docs/naver/YYYYMMDD-HHMM-슬러그.md    ← 백업 원고
-    docs/images/*.png                      ← 사진 5장
-    docs/naver/index.html                  ← 원고 목록
+    docs/naver/{판정}/YYYYMMDD-HHMM-슬러그.html  ← 복붙용 페이지
+    docs/naver/{판정}/YYYYMMDD-HHMM-슬러그.md    ← 백업 원고
+    docs/images/*.png                            ← 사진 5장
+    docs/naver/index.html                        ← 원고 목록
+    docs/naver/rejected.html                     ← 반려 원고와 사유
+
+    {판정}은 approved(발행 가능) / review(검토 필요) / rejected(반려)
 """
 import argparse
 import json
@@ -97,13 +100,21 @@ def run():
     result = naver_builder.save_all(article, images, topic_info, slug, history)
     save_history(NAVER_HISTORY_FILE, history)
 
+    print(f"  판정      : {result['verdict']}")
+    for reason in result["reasons"]:
+        print(f"    - {reason}")
     print(f"  원고 파일 : {result['md']}")
     print(f"  복붙 페이지: {result['url']}")
     print(f"  이력 저장 완료 (누적 {len(history)}건)")
 
     elapsed = (datetime.now() - started).total_seconds()
     print(f"\n소요 시간: {elapsed:.1f}초")
-    print(f"\n아래 주소를 열어서 복사해 쓰세요:\n  {result['url']}")
+    guide = {
+        "approved": "아래 주소를 열어서 복사해 쓰세요",
+        "review": "Claude에게 2차 검증을 받은 뒤 발행하세요",
+        "rejected": "반려된 원고입니다. 발행하지 마세요",
+    }[result["verdict"]]
+    print(f"\n{guide}:\n  {result['url']}")
     return 0
 
 
