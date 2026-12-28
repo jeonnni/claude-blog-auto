@@ -52,6 +52,12 @@ jobs:
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add docs/naver docs/images data/naver_history.json
+
+          count() {
+            git diff --staged --name-only --diff-filter=A -- "docs/naver/$1/*.md" | wc -l | tr -d ' '
+          }
+          echo "이번 실행 결과: approved $(count approved)건 / review $(count review)건 / rejected $(count rejected)건"
+
           if git diff --staged --quiet; then
             echo "변경 사항 없음"
           else
