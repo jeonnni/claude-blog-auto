@@ -42,6 +42,16 @@
   .approved li { border:0; padding:18px; }
   .approved li a { font-size:18px; line-height:1.45; }
   .approved .empty { color:#fff; }
+  .approved .publish {
+    display:flex; align-items:center; gap:10px; width:fit-content;
+    min-height:44px; margin:8px 0 -8px; padding-right:12px;
+    font-size:15px; font-weight:600; cursor:pointer;
+  }
+  .approved .publish input {
+    width:24px; height:24px; margin:0; accent-color:#03C75A; cursor:pointer;
+  }
+  .approved li.done { opacity:.5; }
+  .approved li.done > a { text-decoration:line-through; }
   .review li { border-left:4px solid #F59E0B; }
   .review .reasons { color:#9A3412; }
   .rejected li { border-left:4px solid #EF4444; }
