@@ -53,6 +53,9 @@ BANNED_TOPICS = {
 # 위험 확정 표현 — 하나라도 있으면 반려
 RISKY_CLAIMS = ["100% 효과", "무조건 성공", "완벽 보장", "절대 안전", "반드시 환급"]
 
+# 최종 제목에 있으면 검토로 보낼 단어. 본문이나 제목 후보에만 있으면 무시한다
+TITLE_REVIEW_WORDS = ["자가진단", "진단", "치료", "처방", "질병", "증상"]
+
 # 활용법 프레임 — 하나 이상 있어야 자동 통과
 HOWTO_FRAMES = [
     "프롬프트", "활용법", "활용하는 법", "쓰는 법", "만드는 법",
@@ -114,8 +117,13 @@ def check(markdown, meta=None):
     markdown = markdown.replace("\r\n", "\n")
     content, source = _split_source(markdown)
 
+    title = str(meta.get("title") or "").strip()
+    if not title:
+        heading = re.match(r"\s*# (.+)", content)
+        title = heading.group(1).strip() if heading else ""
+
     text = "\n".join([
-        str(meta.get("title") or ""),
+        title,
         _strip_images(content),
         str(meta.get("extra_text") or ""),
     ])
@@ -156,6 +164,7 @@ def check(markdown, meta=None):
         return {"verdict": REJECTED, "reasons": reasons, "notes": notes}
 
     # 2. 검토 조건
+    reasons += [f'제목에 의료 관련 단어: "{w}"' for w in _find(TITLE_REVIEW_WORDS, title)]
     if not re.match(r"https?://\S+", source_link):
         reasons.append("참고 기사 URL 없음")
     if not frames:
