@@ -373,12 +373,70 @@ LIST_CSS = """
   .approved li { border:0; padding:18px; }
   .approved li a { font-size:18px; line-height:1.45; }
   .approved .empty { color:#fff; }
+  .approved .publish {
+    display:flex; align-items:center; gap:10px; width:fit-content;
+    min-height:44px; margin:8px 0 -8px; padding-right:12px;
+    font-size:15px; font-weight:600; cursor:pointer;
+  }
+  .approved .publish input {
+    width:24px; height:24px; margin:0; accent-color:#03C75A; cursor:pointer;
+  }
+  .approved li.done { opacity:.5; }
+  .approved li.done > a { text-decoration:line-through; }
   .review li { border-left:4px solid #F59E0B; }
   .review .reasons { color:#9A3412; }
   .rejected li { border-left:4px solid #EF4444; }
   .rejected .reasons { color:#991B1B; }
   .link { color:#4B5563; font-size:14px; font-weight:600; }
 """
+
+
+# 발행 완료 토글. 상태는 이 브라우저의 localStorage 에만 저장된다.
+PUBLISHED_SCRIPT = """<script>
+(function () {
+  var KEY = 'naver_published_posts';
+  var section = document.querySelector('section.approved');
+  var list = section.querySelector('ul');
+  if (!list) return;
+  var count = section.querySelector('h2 small');
+  var total = count.textContent;
+  var cards = Array.from(list.children);
+
+  function load() {
+    try {
+      var saved = JSON.parse(localStorage.getItem(KEY));
+      return Array.isArray(saved) ? saved : [];
+    } catch (err) { return []; }
+  }
+
+  function render(published) {
+    var done = [], todo = [];
+    cards.forEach(function (card) {
+      var on = published.indexOf(card.dataset.file) !== -1;
+      card.classList.toggle('done', on);
+      card.querySelector('.publish input').checked = on;
+      (on ? done : todo).push(card);
+    });
+    todo.concat(done).forEach(function (card) { list.appendChild(card); });
+    count.textContent = total + (done.length ? ' (완료 ' + done.length + '건)' : '');
+  }
+
+  list.addEventListener('change', function (e) {
+    var file = e.target.closest('li').dataset.file;
+    var published = load().filter(function (f) { return f !== file; });
+    if (e.target.checked) published.push(file);
+    try {
+      localStorage.setItem(KEY, JSON.stringify(published));
+    } catch (err) {
+      alert('이 브라우저에서는 발행 완료 상태를 저장할 수 없습니다.');
+    }
+    render(published);
+  });
+
+  window.addEventListener('storage', function () { render(load()); });
+  render(load());
+})();
+</script>"""
 
 
 def _list_page(title, content):
@@ -399,16 +457,22 @@ def _list_page(title, content):
 </html>"""
 
 
-def _section(heading, desc, css_class, entries, empty):
-    """원고 목록 한 묶음. 판정 도입 전 원고는 docs/naver 바로 아래에 있다."""
+def _section(heading, desc, css_class, entries, empty, publishable=False):
+    """
+    원고 목록 한 묶음. 판정 도입 전 원고는 docs/naver 바로 아래에 있다.
+    publishable 이면 발행 완료 체크박스를 달고, 완료 건수가 맞도록 전체를 보여준다.
+    """
     items = []
-    for e in reversed(entries[-LIST_LIMIT:]):
+    for e in reversed(entries if publishable else entries[-LIST_LIMIT:]):
         folder = f'{e["verdict"]}/' if e.get("verdict") else ""
         reasons = "".join(f"<li>{escape(r)}</li>" for r in e.get("reasons", []))
+        file_attr = f' data-file="{escape(e["slug"])}.html"' if publishable else ""
         items.append(
-            f'<li><a href="{folder}{escape(e["slug"])}.html">{escape(e["title"])}</a>'
+            f'<li{file_attr}><a href="{folder}{escape(e["slug"])}.html">{escape(e["title"])}</a>'
             f'<span class="date">{escape(e["created_at"][:16].replace("T", " "))}</span>'
             + (f'<ul class="reasons">{reasons}</ul>' if reasons else "")
+            + ('<label class="publish"><input type="checkbox">발행함</label>'
+               if publishable else "")
             + "</li>"
         )
     body = f'<ul>{"".join(items)}</ul>' if items else f'<div class="empty">{empty}</div>'
@@ -432,7 +496,7 @@ def build_index(entries):
         _section(
             "오늘 발행 가능 원고", "자동 검증을 통과했습니다. 열어서 바로 복붙하세요.",
             "approved", _by_verdict(entries, safety_check.APPROVED),
-            "발행 가능한 원고가 아직 없습니다.",
+            "발행 가능한 원고가 아직 없습니다.", publishable=True,
         ),
         _section(
             "검토 필요 원고", "Claude에게 2차 검증을 받은 뒤 발행하세요.",
@@ -449,6 +513,7 @@ def build_index(entries):
             "이전 원고", "자동 검증 도입 전에 만든 원고입니다. 검증되지 않았습니다.",
             "unchecked", unchecked, "",
         ))
+    sections.append(PUBLISHED_SCRIPT)
     return _list_page("네이버 원고 목록", "\n".join(sections))
 
 
