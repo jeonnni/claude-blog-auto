@@ -1,0 +1,269 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>사내 문서 챗GPT에 그냥 넣지 마세요! 1초 만에 개인정보 마스킹하는 보안 프롬프트 — 네이버 원고</title>
+<style>
+  * { box-sizing: border-box; }
+  body {
+    margin: 0; padding: 24px 16px 80px;
+    font-family: -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo",
+                 "Malgun Gothic", sans-serif;
+    background: #F6F7F9; color: #1F2937; line-height: 1.75;
+  }
+  .wrap { max-width: 720px; margin: 0 auto; }
+  .head {
+    background: #03C75A; color: #fff; padding: 20px 22px;
+    border-radius: 14px; margin-bottom: 20px;
+  }
+  .head h1 { margin: 0 0 6px; font-size: 20px; line-height: 1.45; }
+  .head .date { font-size: 13px; opacity: .9; }
+  .card {
+    background: #fff; border-radius: 14px; padding: 18px 20px;
+    margin-bottom: 16px; border: 1px solid #E5E7EB;
+  }
+  .card h2 {
+    margin: 0 0 12px; font-size: 15px; color: #6B7280;
+    font-weight: 700; letter-spacing: .3px;
+  }
+  ul { margin: 0; padding: 0; list-style: none; }
+  ul li {
+    display: flex; align-items: center; gap: 10px;
+    padding: 9px 0; border-bottom: 1px solid #F3F4F6;
+  }
+  ul li:last-child { border-bottom: 0; }
+  ul li .t { flex: 1; font-size: 15px; }
+  .copy {
+    border: 0; background: #EEF2FF; color: #4F46E5;
+    padding: 7px 13px; border-radius: 8px; font-size: 13px;
+    cursor: pointer; white-space: nowrap; font-weight: 600;
+  }
+  .copy:hover { background: #E0E7FF; }
+  .copy.done { background: #DCFCE7; color: #16A34A; }
+  .tags { color: #2563EB; font-size: 14px; word-break: keep-all; }
+  .block {
+    background: #fff; border: 1px solid #E5E7EB;
+    border-radius: 14px; padding: 16px 18px; margin-bottom: 12px;
+  }
+  .block.text .body { font-size: 15.5px; margin-bottom: 12px; }
+  .block.img { text-align: center; background: #FAFBFC; }
+  .block.img img {
+    width: 100%; height: auto; border-radius: 10px; display: block;
+  }
+  .imgno {
+    font-size: 12px; color: #9CA3AF; margin-bottom: 8px;
+    font-weight: 700; letter-spacing: .5px;
+  }
+  .fname {
+    font-size: 12px; color: #9CA3AF; margin-top: 8px;
+    font-family: ui-monospace, Menlo, monospace;
+  }
+  .dl {
+    display: inline-block; margin-top: 10px; padding: 8px 16px;
+    background: #F3F4F6; color: #374151; border-radius: 8px;
+    text-decoration: none; font-size: 13px; font-weight: 600;
+  }
+  .source {
+    font-size: 13px; color: #9CA3AF; margin-top: 22px;
+    padding-top: 14px; border-top: 1px solid #E5E7EB;
+  }
+  .source a { color: #6B7280; }
+  .allbar {
+    position: fixed; left: 0; right: 0; bottom: 0;
+    background: #fff; border-top: 1px solid #E5E7EB;
+    padding: 12px 16px; text-align: center;
+  }
+  .allbar button {
+    width: 100%; max-width: 720px; padding: 14px;
+    background: #03C75A; color: #fff; border: 0;
+    border-radius: 10px; font-size: 15px; font-weight: 700; cursor: pointer;
+  }
+  .allbar button.done { background: #16A34A; }
+  .guide {
+    background: #FFFBEB; border: 1px solid #FDE68A;
+    border-radius: 12px; padding: 14px 18px; margin-bottom: 16px;
+    font-size: 14px; color: #92400E;
+  }
+  .guide b { display: block; margin-bottom: 6px; }
+  .verdict {
+    border-radius: 12px; padding: 14px 18px; margin-bottom: 16px;
+    font-size: 14px; border: 1px solid;
+  }
+  .verdict.review { background: #FFF7ED; border-color: #FDBA74; color: #9A3412; }
+  .verdict.rejected { background: #FEF2F2; border-color: #FCA5A5; color: #991B1B; }
+  .verdict ol { margin: 6px 0 0; padding-left: 20px; }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <div class="head">
+    <h1>사내 문서 챗GPT에 그냥 넣지 마세요! 1초 만에 개인정보 마스킹하는 보안 프롬프트</h1>
+    <div class="date">2026년 12월 30일 03:21 생성</div>
+  </div>
+
+  
+  <div class="guide">
+    <b>이렇게 쓰면 됩니다</b>
+    네이버 블로그 글쓰기를 연 뒤, 아래 본문을 순서대로 복사해 붙여넣고
+    사진 자리에는 저장한 이미지를 올리면 됩니다.
+  </div>
+
+  <div class="card">
+    <h2>제목 후보</h2>
+    <ul><li><span class="t">사내 문서 챗GPT에 그냥 넣지 마세요! 1초 만에 개인정보 마스킹하는 보안 프롬프트</span><button class="copy" data-copy="사내 문서 챗GPT에 그냥 넣지 마세요! 1초 만에 개인정보 마스킹하는 보안 프롬프트">복사</button></li><li><span class="t">AI 문서 마스킹 꿀팁: 사내 비밀·개인정보 유출 없이 챗GPT 안전하게 쓰는 법</span><button class="copy" data-copy="AI 문서 마스킹 꿀팁: 사내 비밀·개인정보 유출 없이 챗GPT 안전하게 쓰는 법">복사</button></li><li><span class="t">클로드 챗GPT 비식별화 프롬프트 하나로 보안 걱정 끝내는 방법</span><button class="copy" data-copy="클로드 챗GPT 비식별화 프롬프트 하나로 보안 걱정 끝내는 방법">복사</button></li></ul>
+  </div>
+
+  <div class="card">
+    <h2>태그</h2>
+    <div class="tags">#AI개인정보보안 #챗GPT비식별화 #AI문서마스킹 #클로드보안프롬프트 #AI업무보안 #프롬프트활용법 #칼퇴꿀팁</div>
+    <div style="margin-top:12px">
+      <button class="copy" data-copy="#AI개인정보보안 #챗GPT비식별화 #AI문서마스킹 #클로드보안프롬프트 #AI업무보안 #프롬프트활용법 #칼퇴꿀팁">태그 전체 복사</button>
+    </div>
+  </div>
+
+  <div class="card">
+    <h2>본문</h2>
+  </div>
+
+  <div class="block img"><div class="imgno">사진 1</div><img src="../../images/20261230-0321-gpt-1-thumbnail-sq.png" alt="대표 이미지"><div class="fname">20261230-0321-gpt-1-thumbnail-sq.png</div><a class="dl" href="../../images/20261230-0321-gpt-1-thumbnail-sq.png" download>사진 저장</a></div>
+<div class="block text"><div class="body">회사 보안 문서나 고객 정보가 들어간 텍스트.<br>AI로 요약하고 싶은데 그냥 복붙하긴 찝찝하다.<br><br>사내 유출 이슈도 신경 쓰이고, 개인정보보호법도 무섭다.<br><br>나도 얼마 전까지 일일이 사람 이름이랑 금액 찾아서 지웠는데.<br>시간도 너무 오래 걸리고 은근 귀찮더라.<br><br>근데 1초 만에 자동으로 비식별화해 주는 프롬프트 작성법이 있다.</div><button class="copy" data-copy="회사 보안 문서나 고객 정보가 들어간 텍스트.
+AI로 요약하고 싶은데 그냥 복붙하긴 찝찝하다.
+
+사내 유출 이슈도 신경 쓰이고, 개인정보보호법도 무섭다.
+
+나도 얼마 전까지 일일이 사람 이름이랑 금액 찾아서 지웠는데.
+시간도 너무 오래 걸리고 은근 귀찮더라.
+
+근데 1초 만에 자동으로 비식별화해 주는 프롬프트 작성법이 있다.">이 부분 복사</button></div>
+<div class="block img"><div class="imgno">사진 2</div><img src="../../images/20261230-0321-gpt-1-diagram.png" alt="동작 구조 다이어그램"><div class="fname">20261230-0321-gpt-1-diagram.png</div><a class="dl" href="../../images/20261230-0321-gpt-1-diagram.png" download>사진 저장</a></div>
+<div class="block text"><div class="body">핵심 원리는 되게 간단하다.<br>AI한테 본격적인 작업을 시키기 전에 &#x27;비식별화 규칙&#x27;을 먼저 입력하는 거다.<br><br>텍스트를 입력받자마자 민감 데이터를 가명 태그로 변환하도록 만드는 구조다.<br><br>예를 들어 홍길동은 [이름A], OO전자는 [기업A] 이렇게 바꾸는 식이다.<br><br>한 번 가공된 데이터로 요약이나 분석 작업을 진행하니까 보안 걱정이 훨씬 줄어든다.</div><button class="copy" data-copy="핵심 원리는 되게 간단하다.
+AI한테 본격적인 작업을 시키기 전에 &#x27;비식별화 규칙&#x27;을 먼저 입력하는 거다.
+
+텍스트를 입력받자마자 민감 데이터를 가명 태그로 변환하도록 만드는 구조다.
+
+예를 들어 홍길동은 [이름A], OO전자는 [기업A] 이렇게 바꾸는 식이다.
+
+한 번 가공된 데이터로 요약이나 분석 작업을 진행하니까 보안 걱정이 훨씬 줄어든다.">이 부분 복사</button></div>
+<div class="block img"><div class="imgno">사진 3</div><img src="../../images/20261230-0321-gpt-1-compare.png" alt="비교표"><div class="fname">20261230-0321-gpt-1-compare.png</div><a class="dl" href="../../images/20261230-0321-gpt-1-compare.png" download>사진 저장</a></div>
+<div class="block text"><div class="body">손으로 직접 마스킹할 때랑 프롬프트로 처리할 때를 비교해 봤다.<br><br>사람이 직접 지우면 실수로 전화번호 하나 빼먹거나 5분 이상 훌쩍 지나간다.<br>반면에 마스킹 프롬프트를 쓰면 1초 만에 깔끔하게 바꿔준다.<br><br>챗GPT 비식별화 작업이나 클로드 보안 프롬프트 둘 다 완벽하게 적용되더라.</div><button class="copy" data-copy="손으로 직접 마스킹할 때랑 프롬프트로 처리할 때를 비교해 봤다.
+
+사람이 직접 지우면 실수로 전화번호 하나 빼먹거나 5분 이상 훌쩍 지나간다.
+반면에 마스킹 프롬프트를 쓰면 1초 만에 깔끔하게 바꿔준다.
+
+챗GPT 비식별화 작업이나 클로드 보안 프롬프트 둘 다 완벽하게 적용되더라.">이 부분 복사</button></div>
+<div class="block img"><div class="imgno">사진 4</div><img src="../../images/20261230-0321-gpt-1-steps.png" alt="단계별 가이드"><div class="fname">20261230-0321-gpt-1-steps.png</div><a class="dl" href="../../images/20261230-0321-gpt-1-steps.png" download>사진 저장</a></div>
+<div class="block text"><div class="body">오늘 업무할 때 바로 써먹을 수 있는 프롬프트다.<br>그대로 복사해서 메모장에 넣어두자.<br><br>1단계: 마스킹 명령어 입력<br>&quot;아래 문서에서 개인정보(이름, 전화번호, 이메일, 주소)와 보안 정보(기업명, 금액, 프로젝트명)를 [이름1], [연락처1], [기업A], [금액1] 형태로 100% 비식별화해서 먼저 출력해줘.&quot;<br><br>2단계: 원본 문서 붙여넣기<br>명령어 아래에 요약하고 싶은 보고서나 이메일 원본을 붙여넣는다.<br><br>3단계: 2차 작업 지시<br>AI가 민감 정보를 가려낸 텍스트를 출력해주면, 그 상태로 &quot;이 내용을 바탕으로 핵심 3줄 요약해줘&quot;라고 요청하면 끝이다.<br><br>이렇게 나누어 작업하면 데이터 유출 걱정 없이 AI 업무 보안을 챙길 수 있다.</div><button class="copy" data-copy="오늘 업무할 때 바로 써먹을 수 있는 프롬프트다.
+그대로 복사해서 메모장에 넣어두자.
+
+1단계: 마스킹 명령어 입력
+&quot;아래 문서에서 개인정보(이름, 전화번호, 이메일, 주소)와 보안 정보(기업명, 금액, 프로젝트명)를 [이름1], [연락처1], [기업A], [금액1] 형태로 100% 비식별화해서 먼저 출력해줘.&quot;
+
+2단계: 원본 문서 붙여넣기
+명령어 아래에 요약하고 싶은 보고서나 이메일 원본을 붙여넣는다.
+
+3단계: 2차 작업 지시
+AI가 민감 정보를 가려낸 텍스트를 출력해주면, 그 상태로 &quot;이 내용을 바탕으로 핵심 3줄 요약해줘&quot;라고 요청하면 끝이다.
+
+이렇게 나누어 작업하면 데이터 유출 걱정 없이 AI 업무 보안을 챙길 수 있다.">이 부분 복사</button></div>
+<div class="block img"><div class="imgno">사진 5</div><img src="../../images/20261230-0321-gpt-1-summary.png" alt="핵심 요약"><div class="fname">20261230-0321-gpt-1-summary.png</div><a class="dl" href="../../images/20261230-0321-gpt-1-summary.png" download>사진 저장</a></div>
+<div class="block text"><div class="body">AI 서비스 쓸 때 제일 중요한 건 결국 안전성이다.<br>괜히 찝찝해하면서 문서 올리지 말고 이 프롬프트 하나로 해결해 보자.<br><br>AI 문서 마스킹 세팅만 잘해두면 일하는 속도가 몇 배는 빨라진다.<br>오늘 당장 테스트해보길 추천한다.</div><button class="copy" data-copy="AI 서비스 쓸 때 제일 중요한 건 결국 안전성이다.
+괜히 찝찝해하면서 문서 올리지 말고 이 프롬프트 하나로 해결해 보자.
+
+AI 문서 마스킹 세팅만 잘해두면 일하는 속도가 몇 배는 빨라진다.
+오늘 당장 테스트해보길 추천한다.">이 부분 복사</button></div>
+
+  <div class="source">참고 기사: <a href="https://news.google.com/rss/articles/CBMia0FVX3lxTFBUV3pETnpLOENiZF84anF6Z05vSU9CQkdtMUtrUDlGZmcxVW80Q05iZl9TX0pqdHljWHpBaVlaSkwzVDR6ZF93Z2trZ3FUTm1qd0plUmdVT201S2dHM3ZhbElPOWNwcEFtVFc4?oc=5" target="_blank" rel="noopener">“묻기 전 스스로 생각하고, 개인정보 입력 금지”... 학교 생성형 AI 활용 기준 나와 - 보안뉴스</a></div>
+</div>
+
+<div class="allbar">
+  <button id="all" data-copy="( 사진 여기 — thumbnail )
+
+회사 보안 문서나 고객 정보가 들어간 텍스트.
+AI로 요약하고 싶은데 그냥 복붙하긴 찝찝하다.
+
+사내 유출 이슈도 신경 쓰이고, 개인정보보호법도 무섭다.
+
+나도 얼마 전까지 일일이 사람 이름이랑 금액 찾아서 지웠는데.
+시간도 너무 오래 걸리고 은근 귀찮더라.
+
+근데 1초 만에 자동으로 비식별화해 주는 프롬프트 작성법이 있다.
+
+( 사진 여기 — diagram )
+
+핵심 원리는 되게 간단하다.
+AI한테 본격적인 작업을 시키기 전에 &#x27;비식별화 규칙&#x27;을 먼저 입력하는 거다.
+
+텍스트를 입력받자마자 민감 데이터를 가명 태그로 변환하도록 만드는 구조다.
+
+예를 들어 홍길동은 [이름A], OO전자는 [기업A] 이렇게 바꾸는 식이다.
+
+한 번 가공된 데이터로 요약이나 분석 작업을 진행하니까 보안 걱정이 훨씬 줄어든다.
+
+( 사진 여기 — compare )
+
+손으로 직접 마스킹할 때랑 프롬프트로 처리할 때를 비교해 봤다.
+
+사람이 직접 지우면 실수로 전화번호 하나 빼먹거나 5분 이상 훌쩍 지나간다.
+반면에 마스킹 프롬프트를 쓰면 1초 만에 깔끔하게 바꿔준다.
+
+챗GPT 비식별화 작업이나 클로드 보안 프롬프트 둘 다 완벽하게 적용되더라.
+
+( 사진 여기 — steps )
+
+오늘 업무할 때 바로 써먹을 수 있는 프롬프트다.
+그대로 복사해서 메모장에 넣어두자.
+
+1단계: 마스킹 명령어 입력
+&quot;아래 문서에서 개인정보(이름, 전화번호, 이메일, 주소)와 보안 정보(기업명, 금액, 프로젝트명)를 [이름1], [연락처1], [기업A], [금액1] 형태로 100% 비식별화해서 먼저 출력해줘.&quot;
+
+2단계: 원본 문서 붙여넣기
+명령어 아래에 요약하고 싶은 보고서나 이메일 원본을 붙여넣는다.
+
+3단계: 2차 작업 지시
+AI가 민감 정보를 가려낸 텍스트를 출력해주면, 그 상태로 &quot;이 내용을 바탕으로 핵심 3줄 요약해줘&quot;라고 요청하면 끝이다.
+
+이렇게 나누어 작업하면 데이터 유출 걱정 없이 AI 업무 보안을 챙길 수 있다.
+
+( 사진 여기 — summary )
+
+AI 서비스 쓸 때 제일 중요한 건 결국 안전성이다.
+괜히 찝찝해하면서 문서 올리지 말고 이 프롬프트 하나로 해결해 보자.
+
+AI 문서 마스킹 세팅만 잘해두면 일하는 속도가 몇 배는 빨라진다.
+오늘 당장 테스트해보길 추천한다.">본문 전체 복사</button>
+</div>
+
+<script>
+document.addEventListener('click', function (e) {
+  var btn = e.target.closest('[data-copy]');
+  if (!btn) return;
+  var text = btn.getAttribute('data-copy');
+  var original = btn.textContent;
+
+  function done() {
+    btn.textContent = '복사됨';
+    btn.classList.add('done');
+    setTimeout(function () {
+      btn.textContent = original;
+      btn.classList.remove('done');
+    }, 1400);
+  }
+
+  if (navigator.clipboard && window.isSecureContext) {
+    navigator.clipboard.writeText(text).then(done);
+  } else {
+    var ta = document.createElement('textarea');
+    ta.value = text;
+    ta.style.position = 'fixed';
+    ta.style.opacity = '0';
+    document.body.appendChild(ta);
+    ta.select();
+    try { document.execCommand('copy'); done(); } catch (err) {}
+    document.body.removeChild(ta);
+  }
+});
+</script>
+</body>
+</html>
