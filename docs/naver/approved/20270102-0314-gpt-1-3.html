@@ -1,0 +1,275 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>챗GPT 환각 잡는 1분 교차 검증 프롬프트 3가지 — 네이버 원고</title>
+<style>
+  * { box-sizing: border-box; }
+  body {
+    margin: 0; padding: 24px 16px 80px;
+    font-family: -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo",
+                 "Malgun Gothic", sans-serif;
+    background: #F6F7F9; color: #1F2937; line-height: 1.75;
+  }
+  .wrap { max-width: 720px; margin: 0 auto; }
+  .head {
+    background: #03C75A; color: #fff; padding: 20px 22px;
+    border-radius: 14px; margin-bottom: 20px;
+  }
+  .head h1 { margin: 0 0 6px; font-size: 20px; line-height: 1.45; }
+  .head .date { font-size: 13px; opacity: .9; }
+  .card {
+    background: #fff; border-radius: 14px; padding: 18px 20px;
+    margin-bottom: 16px; border: 1px solid #E5E7EB;
+  }
+  .card h2 {
+    margin: 0 0 12px; font-size: 15px; color: #6B7280;
+    font-weight: 700; letter-spacing: .3px;
+  }
+  ul { margin: 0; padding: 0; list-style: none; }
+  ul li {
+    display: flex; align-items: center; gap: 10px;
+    padding: 9px 0; border-bottom: 1px solid #F3F4F6;
+  }
+  ul li:last-child { border-bottom: 0; }
+  ul li .t { flex: 1; font-size: 15px; }
+  .copy {
+    border: 0; background: #EEF2FF; color: #4F46E5;
+    padding: 7px 13px; border-radius: 8px; font-size: 13px;
+    cursor: pointer; white-space: nowrap; font-weight: 600;
+  }
+  .copy:hover { background: #E0E7FF; }
+  .copy.done { background: #DCFCE7; color: #16A34A; }
+  .tags { color: #2563EB; font-size: 14px; word-break: keep-all; }
+  .block {
+    background: #fff; border: 1px solid #E5E7EB;
+    border-radius: 14px; padding: 16px 18px; margin-bottom: 12px;
+  }
+  .block.text .body { font-size: 15.5px; margin-bottom: 12px; }
+  .block.img { text-align: center; background: #FAFBFC; }
+  .block.img img {
+    width: 100%; height: auto; border-radius: 10px; display: block;
+  }
+  .imgno {
+    font-size: 12px; color: #9CA3AF; margin-bottom: 8px;
+    font-weight: 700; letter-spacing: .5px;
+  }
+  .fname {
+    font-size: 12px; color: #9CA3AF; margin-top: 8px;
+    font-family: ui-monospace, Menlo, monospace;
+  }
+  .dl {
+    display: inline-block; margin-top: 10px; padding: 8px 16px;
+    background: #F3F4F6; color: #374151; border-radius: 8px;
+    text-decoration: none; font-size: 13px; font-weight: 600;
+  }
+  .source {
+    font-size: 13px; color: #9CA3AF; margin-top: 22px;
+    padding-top: 14px; border-top: 1px solid #E5E7EB;
+  }
+  .source a { color: #6B7280; }
+  .allbar {
+    position: fixed; left: 0; right: 0; bottom: 0;
+    background: #fff; border-top: 1px solid #E5E7EB;
+    padding: 12px 16px; text-align: center;
+  }
+  .allbar button {
+    width: 100%; max-width: 720px; padding: 14px;
+    background: #03C75A; color: #fff; border: 0;
+    border-radius: 10px; font-size: 15px; font-weight: 700; cursor: pointer;
+  }
+  .allbar button.done { background: #16A34A; }
+  .guide {
+    background: #FFFBEB; border: 1px solid #FDE68A;
+    border-radius: 12px; padding: 14px 18px; margin-bottom: 16px;
+    font-size: 14px; color: #92400E;
+  }
+  .guide b { display: block; margin-bottom: 6px; }
+  .verdict {
+    border-radius: 12px; padding: 14px 18px; margin-bottom: 16px;
+    font-size: 14px; border: 1px solid;
+  }
+  .verdict.review { background: #FFF7ED; border-color: #FDBA74; color: #9A3412; }
+  .verdict.rejected { background: #FEF2F2; border-color: #FCA5A5; color: #991B1B; }
+  .verdict ol { margin: 6px 0 0; padding-left: 20px; }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <div class="head">
+    <h1>챗GPT 환각 잡는 1분 교차 검증 프롬프트 3가지</h1>
+    <div class="date">2027년 01월 02일 03:14 생성</div>
+  </div>
+
+  
+  <div class="guide">
+    <b>이렇게 쓰면 됩니다</b>
+    네이버 블로그 글쓰기를 연 뒤, 아래 본문을 순서대로 복사해 붙여넣고
+    사진 자리에는 저장한 이미지를 올리면 됩니다.
+  </div>
+
+  <div class="card">
+    <h2>제목 후보</h2>
+    <ul><li><span class="t">AI가 쓴 보고서 그대로 제출했다가 식은땀 흘린 썰 (팩트체크 3단계)</span><button class="copy" data-copy="AI가 쓴 보고서 그대로 제출했다가 식은땀 흘린 썰 (팩트체크 3단계)">복사</button></li><li><span class="t">챗GPT 환각 잡는 1분 교차 검증 프롬프트 3가지</span><button class="copy" data-copy="챗GPT 환각 잡는 1분 교차 검증 프롬프트 3가지">복사</button></li><li><span class="t">과제·보고서 AI 오류 싹 잡는 3단계 출처 검증법</span><button class="copy" data-copy="과제·보고서 AI 오류 싹 잡는 3단계 출처 검증법">복사</button></li></ul>
+  </div>
+
+  <div class="card">
+    <h2>태그</h2>
+    <div class="tags">#AI팩트체크 #챗GPT환각검증 #AI출처확인 #생성형AI안전활용 #AI오류검증프롬프트 #보고서작성팁 #대학생과제꿀팁</div>
+    <div style="margin-top:12px">
+      <button class="copy" data-copy="#AI팩트체크 #챗GPT환각검증 #AI출처확인 #생성형AI안전활용 #AI오류검증프롬프트 #보고서작성팁 #대학생과제꿀팁">태그 전체 복사</button>
+    </div>
+  </div>
+
+  <div class="card">
+    <h2>본문</h2>
+  </div>
+
+  <div class="block img"><div class="imgno">사진 1</div><img src="../../images/20270102-0314-gpt-1-3-thumbnail-sq.png" alt="대표 이미지"><div class="fname">20270102-0314-gpt-1-3-thumbnail-sq.png</div><a class="dl" href="../../images/20270102-0314-gpt-1-3-thumbnail-sq.png" download>사진 저장</a></div>
+<div class="block text"><div class="body">요즘 AI로 보고서나 과제 자료조사 많이들 한다.<br>딸깍 몇 번이면 꽤 그럴듯한 문서가 나오니까.<br><br>근데 이거 그대로 냈다간 진짜 큰일 난다.<br>AI가 너무 자신 있게 거짓말을 섞어 쓰기 때문이다.<br><br>없는 논문 저자를 지어내기도 하고.<br>연도나 통계 수치를 슬쩍 바꿔버리기도 하더라.<br><br>이걸 전문 용어로 환각 현상이라고 부르는데.<br>생각보다 1분 만에 싹 가려내는 방법이 간단하다.</div><button class="copy" data-copy="요즘 AI로 보고서나 과제 자료조사 많이들 한다.
+딸깍 몇 번이면 꽤 그럴듯한 문서가 나오니까.
+
+근데 이거 그대로 냈다간 진짜 큰일 난다.
+AI가 너무 자신 있게 거짓말을 섞어 쓰기 때문이다.
+
+없는 논문 저자를 지어내기도 하고.
+연도나 통계 수치를 슬쩍 바꿔버리기도 하더라.
+
+이걸 전문 용어로 환각 현상이라고 부르는데.
+생각보다 1분 만에 싹 가려내는 방법이 간단하다.">이 부분 복사</button></div>
+<div class="block img"><div class="imgno">사진 2</div><img src="../../images/20270102-0314-gpt-1-3-diagram.png" alt="동작 구조 다이어그램"><div class="fname">20270102-0314-gpt-1-3-diagram.png</div><a class="dl" href="../../images/20270102-0314-gpt-1-3-diagram.png" download>사진 저장</a></div>
+<div class="block text"><div class="body">핵심은 AI한테 질문할 때 팩트체크 과정을 직접 시키는 거다.<br><br>보통은 그냥 &quot;이 내용 요약해 줘&quot; 하고 끝내는데.<br>그렇게 쓰면 AI가 부족한 정보를 지어내서 채운다.<br><br>그래서 딱 3단계 검증 프롬프트만 얹어주면 된다.<br><br>1단계는 출처의 출처까지 역추적하는 거다.</div><button class="copy" data-copy="핵심은 AI한테 질문할 때 팩트체크 과정을 직접 시키는 거다.
+
+보통은 그냥 &quot;이 내용 요약해 줘&quot; 하고 끝내는데.
+그렇게 쓰면 AI가 부족한 정보를 지어내서 채운다.
+
+그래서 딱 3단계 검증 프롬프트만 얹어주면 된다.
+
+1단계는 출처의 출처까지 역추적하는 거다.">이 부분 복사</button></div>
+<div class="block img"><div class="imgno">사진 3</div><img src="../../images/20270102-0314-gpt-1-3-compare.png" alt="비교표"><div class="fname">20270102-0314-gpt-1-3-compare.png</div><a class="dl" href="../../images/20270102-0314-gpt-1-3-compare.png" download>사진 저장</a></div>
+<div class="block text"><div class="body">그냥 질문하지 말고 이렇게 입력해 보자.<br><br>&quot;방금 답변한 내용의 출처를 학술 논문이나 공식 보고서 기준으로 제시해 줘.&quot;<br>&quot;만약 확실한 근거가 없다면 지어내지 말고 &#x27;확인 불가&#x27;라고 명시해.&quot;<br><br>이렇게 프롬프트를 넣으면 AI가 갑자기 솔직해진다.<br>방금까지 진짜처럼 말하던 것도 출처가 없으면 모른다고 인정하더라.<br><br>2단계는 헛점을 파고드는 반론 검증이다.</div><button class="copy" data-copy="그냥 질문하지 말고 이렇게 입력해 보자.
+
+&quot;방금 답변한 내용의 출처를 학술 논문이나 공식 보고서 기준으로 제시해 줘.&quot;
+&quot;만약 확실한 근거가 없다면 지어내지 말고 &#x27;확인 불가&#x27;라고 명시해.&quot;
+
+이렇게 프롬프트를 넣으면 AI가 갑자기 솔직해진다.
+방금까지 진짜처럼 말하던 것도 출처가 없으면 모른다고 인정하더라.
+
+2단계는 헛점을 파고드는 반론 검증이다.">이 부분 복사</button></div>
+<div class="block img"><div class="imgno">사진 4</div><img src="../../images/20270102-0314-gpt-1-3-steps.png" alt="단계별 가이드"><div class="fname">20270102-0314-gpt-1-3-steps.png</div><a class="dl" href="../../images/20270102-0314-gpt-1-3-steps.png" download>사진 저장</a></div>
+<div class="block text"><div class="body">&quot;이 주장에 반대되는 연구 결과나 통계 자료가 있어?&quot;<br>&quot;내가 검토할 때 주의해야 할 오류나 편향이 있는지 3가지로 정리해 줘.&quot;<br><br>이렇게 물어보면 놓쳤던 허점이 눈에 들어온다.<br>보고서 논리가 훨씬 탄탄해질 수밖에 없다.<br><br>3단계는 1분 교차 검증이다.<br><br>&quot;이 내용을 교과서나 전문 서적 문맥으로 3줄 요약하고, 검색용 핵심 키워드 3개 추출해 줘.&quot;<br><br>추출된 키워드로 검색엔진에 진짜 있는 내용인지 팩트체크만 하면 끝이다.</div><button class="copy" data-copy="&quot;이 주장에 반대되는 연구 결과나 통계 자료가 있어?&quot;
+&quot;내가 검토할 때 주의해야 할 오류나 편향이 있는지 3가지로 정리해 줘.&quot;
+
+이렇게 물어보면 놓쳤던 허점이 눈에 들어온다.
+보고서 논리가 훨씬 탄탄해질 수밖에 없다.
+
+3단계는 1분 교차 검증이다.
+
+&quot;이 내용을 교과서나 전문 서적 문맥으로 3줄 요약하고, 검색용 핵심 키워드 3개 추출해 줘.&quot;
+
+추출된 키워드로 검색엔진에 진짜 있는 내용인지 팩트체크만 하면 끝이다.">이 부분 복사</button></div>
+<div class="block img"><div class="imgno">사진 5</div><img src="../../images/20270102-0314-gpt-1-3-summary.png" alt="핵심 요약"><div class="fname">20270102-0314-gpt-1-3-summary.png</div><a class="dl" href="../../images/20270102-0314-gpt-1-3-summary.png" download>사진 저장</a></div>
+<div class="block text"><div class="body">AI 팩트체크는 어려운 게 아니다.<br>AI를 작성자가 아니라 &#x27;꼼꼼한 검수자&#x27;로 한 번 더 쓰면 된다.<br><br>오늘 알려준 프롬프트 딱 3개만 메모장에 저장해 두자.<br>과제나 보고서 퀄리티가 완전히 달라질 거다.</div><button class="copy" data-copy="AI 팩트체크는 어려운 게 아니다.
+AI를 작성자가 아니라 &#x27;꼼꼼한 검수자&#x27;로 한 번 더 쓰면 된다.
+
+오늘 알려준 프롬프트 딱 3개만 메모장에 저장해 두자.
+과제나 보고서 퀄리티가 완전히 달라질 거다.">이 부분 복사</button></div>
+
+  <div class="source">참고 기사: <a href="https://news.google.com/rss/articles/CBMicEFVX3lxTE9IMVpkNzU0dXh5UzhfNC1TTHF4WUdPNnFRMWlhNmJiUFdtdjRXRThZb3BzcGhJRnNvM29QdGxFV25ycEVYNXcwT0l4eEhKenNMSW02bWtnZ3ZpNE1FZHZjS3piS2hkeUlqRXRZLUQtQkg?oc=5" target="_blank" rel="noopener">교육부·과기정통부, 초·중·고 생성형 AI 활용 기준 마련…학생·교사 대상 안전 가이드 3종 배포 - 한국강사신문</a></div>
+</div>
+
+<div class="allbar">
+  <button id="all" data-copy="( 사진 여기 — thumbnail )
+
+요즘 AI로 보고서나 과제 자료조사 많이들 한다.
+딸깍 몇 번이면 꽤 그럴듯한 문서가 나오니까.
+
+근데 이거 그대로 냈다간 진짜 큰일 난다.
+AI가 너무 자신 있게 거짓말을 섞어 쓰기 때문이다.
+
+없는 논문 저자를 지어내기도 하고.
+연도나 통계 수치를 슬쩍 바꿔버리기도 하더라.
+
+이걸 전문 용어로 환각 현상이라고 부르는데.
+생각보다 1분 만에 싹 가려내는 방법이 간단하다.
+
+( 사진 여기 — diagram )
+
+핵심은 AI한테 질문할 때 팩트체크 과정을 직접 시키는 거다.
+
+보통은 그냥 &quot;이 내용 요약해 줘&quot; 하고 끝내는데.
+그렇게 쓰면 AI가 부족한 정보를 지어내서 채운다.
+
+그래서 딱 3단계 검증 프롬프트만 얹어주면 된다.
+
+1단계는 출처의 출처까지 역추적하는 거다.
+
+( 사진 여기 — compare )
+
+그냥 질문하지 말고 이렇게 입력해 보자.
+
+&quot;방금 답변한 내용의 출처를 학술 논문이나 공식 보고서 기준으로 제시해 줘.&quot;
+&quot;만약 확실한 근거가 없다면 지어내지 말고 &#x27;확인 불가&#x27;라고 명시해.&quot;
+
+이렇게 프롬프트를 넣으면 AI가 갑자기 솔직해진다.
+방금까지 진짜처럼 말하던 것도 출처가 없으면 모른다고 인정하더라.
+
+2단계는 헛점을 파고드는 반론 검증이다.
+
+( 사진 여기 — steps )
+
+&quot;이 주장에 반대되는 연구 결과나 통계 자료가 있어?&quot;
+&quot;내가 검토할 때 주의해야 할 오류나 편향이 있는지 3가지로 정리해 줘.&quot;
+
+이렇게 물어보면 놓쳤던 허점이 눈에 들어온다.
+보고서 논리가 훨씬 탄탄해질 수밖에 없다.
+
+3단계는 1분 교차 검증이다.
+
+&quot;이 내용을 교과서나 전문 서적 문맥으로 3줄 요약하고, 검색용 핵심 키워드 3개 추출해 줘.&quot;
+
+추출된 키워드로 검색엔진에 진짜 있는 내용인지 팩트체크만 하면 끝이다.
+
+( 사진 여기 — summary )
+
+AI 팩트체크는 어려운 게 아니다.
+AI를 작성자가 아니라 &#x27;꼼꼼한 검수자&#x27;로 한 번 더 쓰면 된다.
+
+오늘 알려준 프롬프트 딱 3개만 메모장에 저장해 두자.
+과제나 보고서 퀄리티가 완전히 달라질 거다.">본문 전체 복사</button>
+</div>
+
+<script>
+document.addEventListener('click', function (e) {
+  var btn = e.target.closest('[data-copy]');
+  if (!btn) return;
+  var text = btn.getAttribute('data-copy');
+  var original = btn.textContent;
+
+  function done() {
+    btn.textContent = '복사됨';
+    btn.classList.add('done');
+    setTimeout(function () {
+      btn.textContent = original;
+      btn.classList.remove('done');
+    }, 1400);
+  }
+
+  if (navigator.clipboard && window.isSecureContext) {
+    navigator.clipboard.writeText(text).then(done);
+  } else {
+    var ta = document.createElement('textarea');
+    ta.value = text;
+    ta.style.position = 'fixed';
+    ta.style.opacity = '0';
+    document.body.appendChild(ta);
+    ta.select();
+    try { document.execCommand('copy'); done(); } catch (err) {}
+    document.body.removeChild(ta);
+  }
+});
+</script>
+</body>
+</html>
