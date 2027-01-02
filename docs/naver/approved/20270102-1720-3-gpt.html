@@ -1,0 +1,281 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>기획서 털리기 전에 3분 만에 모의 디펜스하는 챗GPT 프롬프트 — 네이버 원고</title>
+<style>
+  * { box-sizing: border-box; }
+  body {
+    margin: 0; padding: 24px 16px 80px;
+    font-family: -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo",
+                 "Malgun Gothic", sans-serif;
+    background: #F6F7F9; color: #1F2937; line-height: 1.75;
+  }
+  .wrap { max-width: 720px; margin: 0 auto; }
+  .head {
+    background: #03C75A; color: #fff; padding: 20px 22px;
+    border-radius: 14px; margin-bottom: 20px;
+  }
+  .head h1 { margin: 0 0 6px; font-size: 20px; line-height: 1.45; }
+  .head .date { font-size: 13px; opacity: .9; }
+  .card {
+    background: #fff; border-radius: 14px; padding: 18px 20px;
+    margin-bottom: 16px; border: 1px solid #E5E7EB;
+  }
+  .card h2 {
+    margin: 0 0 12px; font-size: 15px; color: #6B7280;
+    font-weight: 700; letter-spacing: .3px;
+  }
+  ul { margin: 0; padding: 0; list-style: none; }
+  ul li {
+    display: flex; align-items: center; gap: 10px;
+    padding: 9px 0; border-bottom: 1px solid #F3F4F6;
+  }
+  ul li:last-child { border-bottom: 0; }
+  ul li .t { flex: 1; font-size: 15px; }
+  .copy {
+    border: 0; background: #EEF2FF; color: #4F46E5;
+    padding: 7px 13px; border-radius: 8px; font-size: 13px;
+    cursor: pointer; white-space: nowrap; font-weight: 600;
+  }
+  .copy:hover { background: #E0E7FF; }
+  .copy.done { background: #DCFCE7; color: #16A34A; }
+  .tags { color: #2563EB; font-size: 14px; word-break: keep-all; }
+  .block {
+    background: #fff; border: 1px solid #E5E7EB;
+    border-radius: 14px; padding: 16px 18px; margin-bottom: 12px;
+  }
+  .block.text .body { font-size: 15.5px; margin-bottom: 12px; }
+  .block.img { text-align: center; background: #FAFBFC; }
+  .block.img img {
+    width: 100%; height: auto; border-radius: 10px; display: block;
+  }
+  .imgno {
+    font-size: 12px; color: #9CA3AF; margin-bottom: 8px;
+    font-weight: 700; letter-spacing: .5px;
+  }
+  .fname {
+    font-size: 12px; color: #9CA3AF; margin-top: 8px;
+    font-family: ui-monospace, Menlo, monospace;
+  }
+  .dl {
+    display: inline-block; margin-top: 10px; padding: 8px 16px;
+    background: #F3F4F6; color: #374151; border-radius: 8px;
+    text-decoration: none; font-size: 13px; font-weight: 600;
+  }
+  .source {
+    font-size: 13px; color: #9CA3AF; margin-top: 22px;
+    padding-top: 14px; border-top: 1px solid #E5E7EB;
+  }
+  .source a { color: #6B7280; }
+  .allbar {
+    position: fixed; left: 0; right: 0; bottom: 0;
+    background: #fff; border-top: 1px solid #E5E7EB;
+    padding: 12px 16px; text-align: center;
+  }
+  .allbar button {
+    width: 100%; max-width: 720px; padding: 14px;
+    background: #03C75A; color: #fff; border: 0;
+    border-radius: 10px; font-size: 15px; font-weight: 700; cursor: pointer;
+  }
+  .allbar button.done { background: #16A34A; }
+  .guide {
+    background: #FFFBEB; border: 1px solid #FDE68A;
+    border-radius: 12px; padding: 14px 18px; margin-bottom: 16px;
+    font-size: 14px; color: #92400E;
+  }
+  .guide b { display: block; margin-bottom: 6px; }
+  .verdict {
+    border-radius: 12px; padding: 14px 18px; margin-bottom: 16px;
+    font-size: 14px; border: 1px solid;
+  }
+  .verdict.review { background: #FFF7ED; border-color: #FDBA74; color: #9A3412; }
+  .verdict.rejected { background: #FEF2F2; border-color: #FCA5A5; color: #991B1B; }
+  .verdict ol { margin: 6px 0 0; padding-left: 20px; }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <div class="head">
+    <h1>기획서 털리기 전에 3분 만에 모의 디펜스하는 챗GPT 프롬프트</h1>
+    <div class="date">2027년 01월 02일 17:20 생성</div>
+  </div>
+
+  
+  <div class="guide">
+    <b>이렇게 쓰면 됩니다</b>
+    네이버 블로그 글쓰기를 연 뒤, 아래 본문을 순서대로 복사해 붙여넣고
+    사진 자리에는 저장한 이미지를 올리면 됩니다.
+  </div>
+
+  <div class="card">
+    <h2>제목 후보</h2>
+    <ul><li><span class="t">중요한 보고서 제출 전, AI로 깐깐한 상사 공격 질문 대비하는 법</span><button class="copy" data-copy="중요한 보고서 제출 전, AI로 깐깐한 상사 공격 질문 대비하는 법">복사</button></li><li><span class="t">기획서 털리기 전에 3분 만에 모의 디펜스하는 챗GPT 프롬프트</span><button class="copy" data-copy="기획서 털리기 전에 3분 만에 모의 디펜스하는 챗GPT 프롬프트">복사</button></li><li><span class="t">깐깐한 상사 압박 질문? AI 업무 활용법으로 방어 논리 미리 세우기</span><button class="copy" data-copy="깐깐한 상사 압박 질문? AI 업무 활용법으로 방어 논리 미리 세우기">복사</button></li></ul>
+  </div>
+
+  <div class="card">
+    <h2>태그</h2>
+    <div class="tags">#보고서챗GPT #기획서AI활용 #AI업무활용법 #챗GPT프롬프트 #보고서작성팁 #업무효율화 #직장인꿀팁</div>
+    <div style="margin-top:12px">
+      <button class="copy" data-copy="#보고서챗GPT #기획서AI활용 #AI업무활용법 #챗GPT프롬프트 #보고서작성팁 #업무효율화 #직장인꿀팁">태그 전체 복사</button>
+    </div>
+  </div>
+
+  <div class="card">
+    <h2>본문</h2>
+  </div>
+
+  <div class="block img"><div class="imgno">사진 1</div><img src="../../images/20270102-1720-3-gpt-thumbnail-sq.png" alt="대표 이미지"><div class="fname">20270102-1720-3-gpt-thumbnail-sq.png</div><a class="dl" href="../../images/20270102-1720-3-gpt-thumbnail-sq.png" download>사진 저장</a></div>
+<div class="block text"><div class="body">열심히 쓴 보고서 결재받으러 갈 때.<br>솔직히 제일 두려운 순간이 있다.<br><br>&quot;이 숫자는 어디서 나왔지?&quot;<br>&quot;대안 B는 왜 검토 안 했어?&quot;<br><br>깐깐한 팀장의 송곳 같은 질문에 턱 막히는 그 순간.<br>식은땀 흘려본 경험, 다들 한 번쯤 있을 거다.<br><br>나도 예전엔 내 눈엔 안 보이는 허점 때문에 많이 털렸다.</div><button class="copy" data-copy="열심히 쓴 보고서 결재받으러 갈 때.
+솔직히 제일 두려운 순간이 있다.
+
+&quot;이 숫자는 어디서 나왔지?&quot;
+&quot;대안 B는 왜 검토 안 했어?&quot;
+
+깐깐한 팀장의 송곳 같은 질문에 턱 막히는 그 순간.
+식은땀 흘려본 경험, 다들 한 번쯤 있을 거다.
+
+나도 예전엔 내 눈엔 안 보이는 허점 때문에 많이 털렸다.">이 부분 복사</button></div>
+<div class="block img"><div class="imgno">사진 2</div><img src="../../images/20270102-1720-3-gpt-diagram.png" alt="동작 구조 다이어그램"><div class="fname">20270102-1720-3-gpt-diagram.png</div><a class="dl" href="../../images/20270102-1720-3-gpt-diagram.png" download>사진 저장</a></div>
+<div class="block text"><div class="body">근데 요즘은 제출하기 딱 3분 전에 미리 털려본다.<br>진짜 상사한테 털리는 게 아니고, AI한테 미리 매를 맞는 거다.<br><br>혼자 읽어볼 때는 절대로 안 보이던 허점이<br>역할을 부여받은 AI 시선에서는 훤히 보이더라.</div><button class="copy" data-copy="근데 요즘은 제출하기 딱 3분 전에 미리 털려본다.
+진짜 상사한테 털리는 게 아니고, AI한테 미리 매를 맞는 거다.
+
+혼자 읽어볼 때는 절대로 안 보이던 허점이
+역할을 부여받은 AI 시선에서는 훤히 보이더라.">이 부분 복사</button></div>
+<div class="block img"><div class="imgno">사진 3</div><img src="../../images/20270102-1720-3-gpt-compare.png" alt="비교표"><div class="fname">20270102-1720-3-gpt-compare.png</div><a class="dl" href="../../images/20270102-1720-3-gpt-compare.png" download>사진 저장</a></div>
+<div class="block text"><div class="body">혼자서 검토할 때는 내 논리에 내가 설득당한다.<br>&quot;이 정도면 완벽하겠지&quot; 싶은 착각에 빠지니까.<br><br>반면에 AI한테 &#x27;깐깐한 15년 차 임원&#x27; 페르소나를 씌우면?<br>완전히 다른 시선으로 문서의 허점을 공격해 온다.<br><br>그 공격 질문을 미리 보고 방어 논리까지 챙겨가면 끝이다.</div><button class="copy" data-copy="혼자서 검토할 때는 내 논리에 내가 설득당한다.
+&quot;이 정도면 완벽하겠지&quot; 싶은 착각에 빠지니까.
+
+반면에 AI한테 &#x27;깐깐한 15년 차 임원&#x27; 페르소나를 씌우면?
+완전히 다른 시선으로 문서의 허점을 공격해 온다.
+
+그 공격 질문을 미리 보고 방어 논리까지 챙겨가면 끝이다.">이 부분 복사</button></div>
+<div class="block img"><div class="imgno">사진 4</div><img src="../../images/20270102-1720-3-gpt-steps.png" alt="단계별 가이드"><div class="fname">20270102-1720-3-gpt-steps.png</div><a class="dl" href="../../images/20270102-1720-3-gpt-steps.png" download>사진 저장</a></div>
+<div class="block text"><div class="body">방법은 생각보다 엄청 간단하다.<br>아래 프롬프트 그대로 복사해서 쓰면 된다.<br><br>💡 1단계: 역할 지정하기<br>&quot;너는 존경받지만 아주 까다로운 15년 차 전략 기획 임원이야.&quot;<br><br>💡 2단계: 업무 내용 입력 후 질문 요청<br>&quot;아래 내 기획서를 읽고, 실행 가능성/비용/리스크 관점에서 날카로운 압박 질문 3개만 던져줘.&quot;<br><br>💡 3단계: 방어 논리 작성 요청<br>&quot;그리고 각 질문에 대해 내가 보고할 때 쓸 수 있는 논리적인 방어 답변도 함께 정리해 줘.&quot;<br><br>이렇게 던지면 30초 만에 예상 질문과 답변이 주르륵 나온다.<br><br>실제로 돌려보면 진짜 상사가 할 법한 질문이 나와서 소름 돋더라.<br>비용 근거 부족이라든가, 경쟁사 대응책 미비 같은 거.<br><br>미리 준비해서 가면 어떤 질문이 나와도 당황하지 않고 대답할 수 있다.</div><button class="copy" data-copy="방법은 생각보다 엄청 간단하다.
+아래 프롬프트 그대로 복사해서 쓰면 된다.
+
+💡 1단계: 역할 지정하기
+&quot;너는 존경받지만 아주 까다로운 15년 차 전략 기획 임원이야.&quot;
+
+💡 2단계: 업무 내용 입력 후 질문 요청
+&quot;아래 내 기획서를 읽고, 실행 가능성/비용/리스크 관점에서 날카로운 압박 질문 3개만 던져줘.&quot;
+
+💡 3단계: 방어 논리 작성 요청
+&quot;그리고 각 질문에 대해 내가 보고할 때 쓸 수 있는 논리적인 방어 답변도 함께 정리해 줘.&quot;
+
+이렇게 던지면 30초 만에 예상 질문과 답변이 주르륵 나온다.
+
+실제로 돌려보면 진짜 상사가 할 법한 질문이 나와서 소름 돋더라.
+비용 근거 부족이라든가, 경쟁사 대응책 미비 같은 거.
+
+미리 준비해서 가면 어떤 질문이 나와도 당황하지 않고 대답할 수 있다.">이 부분 복사</button></div>
+<div class="block img"><div class="imgno">사진 5</div><img src="../../images/20270102-1720-3-gpt-summary.png" alt="핵심 요약"><div class="fname">20270102-1720-3-gpt-summary.png</div><a class="dl" href="../../images/20270102-1720-3-gpt-summary.png" download>사진 저장</a></div>
+<div class="block text"><div class="body">보고서 챗GPT 활용은 단순히 글 대신 써달라고 하는 게 아니다.<br>내 논리의 허점을 찾아내는 &#x27;사전 검수용&#x27;으로 쓸 때 진짜 빛을 발한다.<br><br>기획서 AI 활용법, 먼 데서 찾지 말자.<br>오늘 중요한 보고서 제출 전이라면 딱 3분만 투자해서 모의 디펜스 돌려보자.<br><br>결재판 들고 들어가는 발걸음이 한결 가벼워질 거다.</div><button class="copy" data-copy="보고서 챗GPT 활용은 단순히 글 대신 써달라고 하는 게 아니다.
+내 논리의 허점을 찾아내는 &#x27;사전 검수용&#x27;으로 쓸 때 진짜 빛을 발한다.
+
+기획서 AI 활용법, 먼 데서 찾지 말자.
+오늘 중요한 보고서 제출 전이라면 딱 3분만 투자해서 모의 디펜스 돌려보자.
+
+결재판 들고 들어가는 발걸음이 한결 가벼워질 거다.">이 부분 복사</button></div>
+
+  <div class="source">참고 기사: <a href="https://news.google.com/rss/articles/CBMiS0FVX3lxTFBIY05ZWURaeC1scFg1WHF2XzI4RUgwelJYRWFFZU95TzhKRkNSc3J0N05qdVBOT3dtbGoyWnRadk5tejJibGE1LW9NSQ?oc=5" target="_blank" rel="noopener">경기도의회사무처 부서장, 생성형 AI 업무 활용 직접 실습 &gt; 뉴스 - 더코리아</a></div>
+</div>
+
+<div class="allbar">
+  <button id="all" data-copy="( 사진 여기 — thumbnail )
+
+열심히 쓴 보고서 결재받으러 갈 때.
+솔직히 제일 두려운 순간이 있다.
+
+&quot;이 숫자는 어디서 나왔지?&quot;
+&quot;대안 B는 왜 검토 안 했어?&quot;
+
+깐깐한 팀장의 송곳 같은 질문에 턱 막히는 그 순간.
+식은땀 흘려본 경험, 다들 한 번쯤 있을 거다.
+
+나도 예전엔 내 눈엔 안 보이는 허점 때문에 많이 털렸다.
+
+( 사진 여기 — diagram )
+
+근데 요즘은 제출하기 딱 3분 전에 미리 털려본다.
+진짜 상사한테 털리는 게 아니고, AI한테 미리 매를 맞는 거다.
+
+혼자 읽어볼 때는 절대로 안 보이던 허점이
+역할을 부여받은 AI 시선에서는 훤히 보이더라.
+
+( 사진 여기 — compare )
+
+혼자서 검토할 때는 내 논리에 내가 설득당한다.
+&quot;이 정도면 완벽하겠지&quot; 싶은 착각에 빠지니까.
+
+반면에 AI한테 &#x27;깐깐한 15년 차 임원&#x27; 페르소나를 씌우면?
+완전히 다른 시선으로 문서의 허점을 공격해 온다.
+
+그 공격 질문을 미리 보고 방어 논리까지 챙겨가면 끝이다.
+
+( 사진 여기 — steps )
+
+방법은 생각보다 엄청 간단하다.
+아래 프롬프트 그대로 복사해서 쓰면 된다.
+
+💡 1단계: 역할 지정하기
+&quot;너는 존경받지만 아주 까다로운 15년 차 전략 기획 임원이야.&quot;
+
+💡 2단계: 업무 내용 입력 후 질문 요청
+&quot;아래 내 기획서를 읽고, 실행 가능성/비용/리스크 관점에서 날카로운 압박 질문 3개만 던져줘.&quot;
+
+💡 3단계: 방어 논리 작성 요청
+&quot;그리고 각 질문에 대해 내가 보고할 때 쓸 수 있는 논리적인 방어 답변도 함께 정리해 줘.&quot;
+
+이렇게 던지면 30초 만에 예상 질문과 답변이 주르륵 나온다.
+
+실제로 돌려보면 진짜 상사가 할 법한 질문이 나와서 소름 돋더라.
+비용 근거 부족이라든가, 경쟁사 대응책 미비 같은 거.
+
+미리 준비해서 가면 어떤 질문이 나와도 당황하지 않고 대답할 수 있다.
+
+( 사진 여기 — summary )
+
+보고서 챗GPT 활용은 단순히 글 대신 써달라고 하는 게 아니다.
+내 논리의 허점을 찾아내는 &#x27;사전 검수용&#x27;으로 쓸 때 진짜 빛을 발한다.
+
+기획서 AI 활용법, 먼 데서 찾지 말자.
+오늘 중요한 보고서 제출 전이라면 딱 3분만 투자해서 모의 디펜스 돌려보자.
+
+결재판 들고 들어가는 발걸음이 한결 가벼워질 거다.">본문 전체 복사</button>
+</div>
+
+<script>
+document.addEventListener('click', function (e) {
+  var btn = e.target.closest('[data-copy]');
+  if (!btn) return;
+  var text = btn.getAttribute('data-copy');
+  var original = btn.textContent;
+
+  function done() {
+    btn.textContent = '복사됨';
+    btn.classList.add('done');
+    setTimeout(function () {
+      btn.textContent = original;
+      btn.classList.remove('done');
+    }, 1400);
+  }
+
+  if (navigator.clipboard && window.isSecureContext) {
+    navigator.clipboard.writeText(text).then(done);
+  } else {
+    var ta = document.createElement('textarea');
+    ta.value = text;
+    ta.style.position = 'fixed';
+    ta.style.opacity = '0';
+    document.body.appendChild(ta);
+    ta.select();
+    try { document.execCommand('copy'); done(); } catch (err) {}
+    document.body.removeChild(ta);
+  }
+});
+</script>
+</body>
+</html>
